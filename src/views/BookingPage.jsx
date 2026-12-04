@@ -117,7 +117,7 @@ const BookingPage = () => {
   useEffect(() => {
     const fetchTherapists = async () => {
       try {
-        const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+        const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://neuravia-backend.onrender.com/api';
         const res = await fetch(`${apiUrl}/therapists`);
         const json = await res.json();
         if (json.success && json.data?.length > 0) {
@@ -296,7 +296,7 @@ const BookingPage = () => {
       createdAt: new Date().toISOString()
     };
 
-    const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+    const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://neuravia-backend.onrender.com/api';
 
     try {
       // 1. Load Razorpay script

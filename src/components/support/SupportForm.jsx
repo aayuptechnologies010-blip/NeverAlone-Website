@@ -82,7 +82,7 @@ export default function SupportForm({ category, onSelectCategory }) {
 
     setIsSubmitting(true);
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://neuravia-backend.onrender.com/api';
       await fetch(`${apiUrl}/enquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

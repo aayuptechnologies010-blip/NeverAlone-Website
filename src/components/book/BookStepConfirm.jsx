@@ -45,7 +45,7 @@ const BookStepConfirm = ({ state, onConfirm }) => {
       const user = auth.currentUser;
       const bookingData = {
         userId: user?.uid || 'guest_user',
-        userEmail: user?.email || 'user@neuravia.in',
+        userEmail: user?.email || 'user@theneuravia.com',
         userName: user?.displayName || 'Valued Member',
         companionId: companion?.id || state.companion,
         companionName: companion?.name || 'Specialist',
@@ -71,9 +71,9 @@ const BookStepConfirm = ({ state, onConfirm }) => {
 
   const handlePayment = async () => {
     setIsProcessing(true);
-    
+
     const res = await loadRazorpayScript();
-    
+
     if (!res) {
       // Fallback: save booking and confirm
       await saveBookingToDatabase('pay_manual_success');
@@ -100,14 +100,14 @@ const BookStepConfirm = ({ state, onConfirm }) => {
       },
       prefill: {
         name: "Valued Member",
-        email: "user@neuravia.in",
+        email: "user@theneuravia.com",
         contact: "9999999999"
       },
       theme: {
         color: "#0891b2" // Neuravia teal-cyan
       },
       modal: {
-        ondismiss: function() {
+        ondismiss: function () {
           setIsProcessing(false);
         }
       }
@@ -130,7 +130,7 @@ const BookStepConfirm = ({ state, onConfirm }) => {
       </div>
 
       <div className="bg-brand-900 border border-white/10 rounded-3xl p-6 md:p-8 shadow-2xl relative overflow-hidden">
-        
+
         {/* Glow effect */}
         <div className="absolute -top-24 -right-24 w-48 h-48 bg-electric-DEFAULT/20 rounded-full blur-[60px] pointer-events-none" />
 
@@ -183,7 +183,7 @@ const BookStepConfirm = ({ state, onConfirm }) => {
           </div>
         </div>
 
-        <button 
+        <button
           onClick={handlePayment}
           disabled={isProcessing}
           className="w-full py-4 rounded-xl text-brand-950 bg-gradient-to-r from-electric-cyan to-electric-DEFAULT font-bold hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] transition-all text-lg flex items-center justify-center gap-2 disabled:opacity-70"

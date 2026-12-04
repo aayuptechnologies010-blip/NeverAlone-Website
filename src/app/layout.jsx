@@ -1,7 +1,7 @@
 import './globals.css';
 
 export const metadata = {
-  metadataBase: new URL('https://neuravia.in'),
+  metadataBase: new URL('https://www.theneuravia.com'),
   title: {
     default: 'Neuravia — Online Therapy, Mental Wellness & Emotional Companions in India',
     template: '%s | Neuravia'
@@ -30,12 +30,12 @@ export const metadata = {
     telephone: false,
   },
   alternates: {
-    canonical: 'https://neuravia.in',
+    canonical: 'https://www.theneuravia.com',
   },
   openGraph: {
     title: 'Neuravia — Confidential Therapy & Emotional Companions',
     description: 'Book a ₹499 single session with verified clinical therapists. Safe, non-judgmental, same-day audio sessions across India.',
-    url: 'https://neuravia.in',
+    url: 'https://www.theneuravia.com',
     siteName: 'Neuravia',
     locale: 'en_IN',
     type: 'website',
@@ -79,10 +79,10 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Organization',
-      '@id': 'https://neuravia.in/#organization',
+      '@id': 'https://www.theneuravia.com/#organization',
       name: 'Neuravia',
-      url: 'https://neuravia.in',
-      logo: 'https://neuravia.in/logo.jpeg',
+      url: 'https://www.theneuravia.com',
+      logo: 'https://www.theneuravia.com/logo.png',
       description: 'Neuravia is India’s premier online psychological therapy and emotional companionship platform offering 1-on-1 confidential audio sessions.',
       contactPoint: {
         '@type': 'ContactPoint',
@@ -92,16 +92,16 @@ const jsonLd = {
         availableLanguage: ['English', 'Hindi', 'Marathi', 'Tamil', 'Telugu', 'Bengali']
       },
       sameAs: [
-        'https://instagram.com/neuravia.in',
-        'https://facebook.com/neuravia.in'
+        'https://instagram.com/theneuravia.com',
+        'https://facebook.com/theneuravia.com'
       ]
     },
     {
       '@type': 'MedicalBusiness',
-      '@id': 'https://neuravia.in/#localbusiness',
+      '@id': 'https://www.theneuravia.com/#localbusiness',
       name: 'Neuravia Mental Wellness & Therapy India',
-      image: 'https://neuravia.in/logo.jpeg',
-      url: 'https://neuravia.in',
+      image: 'https://www.theneuravia.com/logo.png',
+      url: 'https://www.theneuravia.com',
       telephone: '+91-1800-599-0019',
       priceRange: '₹499 - ₹2999',
       address: {
@@ -149,7 +149,7 @@ const jsonLd = {
     },
     {
       '@type': 'FAQPage',
-      '@id': 'https://neuravia.in/#faq',
+      '@id': 'https://www.theneuravia.com/#faq',
       mainEntity: [
         {
           '@type': 'Question',
@@ -192,25 +192,25 @@ const jsonLd = {
           '@type': 'ListItem',
           position: 1,
           name: 'Home',
-          item: 'https://neuravia.in'
+          item: 'https://www.theneuravia.com'
         },
         {
           '@type': 'ListItem',
           position: 2,
           name: 'First Session (₹499)',
-          item: 'https://neuravia.in/first-session'
+          item: 'https://www.theneuravia.com/first-session'
         },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Companions',
-          item: 'https://neuravia.in/companions'
+          item: 'https://www.theneuravia.com/companions'
         },
         {
           '@type': 'ListItem',
           position: 4,
           name: 'Professional Support',
-          item: 'https://neuravia.in/professional-support'
+          item: 'https://www.theneuravia.com/professional-support'
         }
       ]
     }

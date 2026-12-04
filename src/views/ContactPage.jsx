@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation, Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { 
-  Mail, 
-  MessageSquare, 
-  Clock, 
-  ShieldCheck, 
-  HelpCircle, 
-  PhoneCall, 
-  Sparkles, 
+import {
+  Mail,
+  MessageSquare,
+  Clock,
+  ShieldCheck,
+  HelpCircle,
+  PhoneCall,
+  Sparkles,
   ArrowRight,
 } from 'lucide-react';
 
@@ -18,9 +18,9 @@ const contactMethods = [
   {
     icon: Mail,
     title: "Email Support",
-    value: "care@neuravia.in",
+    value: "care@theneuravia.com",
     desc: "Average response in under 2 hours",
-    action: "mailto:care@neuravia.in",
+    action: "mailto:care@theneuravia.com",
     actionLabel: "Send Email"
   },
   {
@@ -76,7 +76,7 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-[#fbfdfc] font-sans text-slate-800 pt-20">
-      
+
       {/* 1. HERO HEADER */}
       <section className="py-12 sm:py-16 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center space-y-6">
@@ -101,7 +101,7 @@ export default function ContactPage() {
             {contactMethods.map((method, idx) => {
               const Icon = method.icon;
               return (
-                <div 
+                <div
                   key={idx}
                   className="rounded-2xl border border-slate-100 bg-[#fbfdfc] p-6 shadow-sm hover:shadow-md hover:border-[#00839a]/30 transition-all flex flex-col justify-between"
                 >
@@ -142,20 +142,20 @@ export default function ContactPage() {
       {/* 2. MAIN CONTENT AREA */}
       <section className="py-14 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          
+
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            
+
             {/* Left Main Support Form (7 cols) */}
             <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-slate-100 shadow-sm">
-              <SupportForm 
-                category={selectedCategory} 
+              <SupportForm
+                category={selectedCategory}
                 onSelectCategory={(cat) => setSelectedCategory(cat)}
               />
             </div>
 
             {/* Right Sidebar: FAQs + Trust & Safety Shortcuts (5 cols) */}
             <div className="lg:col-span-5 space-y-6">
-              
+
               {/* Emergency Safety Alert Card */}
               <div className="rounded-2xl border border-rose-200 bg-rose-50/70 p-6 text-left">
                 <div className="flex items-start gap-3.5">

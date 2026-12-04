@@ -14,7 +14,7 @@ const CategoriesPage = () => {
 
   return (
     <div className="bg-[#fbfdfc] text-slate-800 min-h-screen pt-20">
-      <Categories />
+      <Categories isPageHeading />
       <ClinicalSpecialtiesGrid />
       <Companions />
       <HowItWorks />

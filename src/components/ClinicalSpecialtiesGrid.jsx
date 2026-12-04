@@ -97,7 +97,7 @@ const ClinicalSpecialtiesGrid = () => {
         {/* CTA Button */}
         <div className="mt-12 text-center">
           <Link
-            to="/categories"
+            to="/professional-support"
             className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-semibold text-sm text-[#083058] bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all"
           >
             <span>View All Therapies →</span>

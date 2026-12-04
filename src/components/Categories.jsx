@@ -11,7 +11,7 @@ import {
   ArrowRight 
 } from 'lucide-react';
 
-const Categories = () => {
+const Categories = ({ isPageHeading = false }) => {
   const challenges = [
     {
       title: "Anxiety & Stress",
@@ -54,9 +54,15 @@ const Categories = () => {
           <div className="inline-block px-3 py-1 rounded-full bg-[#00839a]/10 text-[#00839a] text-xs font-semibold uppercase tracking-wider mb-3">
             Areas of Support
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-4">
-            Whatever You're Going Through, You Don't Have to Face It Alone.
-          </h2>
+          {isPageHeading ? (
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-4">
+              Online Therapy Services &amp; Mental Health Support in India
+            </h1>
+          ) : (
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-4">
+              Whatever You're Going Through, You Don't Have to Face It Alone.
+            </h2>
+          )}
           <p className="text-slate-600 text-sm sm:text-base">
             Find guidance tailored specifically to what you are experiencing today.
           </p>
@@ -83,7 +89,7 @@ const Categories = () => {
 
               <div className="mt-5 pt-4 border-t border-slate-100/60">
                 <Link
-                  to="/categories"
+                  to={`/book?category=${encodeURIComponent(item.title)}`}
                   className="text-xs font-semibold text-[#00839a] hover:text-[#083058] inline-flex items-center space-x-1 transition-colors"
                 >
                   <span>Explore support</span>
@@ -97,7 +103,7 @@ const Categories = () => {
         {/* CTA Button */}
         <div className="mt-12 text-center">
           <Link
-            to="/categories"
+            to="/companions"
             className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-semibold text-sm text-[#083058] bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all"
           >
             <span>Explore All Areas</span>

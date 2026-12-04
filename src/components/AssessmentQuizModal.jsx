@@ -25,7 +25,7 @@ const AssessmentQuizModal = () => {
 
           <div className="pt-2">
             <Link
-              to="/categories"
+              to="/first-session"
               className="inline-flex items-center space-x-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm transition-all"
             >
               <span>Start Free Assessment</span>

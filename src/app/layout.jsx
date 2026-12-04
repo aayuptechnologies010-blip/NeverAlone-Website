@@ -63,12 +63,7 @@ export const metadata = {
     },
   },
   icons: {
-    icon: [
-      { url: '/logo.png', type: 'image/png' },
-      { url: '/favicon.ico' },
-      { url: '/favicon.png', type: 'image/png' }
-    ],
-    shortcut: '/logo.png',
+    icon: '/favicon.ico',
     apple: '/logo.png',
   },
 };

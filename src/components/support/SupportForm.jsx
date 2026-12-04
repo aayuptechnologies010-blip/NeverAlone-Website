@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { getApiUrl } from '../../config/api';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Send, 
@@ -13,7 +14,6 @@ import {
   Stethoscope,
   Sparkles
 } from 'lucide-react';
-import { getApiUrl } from '../../config/api';
 
 export default function SupportForm({ category, onSelectCategory }) {
   const [formData, setFormData] = useState({
@@ -82,7 +82,7 @@ export default function SupportForm({ category, onSelectCategory }) {
 
     setIsSubmitting(true);
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://neuravia-backend.onrender.com/api';
+      const apiUrl = getApiUrl();
       await fetch(`${apiUrl}/enquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

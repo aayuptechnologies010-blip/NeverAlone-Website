@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { getApiUrl } from '../config/api';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
   ChevronLeft, 
@@ -117,7 +118,7 @@ const BookingPage = () => {
   useEffect(() => {
     const fetchTherapists = async () => {
       try {
-        const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://neuravia-backend.onrender.com/api';
+        const apiUrl = getApiUrl();
         const res = await fetch(`${apiUrl}/therapists`);
         const json = await res.json();
         if (json.success && json.data?.length > 0) {
@@ -296,7 +297,7 @@ const BookingPage = () => {
       createdAt: new Date().toISOString()
     };
 
-    const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'https://neuravia-backend.onrender.com/api';
+    const apiUrl = getApiUrl();
 
     try {
       // 1. Load Razorpay script

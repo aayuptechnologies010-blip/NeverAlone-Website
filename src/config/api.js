@@ -25,13 +25,17 @@ export const getBackendBaseUrl = () => {
 
 export const resolveImageUrl = (imgUrl, fallback = '') => {
   if (!imgUrl) return fallback;
-  if (imgUrl.startsWith('http://') || imgUrl.startsWith('https://') || imgUrl.startsWith('data:')) {
-    return imgUrl;
+  let cleanUrl = imgUrl.trim();
+  if (/^https?:\/\/(localhost|127\.0\.0\.1):5000/i.test(cleanUrl)) {
+    cleanUrl = cleanUrl.replace(/^https?:\/\/(localhost|127\.0\.0\.1):5000/i, getBackendBaseUrl());
   }
-  if (imgUrl.startsWith('/uploads/')) {
-    return `${getBackendBaseUrl()}${imgUrl}`;
+  if (cleanUrl.startsWith('http://') || cleanUrl.startsWith('https://') || cleanUrl.startsWith('data:')) {
+    return cleanUrl;
   }
-  return imgUrl;
+  if (cleanUrl.startsWith('/uploads/')) {
+    return `${getBackendBaseUrl()}${cleanUrl}`;
+  }
+  return cleanUrl;
 };
 
 export const API_BASE_URL = getApiUrl();

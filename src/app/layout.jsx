@@ -89,7 +89,7 @@ const jsonLd = {
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: '+91-8957382813',
-        contactType: 'Customer Support / Crisis Helpline',
+        contactType: 'Customer Support',
         areaServed: 'IN',
         availableLanguage: ['English', 'Hindi', 'Marathi', 'Tamil', 'Telugu', 'Bengali']
       },
@@ -180,35 +180,6 @@ const jsonLd = {
           }
         }
       ]
-    },
-    {
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        {
-          '@type': 'ListItem',
-          position: 1,
-          name: 'Home',
-          item: 'https://www.theneuravia.com'
-        },
-        {
-          '@type': 'ListItem',
-          position: 2,
-          name: 'First Session (₹499)',
-          item: 'https://www.theneuravia.com/first-session'
-        },
-        {
-          '@type': 'ListItem',
-          position: 3,
-          name: 'Companions',
-          item: 'https://www.theneuravia.com/companions'
-        },
-        {
-          '@type': 'ListItem',
-          position: 4,
-          name: 'Professional Support',
-          item: 'https://www.theneuravia.com/professional-support'
-        }
-      ]
     }
   ]
 };
@@ -230,11 +201,6 @@ export default function RootLayout({ children }) {
         {/* Geo Meta Tags for India Targetting */}
         <meta name="geo.region" content="IN" />
         <meta name="geo.placename" content="India" />
-        <meta name="target" content="all" />
-        <meta name="audience" content="all" />
-        <meta name="coverage" content="India" />
-        <meta name="distribution" content="Global" />
-        <meta name="rating" content="Safe For Kids" />
 
         {/* Structured Schema (JSON-LD) */}
         <script

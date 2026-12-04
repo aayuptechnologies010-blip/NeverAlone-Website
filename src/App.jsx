@@ -1,7 +1,7 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import { BrowserRouter as Router, Routes, Route, Outlet, useLocation } from 'react-router-dom';
+import { BrowserRouter, MemoryRouter, Routes, Route, Outlet, useLocation } from 'react-router-dom';
 
 // Public pages
 import Home from './views/Home';
@@ -96,10 +96,14 @@ function PublicLayout() {
   );
 }
 
-function App() {
+function App({ initialPath = '/' }) {
+  const isServer = typeof window === 'undefined';
+  const RouterWrapper = isServer ? MemoryRouter : BrowserRouter;
+  const routerProps = isServer ? { initialEntries: [initialPath] } : {};
+
   return (
     <TrainingProvider>
-      <Router>
+      <RouterWrapper {...routerProps}>
         <Routes>
           {/* ── Dashboard routes (own layout, no public Navbar/Footer) ── */}
           <Route path="/dashboard" element={<DashboardLayout />}>
@@ -196,7 +200,7 @@ function App() {
             <Route path="settings" element={<AdminSettings />} />
           </Route>
         </Routes>
-      </Router>
+      </RouterWrapper>
     </TrainingProvider>
   );
 }

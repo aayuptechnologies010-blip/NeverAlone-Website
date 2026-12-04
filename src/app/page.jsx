@@ -1,5 +1,4 @@
 import ClientApp from './ClientApp';
-import SeoContentShell from '../components/SeoContentShell';
 import { getSeoForPath, OG_IMAGE } from '../lib/seoData';
 
 const homeSeo = getSeoForPath('/');
@@ -29,10 +28,5 @@ export const metadata = {
 };
 
 export default function HomePage() {
-  return (
-    <>
-      <SeoContentShell pathname="/" />
-      <ClientApp />
-    </>
-  );
+  return <ClientApp pathname="/" />;
 }

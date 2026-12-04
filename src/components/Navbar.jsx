@@ -81,18 +81,8 @@ const Navbar = () => {
             })}
           </nav>
 
-          {/* Desktop Right: Login + Book a Session CTA */}
+          {/* Desktop Right: Book a Session CTA */}
           <div className="hidden md:flex items-center space-x-3">
-            <Link
-              to="/signin"
-              className={`px-4 py-2 text-sm font-semibold rounded-lg transition-colors ${
-                location.pathname === '/signin' 
-                  ? 'text-[#083058] font-bold bg-slate-100' 
-                  : 'text-slate-700 hover:text-[#083058]'
-              }`}
-            >
-              Login
-            </Link>
             <Link
               to="/book"
               className="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 whitespace-nowrap"
@@ -148,13 +138,6 @@ const Navbar = () => {
                 className="w-full py-3.5 text-center text-sm font-bold text-white bg-[#083058] hover:bg-[#0c4a6e] rounded-xl shadow-md transition-all"
               >
                 Book a Session — ₹499
-              </Link>
-              <Link
-                to="/signin"
-                onClick={() => setMobileMenuOpen(false)}
-                className="w-full py-3 text-center text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl transition-all"
-              >
-                Login to Your Space
               </Link>
             </div>
           </motion.div>

@@ -1,13 +1,8 @@
 'use client';
 
 import React from 'react';
-import dynamic from 'next/dynamic';
+import App from '../App';
 
-const App = dynamic(() => import('../App'), {
-  ssr: false,
-  loading: () => null,
-});
-
-export default function ClientApp() {
-  return <App />;
+export default function ClientApp({ pathname = '/' }) {
+  return <App initialPath={pathname} />;
 }

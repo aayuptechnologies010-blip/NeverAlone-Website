@@ -1,5 +1,4 @@
 import ClientApp from '../ClientApp';
-import SeoContentShell from '../../components/SeoContentShell';
 import { getSeoForPath, OG_IMAGE } from '../../lib/seoData';
 
 export async function generateMetadata({ params }) {
@@ -38,10 +37,5 @@ export default async function CatchAllPage({ params }) {
   const slugArray = resolvedParams?.slug || [];
   const pathname = slugArray.length > 0 ? `/${slugArray.join('/')}` : '/';
 
-  return (
-    <>
-      <SeoContentShell pathname={pathname} />
-      <ClientApp />
-    </>
-  );
+  return <ClientApp pathname={pathname} />;
 }

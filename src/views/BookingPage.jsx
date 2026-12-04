@@ -113,7 +113,7 @@ const BookingPage = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [currentStep, isSuccess]);
 
-  const [therapists, setTherapists] = useState(defaultTherapistList);
+  const [therapists, setTherapists] = useState([]);
 
   useEffect(() => {
     const fetchTherapists = async () => {

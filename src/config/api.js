@@ -28,6 +28,8 @@ export const resolveImageUrl = (imgUrl, fallback = '') => {
   let cleanUrl = imgUrl.trim();
   if (/^https?:\/\/(localhost|127\.0\.0\.1):5000/i.test(cleanUrl)) {
     cleanUrl = cleanUrl.replace(/^https?:\/\/(localhost|127\.0\.0\.1):5000/i, getBackendBaseUrl());
+  } else if (cleanUrl.startsWith('http://')) {
+    cleanUrl = cleanUrl.replace(/^http:\/\//i, 'https://');
   }
   if (cleanUrl.startsWith('http://') || cleanUrl.startsWith('https://') || cleanUrl.startsWith('data:')) {
     return cleanUrl;

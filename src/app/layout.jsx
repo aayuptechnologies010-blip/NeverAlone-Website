@@ -111,11 +111,6 @@ const jsonLd = {
         addressCountry: 'IN',
         addressRegion: 'India'
       },
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: '20.5937',
-        longitude: '78.9629'
-      },
       openingHoursSpecification: {
         '@type': 'OpeningHoursSpecification',
         dayOfWeek: [
@@ -124,11 +119,10 @@ const jsonLd = {
           'Wednesday',
           'Thursday',
           'Friday',
-          'Saturday',
-          'Sunday'
+          'Saturday'
         ],
-        opens: '00:00',
-        closes: '23:59'
+        opens: '10:00',
+        closes: '20:00'
       },
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
@@ -239,8 +233,6 @@ export default function RootLayout({ children }) {
         {/* Geo Meta Tags for India Targetting */}
         <meta name="geo.region" content="IN" />
         <meta name="geo.placename" content="India" />
-        <meta name="geo.position" content="20.5937;78.9629" />
-        <meta name="ICBM" content="20.5937, 78.9629" />
         <meta name="target" content="all" />
         <meta name="audience" content="all" />
         <meta name="coverage" content="India" />

@@ -20,7 +20,7 @@ export const seoPages = {
     ],
   },
   '/first-session': {
-    title: '₹499 First Therapy Session — 60-Minute 1-on-1 Clinical Consultation | Neuravia',
+    title: '₹499 First Therapy Session — 60-Minute 1-on-1 Clinical Consultation',
     description:
       'Book a 60-minute confidential first therapy session at ₹499. Evidence-based CBT, stress management, anxiety and relationship counselling with RCI verified practitioners.',
     keywords:
@@ -36,7 +36,7 @@ export const seoPages = {
     ],
   },
   '/companions': {
-    title: 'Find Companions & Active Listeners Online | Safe, Empathetic Voice Chat | Neuravia',
+    title: 'Find Companions & Active Listeners Online | Safe, Empathetic Voice Chat',
     description:
       'Explore certified companions and empathetic listeners available now. Private voice conversations in Hindi, English, Marathi & Tamil without judgment.',
     keywords:
@@ -52,7 +52,7 @@ export const seoPages = {
     ],
   },
   '/professional-support': {
-    title: 'Verified Clinical Psychologists & Psychotherapists in India | Neuravia',
+    title: 'Verified Clinical Psychologists & Psychotherapists in India',
     description:
       'Consult certified mental health professionals specializing in Depression, Anxiety, OCD, PTSD, ADHD & Relational Trauma. Audio consultations with total privacy.',
     keywords:
@@ -68,7 +68,7 @@ export const seoPages = {
     ],
   },
   '/categories': {
-    title: 'Therapy & Conversation Categories | Relationship, Anxiety, Family & Healing | Neuravia',
+    title: 'Therapy & Conversation Categories | Relationship, Anxiety, Family & Healing',
     description:
       'Browse specialized conversation categories: Just Talk, Relationship Advice, Family Dynamics, Career Burnout, College Life, and Mindfulness Healing.',
     keywords:
@@ -84,7 +84,7 @@ export const seoPages = {
     ],
   },
   '/pricing': {
-    title: 'Affordable Online Therapy & Emotional Support Plans | Neuravia Pricing',
+    title: 'Affordable Online Therapy & Emotional Support Plans & Pricing',
     description:
       'Transparent pricing with zero hidden fees. Single session ₹499, weekly companion passes, and monthly mental health support bundles.',
     keywords:
@@ -100,7 +100,7 @@ export const seoPages = {
     ],
   },
   '/how-it-works': {
-    title: 'How Neuravia Works — Book Confidential Online Therapy in 3 Simple Steps',
+    title: 'How Online Therapy Works — Book Confidential Care in 3 Simple Steps',
     description:
       'Choose your therapist or emotional companion, pick a convenient time slot, and connect via 100% private masked audio call.',
     keywords:
@@ -116,7 +116,7 @@ export const seoPages = {
     ],
   },
   '/book': {
-    title: 'Book Your Online Therapy or Companion Session | Neuravia',
+    title: 'Book Your Online Therapy or Companion Session',
     description:
       'Schedule your 1-on-1 private audio consultation with a verified clinical psychologist or empathetic companion on Neuravia.',
     keywords:
@@ -132,7 +132,7 @@ export const seoPages = {
     ],
   },
   '/safety': {
-    title: 'Safety, Confidentiality & 24/7 Crisis Helplines | Neuravia India',
+    title: 'Safety, Confidentiality & National Crisis Helplines in India',
     description:
       '100% encrypted audio channels, zero data sharing, and immediate access to national crisis helplines (KIRAN 1800-599-0019, Tele-MANAS 14416).',
     keywords:
@@ -148,7 +148,7 @@ export const seoPages = {
     ],
   },
   '/faq': {
-    title: 'Frequently Asked Questions & Mental Health FAQs | Neuravia',
+    title: 'Frequently Asked Questions & Mental Health FAQs',
     description:
       'Get clear answers regarding session bookings, therapist qualifications, ₹499 pricing, cancellation policies, and confidentiality.',
     keywords:
@@ -164,7 +164,7 @@ export const seoPages = {
     ],
   },
   '/about': {
-    title: 'About Neuravia — Our Mission for Accessible Mental Wellness in India',
+    title: 'About Us — Our Mission for Accessible Mental Wellness in India',
     description:
       'Learn how Neuravia is breaking mental health stigma across India by connecting individuals with qualified professionals and compassionate companions.',
     keywords:
@@ -180,7 +180,7 @@ export const seoPages = {
     ],
   },
   '/contact': {
-    title: 'Contact Neuravia Care Team | 24/7 Support & Crisis Helpline',
+    title: 'Contact Care Team — Customer Support & National Helplines',
     description:
       'Reach our dedicated care team via email, WhatsApp, or instant support ticket. 24/7 assistance for bookings and inquiries.',
     keywords:
@@ -196,7 +196,7 @@ export const seoPages = {
     ],
   },
   '/become-a-companion': {
-    title: 'Become a Companion or Listener on Neuravia | Apply Now',
+    title: 'Become a Companion or Listener — Apply Now',
     description:
       'Join Neuravia as an empathetic listener or certified mental health companion. Help people feel heard while maintaining complete privacy.',
     keywords:

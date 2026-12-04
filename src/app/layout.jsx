@@ -137,36 +137,6 @@ const jsonLd = {
           }
         ]
       }
-    },
-    {
-      '@type': 'FAQPage',
-      '@id': 'https://www.theneuravia.com/#faq',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'How does therapy work?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Your session is a confidential 1-on-1 private online consultation with a qualified psychologist or counsellor starting at ₹499.'
-          }
-        },
-        {
-          '@type': 'Question',
-          name: 'Are my sessions confidential?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains 100% confidential.'
-          }
-        },
-        {
-          '@type': 'Question',
-          name: 'How long is one session?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Each therapy session is up to 50 minutes long.'
-          }
-        }
-      ]
     }
   ]
 };

@@ -13,7 +13,7 @@ const PricingPage = () => {
   return (
     <div className="bg-[#fbfdfc] text-slate-800 min-h-screen pt-16">
       <div className="pt-8">
-        <Pricing />
+        <Pricing isPageHeading />
         <WhyNeuravia />
         <FAQ />
         <FinalCTA />

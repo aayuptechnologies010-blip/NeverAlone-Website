@@ -4,7 +4,7 @@ import { getSeoForPath, OG_IMAGE } from '../lib/seoData';
 const homeSeo = getSeoForPath('/');
 
 export const metadata = {
-  title: homeSeo.title,
+  title: { absolute: homeSeo.title },
   description: homeSeo.description,
   keywords: homeSeo.keywords,
   alternates: {
@@ -27,6 +27,46 @@ export const metadata = {
   },
 };
 
+const homeFaqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  '@id': 'https://www.theneuravia.com/#faq',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How does therapy work?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Your session is a confidential 1-on-1 private online consultation with a qualified psychologist or counsellor starting at ₹499.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Are my sessions confidential?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains 100% confidential.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How long is one session?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Each therapy session is up to 50 minutes long.',
+      },
+    },
+  ],
+};
+
 export default function HomePage() {
-  return <ClientApp pathname="/" />;
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}
+      />
+      <ClientApp pathname="/" />
+    </>
+  );
 }

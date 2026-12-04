@@ -11,7 +11,7 @@ export default function FaqPage() {
 
   return (
     <div className="min-h-screen bg-[#fbfdfc] font-sans text-slate-800 pt-20">
-      <FAQ />
+      <FAQ isPageHeading />
       <WhyNeuravia />
       <FinalCTA />
       <EmergencySupport />

@@ -92,7 +92,7 @@ const defaultPlans = [
     }
   ];
 
-const Pricing = () => {
+const Pricing = ({ isPageHeading = false }) => {
   const [plans, setPlans] = useState(defaultPlans);
 
   useEffect(() => {
@@ -136,9 +136,15 @@ const Pricing = () => {
           <div className="inline-block px-3 py-1 rounded-full bg-[#00839a]/10 text-[#00839a] text-xs font-semibold uppercase tracking-wider mb-3">
             Simple & Transparent Pricing
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
-            Professional Support, Made Accessible.
-          </h2>
+          {isPageHeading ? (
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
+              Professional Support, Made Accessible.
+            </h1>
+          ) : (
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
+              Professional Support, Made Accessible.
+            </h2>
+          )}
           <p className="text-slate-600 text-sm sm:text-base">
             Start with one session or choose a plan that supports your longer journey.
           </p>

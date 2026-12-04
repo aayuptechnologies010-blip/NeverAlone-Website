@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 
-const FAQ = () => {
+const FAQ = ({ isPageHeading = false }) => {
   const [openIndex, setOpenIndex] = useState(null);
 
   const faqs = [
@@ -57,9 +57,15 @@ const FAQ = () => {
           <div className="inline-block px-3 py-1 rounded-full bg-[#00839a]/10 text-[#00839a] text-xs font-semibold uppercase tracking-wider mb-3">
             Got Questions?
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
-            Frequently Asked Questions
-          </h2>
+          {isPageHeading ? (
+            <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
+              Frequently Asked Questions
+            </h1>
+          ) : (
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
+              Frequently Asked Questions
+            </h2>
+          )}
           <p className="text-slate-600 text-sm sm:text-base">
             Everything you need to know about starting your therapy journey with Neuravia.
           </p>

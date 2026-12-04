@@ -113,7 +113,7 @@ const defaultTherapists = [
 ];
 
 const Companions = () => {
-  const [therapists, setTherapists] = useState(defaultTherapists);
+  const [therapists, setTherapists] = useState([]);
   const [selectedTherapist, setSelectedTherapist] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const navigate = useNavigate();
@@ -202,6 +202,7 @@ const Companions = () => {
                     <img 
                       src={t.image} 
                       alt={t.name}
+                      loading="lazy"
                       className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300" 
                     />
                   </div>

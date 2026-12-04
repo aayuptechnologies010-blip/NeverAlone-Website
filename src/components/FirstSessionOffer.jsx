@@ -43,6 +43,7 @@ const FirstSessionOffer = () => {
                   <img
                     src="/images/neuravia-wellbeing.jpg"
                     alt="Peaceful mental wellbeing and mindfulness"
+                    loading="lazy"
                     className="w-full h-full object-cover"
                   />
                 </div>

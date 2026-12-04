@@ -91,11 +91,7 @@ const jsonLd = {
         contactType: 'Customer Support',
         areaServed: 'IN',
         availableLanguage: ['English', 'Hindi', 'Marathi', 'Tamil', 'Telugu', 'Bengali']
-      },
-      sameAs: [
-        'https://instagram.com/theneuravia.com',
-        'https://facebook.com/theneuravia.com'
-      ]
+      }
     },
     {
       '@type': 'MedicalBusiness',
@@ -104,7 +100,7 @@ const jsonLd = {
       image: 'https://www.theneuravia.com/logo.png',
       url: 'https://www.theneuravia.com',
       telephone: '+91-8957382813',
-      priceRange: '₹499 - ₹2999',
+      priceRange: '₹499 - ₹10000',
       address: {
         '@type': 'PostalAddress',
         addressCountry: 'IN',
@@ -129,14 +125,14 @@ const jsonLd = {
         itemListElement: [
           {
             '@type': 'Offer',
-            name: 'First Therapy Session (60 Min)',
+            name: 'Single Therapy Session (50 Min)',
             price: '499',
             priceCurrency: 'INR'
           },
           {
             '@type': 'Offer',
-            name: 'Emotional Companion Conversation',
-            price: '199',
+            name: '6 Session Plan',
+            price: '2500',
             priceCurrency: 'INR'
           }
         ]
@@ -148,34 +144,26 @@ const jsonLd = {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'What happens in the first therapy session at Neuravia?',
+          name: 'How does therapy work?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Your first session is a 60-minute confidential 1-on-1 private audio consultation with a qualified psychologist or counsellor at ₹499. You explore your emotional challenges, get practical CBT tools, and plan gentle steps without long commitments.'
+            text: 'Your session is a confidential 1-on-1 private online consultation with a qualified psychologist or counsellor starting at ₹499.'
           }
         },
         {
           '@type': 'Question',
-          name: 'How much does online therapy cost in India?',
+          name: 'Are my sessions confidential?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'At Neuravia, a complete 60-minute single therapy consultation is priced at flat ₹499 with no hidden fees or mandatory long-term packages.'
+            text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains 100% confidential.'
           }
         },
         {
           '@type': 'Question',
-          name: 'Is Neuravia therapy completely private and anonymous?',
+          name: 'How long is one session?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes, all sessions take place over encrypted private audio connections. No video is required and your personal identity remains 100% confidential.'
-          }
-        },
-        {
-          '@type': 'Question',
-          name: 'Which languages are supported by Neuravia therapists?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Therapists and companions on Neuravia are fluent in Hindi, English, Marathi, Tamil, Telugu, and Bengali.'
+            text: 'Each therapy session is up to 50 minutes long.'
           }
         }
       ]

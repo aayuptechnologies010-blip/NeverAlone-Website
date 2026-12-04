@@ -65,7 +65,7 @@ const ProfileHero = ({ companion }) => {
           
           {/* Left: Premium Image */}
           <motion.div 
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             className="w-full md:w-1/3 lg:w-2/5 shrink-0"
           >
@@ -84,7 +84,7 @@ const ProfileHero = ({ companion }) => {
 
           {/* Right: Profile Details */}
           <motion.div 
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             className="w-full md:w-2/3 lg:w-3/5"
           >

@@ -31,7 +31,7 @@ export default function ModuleListening() {
   };
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl">
       {/* Header */}
       <div className="mb-2">
         <p className="text-xs font-bold text-electric-cyan uppercase tracking-widest mb-2">Module 01</p>

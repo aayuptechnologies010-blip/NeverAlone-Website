@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 
 const CounsellingServiceSection = () => {
-  const whatsappUrl = "https://wa.me/919876543210?text=Hi%20Neuravia%2C%20I%20would%20like%20to%20book%20a%20counselling%20session.";
+  const whatsappUrl = "https://wa.me/918957382813?text=Hi%20Neuravia%2C%20I%20would%20like%20to%20book%20a%20counselling%20session.";
 
   return (
     <section className="py-16 relative bg-brand-950 overflow-hidden border-t border-white/10">
@@ -26,7 +26,7 @@ const CounsellingServiceSection = () => {
         
         {/* Container with warm styling & glass border */}
         <motion.div 
-          initial={{ opacity: 0, y: 25 }}
+          initial={{ opacity: 1, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
@@ -39,7 +39,7 @@ const CounsellingServiceSection = () => {
             
             {/* Left Column: Visual Artwork Card */}
             <motion.div 
-              initial={{ opacity: 0, scale: 0.96 }}
+              initial={{ opacity: 1, scale: 0.96 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 }}

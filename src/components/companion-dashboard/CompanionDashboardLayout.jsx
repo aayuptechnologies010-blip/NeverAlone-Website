@@ -95,7 +95,7 @@ function CompanionDashboardShell() {
         {mobileOpen && (
           <>
             <motion.div
-              initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
+              initial={{ opacity: 1 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
               className="fixed inset-0 bg-black/60 z-50 lg:hidden"
               onClick={() => setMobileOpen(false)}
             />
@@ -193,7 +193,7 @@ function CompanionDashboardShell() {
                 <AnimatePresence>
                   {showNotifs && (
                     <motion.div
-                      initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 10 }}
+                      initial={{ opacity: 1, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 10 }}
                       className="absolute right-0 top-12 w-80 bg-brand-900 border border-white/10 rounded-2xl shadow-2xl overflow-hidden z-50"
                     >
                       <div className="p-4 border-b border-white/5">

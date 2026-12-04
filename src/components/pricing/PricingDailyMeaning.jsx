@@ -9,7 +9,7 @@ const PricingDailyMeaning = () => {
         
         <div className="text-center mb-6">
           <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="text-2xl md:text-4xl font-bold text-gray-900 mb-1"
@@ -17,7 +17,7 @@ const PricingDailyMeaning = () => {
             How does your time work?
           </motion.h2>
           <motion.p 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
@@ -31,7 +31,7 @@ const PricingDailyMeaning = () => {
           
           {/* Left Side: Daily 60 Minutes */}
           <motion.div 
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
@@ -90,7 +90,7 @@ const PricingDailyMeaning = () => {
 
           {/* Right Side: Extra Hour */}
           <motion.div 
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}

@@ -59,7 +59,7 @@ const PricingTransparency = () => {
         
         <div className="text-center mb-8">
           <motion.div 
-            initial={{ opacity: 0, y: 10 }}
+            initial={{ opacity: 1, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="inline-flex items-center gap-1.5 bg-white border border-gray-200 px-3 py-1 rounded-full text-gray-600 text-[10px] font-bold uppercase tracking-widest mb-3 shadow-sm"
@@ -69,7 +69,7 @@ const PricingTransparency = () => {
           </motion.div>
           
           <motion.h2 
-            initial={{ opacity: 0, y: 10 }}
+            initial={{ opacity: 1, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
@@ -79,7 +79,7 @@ const PricingTransparency = () => {
           </motion.h2>
           
           <motion.p
-            initial={{ opacity: 0, y: 10 }}
+            initial={{ opacity: 1, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
@@ -95,7 +95,7 @@ const PricingTransparency = () => {
             {points.map((point, idx) => (
               <motion.div 
                 key={idx} 
-                initial={{ opacity: 0, x: 30, y: 10 }}
+                initial={{ opacity: 1, x: 30, y: 10 }}
                 whileInView={{ opacity: 1, x: 0, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.1, type: "spring", stiffness: 100, damping: 20 }}

@@ -43,7 +43,7 @@ export default function AboutCategories() {
           {categories.map((cat, index) => (
             <motion.div
               key={cat.title}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
@@ -60,7 +60,7 @@ export default function AboutCategories() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Flirty Mode */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="bg-gradient-to-br from-romantic-DEFAULT/10 to-dream-purple/10 border border-romantic-DEFAULT/20 rounded-3xl p-8"
@@ -79,7 +79,7 @@ export default function AboutCategories() {
 
           {/* Professional Support */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="bg-electric-cyan/5 border border-electric-cyan/20 rounded-3xl p-8"

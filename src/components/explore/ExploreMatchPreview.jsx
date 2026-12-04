@@ -41,7 +41,7 @@ const ExploreMatchPreview = () => {
 
         <div className="text-center mb-8">
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="text-2xl md:text-3xl font-bold text-white mb-2"
@@ -68,7 +68,7 @@ const ExploreMatchPreview = () => {
             {step <= 3 && (
               <motion.div
                 key={`step-${step}`}
-                initial={{ opacity: 0, x: 30 }}
+                initial={{ opacity: 1, x: 30 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: -30 }}
                 className="max-w-xl mx-auto text-center w-full"
@@ -118,7 +118,7 @@ const ExploreMatchPreview = () => {
             {step === 4 && (
               <motion.div
                 key="step4"
-                initial={{ opacity: 0, scale: 0.95 }}
+                initial={{ opacity: 1, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 className="w-full text-center"
               >
@@ -129,7 +129,7 @@ const ExploreMatchPreview = () => {
                   {companions.map((comp, idx) => (
                     <motion.div
                       key={idx}
-                      initial={{ opacity: 0, y: 20 }}
+                      initial={{ opacity: 1, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: idx * 0.1 }}
                       onClick={() => {

@@ -9,7 +9,7 @@ export default function NextConversationCard({ conversation }) {
   if (!conversation) {
     return (
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 1, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
         className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-6 md:p-8"
@@ -36,7 +36,7 @@ export default function NextConversationCard({ conversation }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 1, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5 }}
       className="rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.03] backdrop-blur-md p-6 md:p-8 relative overflow-hidden"

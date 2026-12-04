@@ -74,7 +74,7 @@ const InteractiveQuestion = () => {
               {!selectedMood ? (
                 <motion.div
                   key="empty"
-                  initial={{ opacity: 0, scale: 0.98 }}
+                  initial={{ opacity: 1, scale: 0.98 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.3 }}
@@ -108,7 +108,7 @@ const InteractiveQuestion = () => {
               ) : (
                 <motion.div
                   key={selectedMood}
-                  initial={{ opacity: 0, scale: 0.98 }}
+                  initial={{ opacity: 1, scale: 0.98 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0 }}
                   transition={{ duration: 0.3 }}
@@ -136,7 +136,7 @@ const InteractiveQuestion = () => {
                     {demoCompanions[selectedMood]?.map((companion, idx) => (
                       <motion.div 
                         key={idx}
-                        initial={{ opacity: 0, y: 12 }}
+                        initial={{ opacity: 1, y: 12 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ delay: idx * 0.1 }}
                         className="bg-brand-950/70 hover:bg-brand-950/90 backdrop-blur-md border border-white/10 hover:border-romantic-DEFAULT/40 p-4 rounded-xl flex items-center justify-between transition-all duration-300 group"

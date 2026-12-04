@@ -19,7 +19,7 @@ export default function BookStepTime({ selectedDate, selectedTime, preferences, 
   });
 
   return (
-    <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="max-w-2xl mx-auto">
+    <motion.div initial={{ opacity: 1, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="max-w-2xl mx-auto">
       <div className="text-center mb-8">
         <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-electric-cyan/10 text-electric-cyan"><Clock3 className="h-6 w-6" /></div>
         <h2 className="text-3xl font-semibold text-white mb-2">Choose a time that feels manageable</h2>

@@ -7,7 +7,7 @@ export default function CompanionEarnings() {
   const completed = demoConversations.filter(c => c.status === 'completed');
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-4xl space-y-8">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-4xl space-y-8">
       <div>
         <h1 className="text-3xl font-bold text-white mb-1">Earnings</h1>
         <p className="text-gray-400">Track earnings from completed conversations once the platform's payout system is connected.</p>

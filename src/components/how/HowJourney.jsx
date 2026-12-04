@@ -21,7 +21,7 @@ const HowJourney = () => {
                 {['Just Talk', 'Relationship', 'Family', 'Career', 'College', 'Flirty Mode'].map((cat, i) => (
                   <motion.div 
                     key={cat}
-                    initial={{ opacity: 0, y: 10 }}
+                    initial={{ opacity: 1, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ delay: i * 0.1 }}
                     className={`px-4 py-2 rounded-xl text-sm font-medium ${i === 0 ? 'bg-white text-brand-950' : 'bg-brand-950 border border-white/10 text-gray-300'}`}

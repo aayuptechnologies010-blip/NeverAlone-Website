@@ -18,11 +18,11 @@ const EmergencySupport = () => {
 
         <div className="pt-2">
           <a
-            href="tel:9152987821"
+            href="tel:8957382813"
             className="inline-flex items-center space-x-2 px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-rose-600 hover:bg-rose-700 shadow-sm transition-all"
           >
             <PhoneCall size={15} />
-            <span>KIRAN Helpline (24/7): 1800-599-0019</span>
+            <span>Neuravia Helpline: +91 89573 82813</span>
           </a>
         </div>
 

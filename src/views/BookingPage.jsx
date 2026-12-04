@@ -399,7 +399,7 @@ const BookingPage = () => {
     return (
       <div className="bg-[#fbfdfc] min-h-screen py-16 px-4 sm:px-6 lg:px-8 text-slate-800 flex items-center justify-center">
         <motion.div 
-          initial={{ opacity: 0, scale: 0.96 }}
+          initial={{ opacity: 1, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.4 }}
           className="max-w-xl w-full bg-white border border-slate-200/80 rounded-3xl p-8 sm:p-10 shadow-xl text-center relative overflow-hidden"
@@ -638,7 +638,7 @@ const BookingPage = () => {
             {currentStep === 1 && (
               <motion.div
                 key="step-1"
-                initial={{ opacity: 0, y: 15 }}
+                initial={{ opacity: 1, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -15 }}
                 transition={{ duration: 0.3 }}
@@ -752,7 +752,7 @@ const BookingPage = () => {
             {currentStep === 2 && (
               <motion.div
                 key="step-2"
-                initial={{ opacity: 0, y: 15 }}
+                initial={{ opacity: 1, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -15 }}
                 transition={{ duration: 0.3 }}
@@ -895,7 +895,7 @@ const BookingPage = () => {
                   {/* If user requested specific therapist, provide input inline */}
                   {bookingState.therapistType === 'specific_request' && (
                     <motion.div
-                      initial={{ opacity: 0, height: 0 }}
+                      initial={{ opacity: 1, height: 0 }}
                       animate={{ opacity: 1, height: 'auto' }}
                       className="p-4 bg-slate-50 border border-slate-200 rounded-2xl"
                     >
@@ -941,7 +941,7 @@ const BookingPage = () => {
             {currentStep === 3 && (
               <motion.form
                 key="step-3"
-                initial={{ opacity: 0, y: 15 }}
+                initial={{ opacity: 1, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -15 }}
                 transition={{ duration: 0.3 }}

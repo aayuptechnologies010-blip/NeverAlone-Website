@@ -20,7 +20,7 @@ const PricingHero = () => {
       <div className="max-w-3xl mx-auto px-4 relative z-10">
         {/* Badge */}
         <motion.div 
-          initial={{ opacity: 0, y: -20 }}
+          initial={{ opacity: 1, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           className="inline-flex items-center gap-1.5 bg-white/5 border border-white/10 backdrop-blur-md text-white text-[10px] md:text-xs font-semibold uppercase tracking-wider px-3 py-1.5 rounded-full mb-6 shadow-xl"
         >
@@ -30,7 +30,7 @@ const PricingHero = () => {
         
         {/* Heading */}
         <motion.h1 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
           className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-4 leading-tight tracking-tight"
@@ -44,7 +44,7 @@ const PricingHero = () => {
         
         {/* Supporting text with gradient highlight */}
         <motion.p 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
           className="text-gray-300 text-sm md:text-base mb-8 max-w-xl mx-auto font-medium"
@@ -54,7 +54,7 @@ const PricingHero = () => {
         
         {/* Trust badges */}
         <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }}
+          initial={{ opacity: 1, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 0.3 }}
           className="flex flex-wrap justify-center gap-2 md:gap-4 mb-8 text-gray-300 text-xs md:text-sm font-medium"
@@ -66,7 +66,7 @@ const PricingHero = () => {
         
         {/* Reassurance */}
         <motion.p 
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5 }}
           className="text-gray-500 text-[10px] md:text-xs tracking-wide uppercase"

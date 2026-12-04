@@ -17,7 +17,7 @@ const PricingCategories = () => {
       <div className="max-w-5xl mx-auto px-3 sm:px-5 lg:px-8 relative z-10">
         
         <motion.h2 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-3xl md:text-5xl font-bold text-gray-900 mb-1"
@@ -26,7 +26,7 @@ const PricingCategories = () => {
         </motion.h2>
         
         <motion.p 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
@@ -39,7 +39,7 @@ const PricingCategories = () => {
           {categories.map((cat, index) => (
             <motion.div 
               key={cat.name}
-              initial={{ opacity: 0, scale: 0.9, y: 20 }}
+              initial={{ opacity: 1, scale: 0.9, y: 20 }}
               whileInView={{ opacity: 1, scale: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, type: "spring", stiffness: 200, damping: 20 }}
@@ -60,7 +60,7 @@ const PricingCategories = () => {
         </div>
 
         <motion.p 
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.6 }}

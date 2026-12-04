@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 export default function TrainingGuidelines() {
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl">
       <h1 className="text-3xl font-bold text-white mb-3">Companion Guidelines</h1>
       <p className="text-gray-400 mb-10">Core principles every companion should follow.</p>
 

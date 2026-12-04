@@ -17,7 +17,7 @@ export default function CompanionOnboarding() {
   return (
     <div className="min-h-screen bg-brand-950 font-sans text-warm-white flex items-center justify-center px-4 py-24">
       <motion.div
-        initial={{ opacity: 0, y: 20 }}
+        initial={{ opacity: 1, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         className="max-w-2xl w-full text-center"
       >

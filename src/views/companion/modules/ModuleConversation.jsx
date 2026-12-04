@@ -31,7 +31,7 @@ export default function ModuleConversation() {
   };
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl">
       <p className="text-xs font-bold text-electric-cyan uppercase tracking-widest mb-2">Module 02</p>
       <h1 className="text-3xl md:text-4xl font-bold text-white mb-4">A conversation shouldn't feel like an interview.</h1>
       <p className="text-gray-400 leading-relaxed mb-10">

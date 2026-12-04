@@ -21,7 +21,7 @@ export default function FaqHero({ searchQuery, onSearchChange, onChipClick }) {
       <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
         {/* Badge */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 mb-8"
@@ -33,7 +33,7 @@ export default function FaqHero({ searchQuery, onSearchChange, onChipClick }) {
 
         {/* Heading */}
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
           className="text-3xl md:text-3xl lg:text-6xl font-semibold text-white leading-tight mb-6"
@@ -44,7 +44,7 @@ export default function FaqHero({ searchQuery, onSearchChange, onChipClick }) {
 
         {/* Subheading */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
           className="text-lg text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed"
@@ -54,7 +54,7 @@ export default function FaqHero({ searchQuery, onSearchChange, onChipClick }) {
 
         {/* Search */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
           className="max-w-2xl mx-auto relative group"
@@ -73,7 +73,7 @@ export default function FaqHero({ searchQuery, onSearchChange, onChipClick }) {
 
         {/* Popular Chips */}
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.5 }}
           className="mt-8 flex flex-wrap justify-center gap-3 max-w-3xl mx-auto"

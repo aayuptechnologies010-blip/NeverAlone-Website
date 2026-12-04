@@ -37,7 +37,7 @@ const PricingRecommendation = () => {
           {selectedOption && (
             <motion.div
               key={selectedOption.id}
-              initial={{ opacity: 0, y: 10 }}
+              initial={{ opacity: 1, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
               className="bg-gradient-to-br from-brand-900 to-brand-950 border border-white/10 p-8 rounded-[2rem] max-w-sm mx-auto shadow-2xl"

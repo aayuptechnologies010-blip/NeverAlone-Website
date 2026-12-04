@@ -7,7 +7,7 @@ import { CreditCard } from 'lucide-react';
 export default function CurrentPlanCard({ plan }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 1, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: 0.15 }}
       className="rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-6"

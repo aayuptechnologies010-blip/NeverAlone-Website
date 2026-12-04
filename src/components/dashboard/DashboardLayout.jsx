@@ -29,7 +29,7 @@ export default function DashboardLayout() {
             {/* Overlay */}
             <motion.div
               key="overlay"
-              initial={{ opacity: 0 }}
+              initial={{ opacity: 1 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               className="fixed inset-0 z-40 bg-black/50 backdrop-blur-sm"

@@ -18,7 +18,7 @@ export default function CompanionConversations() {
   });
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-4xl space-y-6">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-4xl space-y-6">
       <div>
         <h1 className="text-3xl font-bold text-white mb-1">My Conversations</h1>
         <p className="text-gray-400">View and manage your conversations.</p>

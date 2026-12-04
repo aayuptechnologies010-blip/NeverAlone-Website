@@ -60,7 +60,7 @@ export default function StepCategories({ data, updateData, errors }) {
 
   return (
     <motion.div
-      initial={{ opacity: 0, x: 20 }}
+      initial={{ opacity: 1, x: 20 }}
       animate={{ opacity: 1, x: 0 }}
       exit={{ opacity: 0, x: -20 }}
     >
@@ -110,7 +110,7 @@ export default function StepCategories({ data, updateData, errors }) {
       <AnimatePresence>
         {showFlirtyConsent && (
           <motion.div
-            initial={{ opacity: 0, height: 0, marginTop: 0 }}
+            initial={{ opacity: 1, height: 0, marginTop: 0 }}
             animate={{ opacity: 1, height: 'auto', marginTop: 32 }}
             exit={{ opacity: 0, height: 0, marginTop: 0 }}
             className="overflow-hidden"

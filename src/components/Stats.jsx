@@ -16,7 +16,7 @@ const Stats = () => {
           {stats.map((stat, index) => (
             <motion.div 
               key={index}
-              initial={{ opacity: 0, scale: 0.9 }}
+              initial={{ opacity: 1, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}

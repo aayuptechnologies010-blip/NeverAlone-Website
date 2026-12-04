@@ -9,7 +9,7 @@ export default function TrainingProgress() {
   const pct = Math.round((completedCount / requiredCount) * 100);
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl">
       <h1 className="text-3xl font-bold text-white mb-3">Training Progress</h1>
       <p className="text-gray-400 mb-10">Track your module completion status.</p>
 

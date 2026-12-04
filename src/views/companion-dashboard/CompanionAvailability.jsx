@@ -62,7 +62,7 @@ export default function CompanionAvailability() {
   };
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl space-y-8">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl space-y-8">
       <div>
         <h1 className="text-3xl font-bold text-white mb-1">When are you available?</h1>
         <p className="text-gray-400">Keep your schedule accurate so conversations can be booked at times that work for you.</p>

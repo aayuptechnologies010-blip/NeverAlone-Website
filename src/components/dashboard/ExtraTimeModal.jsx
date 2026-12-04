@@ -20,7 +20,7 @@ export default function ExtraTimeModal({ isOpen, onClose, price = 199, duration 
           {/* Overlay */}
           <motion.div
             key="overlay"
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm"
@@ -30,7 +30,7 @@ export default function ExtraTimeModal({ isOpen, onClose, price = 199, duration 
           {/* Modal */}
           <motion.div
             key="modal"
-            initial={{ opacity: 0, scale: 0.95, y: 20 }}
+            initial={{ opacity: 1, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
             transition={{ duration: 0.2 }}
@@ -72,7 +72,7 @@ export default function ExtraTimeModal({ isOpen, onClose, price = 199, duration 
                 </>
               ) : (
                 <motion.div
-                  initial={{ opacity: 0, scale: 0.9 }}
+                  initial={{ opacity: 1, scale: 0.9 }}
                   animate={{ opacity: 1, scale: 1 }}
                   className="text-center py-4"
                 >

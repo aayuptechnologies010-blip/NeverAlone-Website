@@ -58,7 +58,7 @@ const ExploreMoodSelector = () => {
 
         <div className="text-center mb-8">
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="text-2xl md:text-3xl font-bold text-white mb-2"
@@ -93,7 +93,7 @@ const ExploreMoodSelector = () => {
             {!selectedMood ? (
               <motion.p
                 key="empty"
-                initial={{ opacity: 0 }}
+                initial={{ opacity: 1 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 className="text-gray-400 font-serif italic text-base md:text-lg text-center px-4"
@@ -103,7 +103,7 @@ const ExploreMoodSelector = () => {
             ) : (
               <motion.div
                 key={selectedMood.id}
-                initial={{ opacity: 0, y: 15, scale: 0.98 }}
+                initial={{ opacity: 1, y: 15, scale: 0.98 }}
                 animate={{ opacity: 1, y: 0, scale: 1 }}
                 exit={{ opacity: 0, y: -15, scale: 0.98 }}
                 transition={{ duration: 0.3 }}

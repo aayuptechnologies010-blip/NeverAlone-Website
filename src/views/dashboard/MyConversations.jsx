@@ -129,7 +129,7 @@ export default function MyConversations() {
     <>
       {/* Header */}
       <motion.div
-        initial={{ opacity: 0, y: 12 }}
+        initial={{ opacity: 1, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
         className="mb-6"
@@ -251,7 +251,7 @@ export default function MyConversations() {
           filtered.map((conv) => (
             <motion.div
               key={conv.id}
-              initial={{ opacity: 0, y: 8 }}
+              initial={{ opacity: 1, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.3 }}
             >

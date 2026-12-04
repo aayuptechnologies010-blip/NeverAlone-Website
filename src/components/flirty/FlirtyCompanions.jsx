@@ -23,7 +23,7 @@ export default function FlirtyCompanions({ companions, selectedVibe }) {
           {selectedVibe && (
             <motion.div
               key="results-header"
-              initial={{ opacity: 0, y: 10 }}
+              initial={{ opacity: 1, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -10 }}
               className="text-center mb-12"
@@ -44,7 +44,7 @@ export default function FlirtyCompanions({ companions, selectedVibe }) {
               <motion.div
                 key={companion.id}
                 layout
-                initial={{ opacity: 0, scale: 0.9 }}
+                initial={{ opacity: 1, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.4, delay: index * 0.1 }}

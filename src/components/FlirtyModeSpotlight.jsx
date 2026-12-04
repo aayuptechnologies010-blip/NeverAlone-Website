@@ -32,7 +32,7 @@ const FlirtyModeSpotlight = () => {
             {/* Left Side */}
             <div>
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
               >
@@ -48,7 +48,7 @@ const FlirtyModeSpotlight = () => {
                 {vibes.map((vibe, index) => (
                   <motion.div 
                     key={index}
-                    initial={{ opacity: 0, x: -20 }}
+                    initial={{ opacity: 1, x: -20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: index * 0.1 }}
@@ -63,7 +63,7 @@ const FlirtyModeSpotlight = () => {
               </div>
 
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 1, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.4 }}
@@ -80,7 +80,7 @@ const FlirtyModeSpotlight = () => {
 
             {/* Right Side: Boundaries Box */}
             <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 1, scale: 0.95 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               className="lg:ml-auto w-full max-w-sm mt-8 lg:mt-0"

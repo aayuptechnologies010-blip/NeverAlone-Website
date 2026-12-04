@@ -55,7 +55,7 @@ export default function CallFeedbackPage() {
     <div className="min-h-screen bg-brand-950 text-warm-white flex flex-col justify-center py-10 px-4 sm:px-6">
       <div className="mx-auto max-w-lg w-full">
         {!submitted ? (
-          <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
+          <motion.div initial={{ opacity: 1, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4 }}>
             {/* Header / Companion Info */}
             <div className="mb-6 flex items-center justify-between p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
               <div className="flex items-center gap-3">
@@ -202,7 +202,7 @@ export default function CallFeedbackPage() {
             </div>
           </motion.div>
         ) : (
-          <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.5 }} className="flex flex-col items-center pt-8 text-center">
+          <motion.div initial={{ opacity: 1, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.5 }} className="flex flex-col items-center pt-8 text-center">
             <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-full border border-emerald-500/20 bg-emerald-500/10">
               <CheckCircle2 className="h-8 w-8 text-emerald-400" />
             </div>

@@ -38,7 +38,7 @@ export default function FaqList({ faqs, isSearching, onClearSearch }) {
     <div className="flex-1">
       {isSearching && (
         <motion.div
-          initial={{ opacity: 0, y: -10 }}
+          initial={{ opacity: 1, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           className="mb-6 text-sm font-medium text-electric-cyan"
         >

@@ -10,7 +10,7 @@ export default function FlirtyHero({ onScrollToVibe }) {
       <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
         {/* Badge */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-romantic-DEFAULT/30 bg-romantic-DEFAULT/10 mb-8"
@@ -20,7 +20,7 @@ export default function FlirtyHero({ onScrollToVibe }) {
 
         {/* Heading */}
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-3xl md:text-6xl lg:text-7xl font-semibold text-white leading-tight mb-6"
@@ -34,7 +34,7 @@ export default function FlirtyHero({ onScrollToVibe }) {
 
         {/* Subheading */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto leading-relaxed"
@@ -44,7 +44,7 @@ export default function FlirtyHero({ onScrollToVibe }) {
 
         {/* Actions */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10"
@@ -65,7 +65,7 @@ export default function FlirtyHero({ onScrollToVibe }) {
 
         {/* Rules line */}
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.5 }}
           className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs md:text-sm text-gray-500 font-medium uppercase tracking-wider"

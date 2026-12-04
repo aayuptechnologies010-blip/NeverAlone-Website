@@ -70,7 +70,7 @@ const SignIn = () => {
 
       <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10">
         <motion.div 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           className="flex justify-center"
         >
@@ -79,7 +79,7 @@ const SignIn = () => {
           </div>
         </motion.div>
         <motion.h2 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.1 }}
           className="mt-2 text-center text-3xl font-semibold text-white font-display"
@@ -87,7 +87,7 @@ const SignIn = () => {
           Welcome back
         </motion.h2>
         <motion.p 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2 }}
           className="mt-2 text-center text-sm text-gray-400"
@@ -100,7 +100,7 @@ const SignIn = () => {
       </div>
 
       <motion.div 
-        initial={{ opacity: 0, y: 30 }}
+        initial={{ opacity: 1, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.3 }}
         className="mt-8 sm:mx-auto sm:w-full sm:max-w-md relative z-10 px-4 sm:px-0"

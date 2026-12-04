@@ -35,7 +35,7 @@ const CompanionCard = ({ companion }) => {
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 1, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       whileHover={{ y: -5 }}
       className="bg-brand-900/60 backdrop-blur-sm border border-white/10 rounded-[2rem] overflow-hidden group hover:border-white/20 hover:shadow-[0_10px_40px_rgba(0,0,0,0.5)] transition-all duration-300 flex flex-col h-full relative"

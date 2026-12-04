@@ -18,7 +18,7 @@ export default function AboutProfSupport() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Card 1: Friendly Conversation */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="bg-brand-950 border border-white/10 rounded-3xl p-8 lg:p-10 flex flex-col"
@@ -57,7 +57,7 @@ export default function AboutProfSupport() {
 
           {/* Card 2: Professional Support */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="bg-electric-cyan/5 border border-electric-cyan/20 rounded-3xl p-8 lg:p-10 flex flex-col relative overflow-hidden"

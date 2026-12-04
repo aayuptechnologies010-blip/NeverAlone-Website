@@ -128,7 +128,7 @@ export default function CallPage() {
           callState === CALL_STATES.READY) && (
           <motion.div
             key="precall"
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
@@ -145,7 +145,7 @@ export default function CallPage() {
         {callState === CALL_STATES.ACTIVE && (
           <motion.div
             key="active"
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4 }}
@@ -169,7 +169,7 @@ export default function CallPage() {
         {callState === CALL_STATES.ENDED && (
           <motion.div
             key="ended"
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.4 }}

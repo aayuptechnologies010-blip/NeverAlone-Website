@@ -119,7 +119,7 @@ export default function AdminLayout() {
       <AnimatePresence>
         {mobileOpen && (
           <>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 bg-black/60 z-50 lg:hidden" onClick={() => setMobileOpen(false)} />
+            <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 bg-black/60 z-50 lg:hidden" onClick={() => setMobileOpen(false)} />
             <motion.aside initial={{ x: -280 }} animate={{ x: 0 }} exit={{ x: -280 }} className="fixed inset-y-0 left-0 w-64 bg-brand-900 border-r border-white/10 z-50 lg:hidden flex flex-col overflow-y-auto">
               <div className="h-16 flex items-center justify-between px-6 border-b border-white/5">
                 <span className="text-lg font-semibold text-white tracking-wide">Neuravia</span>

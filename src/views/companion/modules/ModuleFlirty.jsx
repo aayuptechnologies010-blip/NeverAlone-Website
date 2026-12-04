@@ -29,7 +29,7 @@ export default function ModuleFlirty() {
   };
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl">
       <div className="flex items-center gap-3 mb-2">
         <p className="text-xs font-bold text-romantic-pink uppercase tracking-widest">Module 06</p>
         <span className="px-2 py-0.5 rounded-full bg-romantic-DEFAULT/10 border border-romantic-DEFAULT/20 text-romantic-200 text-xs font-semibold">

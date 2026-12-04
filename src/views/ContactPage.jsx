@@ -26,9 +26,9 @@ const contactMethods = [
   {
     icon: MessageSquare,
     title: "WhatsApp Helpdesk",
-    value: "+91 98765 43210",
+    value: "+91 89573 82813",
     desc: "Direct support for active bookings",
-    action: "https://wa.me/919876543210",
+    action: "https://wa.me/918957382813",
     actionLabel: "Chat on WhatsApp"
   },
   {
@@ -206,7 +206,7 @@ export default function ContactPage() {
                         </button>
                         {isOpen && (
                           <motion.p
-                            initial={{ opacity: 0, height: 0 }}
+                            initial={{ opacity: 1, height: 0 }}
                             animate={{ opacity: 1, height: 'auto' }}
                             className="mt-2 text-xs text-slate-600 leading-relaxed"
                           >

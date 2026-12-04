@@ -8,7 +8,7 @@ export default function ProfessionalApplyLanding() {
     <div className="bg-brand-950 min-h-screen text-warm-white pb-20">
       <div className="max-w-4xl mx-auto px-4 md:px-8 pt-20">
         
-        <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center mb-16">
+        <motion.div initial={{ opacity: 1, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-center mb-16">
           <span className="inline-block px-3 py-1 rounded-full bg-electric-cyan/10 border border-electric-cyan/20 text-electric-cyan text-xs font-bold uppercase tracking-widest mb-6">
             Professional Support
           </span>
@@ -30,7 +30,7 @@ export default function ProfessionalApplyLanding() {
         </motion.div>
 
         {/* Important Notice */}
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.1 }} className="bg-brand-900 border border-electric-cyan/20 rounded-3xl p-8 md:p-12 mb-12">
+        <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} transition={{ delay: 0.1 }} className="bg-brand-900 border border-electric-cyan/20 rounded-3xl p-8 md:p-12 mb-12">
           <div className="flex flex-col md:flex-row gap-8 items-start">
             <div className="w-16 h-16 rounded-2xl bg-electric-cyan/10 flex items-center justify-center flex-shrink-0">
               <AlertCircle className="w-8 h-8 text-electric-cyan" />
@@ -46,7 +46,7 @@ export default function ProfessionalApplyLanding() {
         </motion.div>
 
         {/* Who Should Apply */}
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="bg-white/5 border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
+        <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="bg-white/5 border border-white/10 rounded-3xl p-8 md:p-12 mb-12">
           <h2 className="text-2xl font-bold text-white mb-6">Who is this application for?</h2>
           <p className="text-lg text-gray-400 leading-relaxed mb-8">
             This application is intended for professionals who have relevant qualifications and credentials appropriate to the professional support they intend to provide.
@@ -58,7 +58,7 @@ export default function ProfessionalApplyLanding() {
         </motion.div>
 
         {/* Application Process */}
-        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }} className="mb-16">
+        <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }} className="mb-16">
           <h2 className="text-2xl font-bold text-white mb-8 text-center">Application Process</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
             <ProcessStep num="01" title="Professional Details" icon={UserCheck} />

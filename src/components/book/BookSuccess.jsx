@@ -13,7 +13,7 @@ const BookSuccess = ({ state }) => {
 
   return (
     <motion.div
-      initial={{ opacity: 0, scale: 0.95 }}
+      initial={{ opacity: 1, scale: 0.95 }}
       animate={{ opacity: 1, scale: 1 }}
       className="max-w-xl mx-auto text-center"
     >

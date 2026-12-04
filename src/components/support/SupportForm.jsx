@@ -113,7 +113,7 @@ export default function SupportForm({ category, onSelectCategory }) {
         {!isSuccess ? (
           <motion.div
             key="form"
-            initial={{ opacity: 0 }}
+            initial={{ opacity: 1 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
           >
@@ -294,7 +294,7 @@ export default function SupportForm({ category, onSelectCategory }) {
         ) : (
           <motion.div
             key="success"
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 1, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             className="py-12 flex flex-col items-center text-center"
           >

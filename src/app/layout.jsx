@@ -87,7 +87,7 @@ const jsonLd = {
       description: 'Neuravia is India’s premier online psychological therapy and emotional companionship platform offering 1-on-1 confidential audio sessions.',
       contactPoint: {
         '@type': 'ContactPoint',
-        telephone: '+91-1800-599-0019',
+        telephone: '+91-8957382813',
         contactType: 'Customer Support / Crisis Helpline',
         areaServed: 'IN',
         availableLanguage: ['English', 'Hindi', 'Marathi', 'Tamil', 'Telugu', 'Bengali']
@@ -103,7 +103,7 @@ const jsonLd = {
       name: 'Neuravia Mental Wellness & Therapy India',
       image: 'https://www.theneuravia.com/logo.png',
       url: 'https://www.theneuravia.com',
-      telephone: '+91-1800-599-0019',
+      telephone: '+91-8957382813',
       priceRange: '₹499 - ₹2999',
       address: {
         '@type': 'PostalAddress',

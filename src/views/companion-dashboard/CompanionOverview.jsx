@@ -18,7 +18,7 @@ export default function CompanionOverview() {
   }
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-5xl space-y-8">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-5xl space-y-8">
       {/* Today header */}
       <div>
         <h1 className="text-3xl font-bold text-white mb-1">Today</h1>
@@ -172,7 +172,7 @@ function ApprovalPending({ status }) {
   const msg = messages[status] || messages['approval-pending'];
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-xl mx-auto py-16 text-center">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-xl mx-auto py-16 text-center">
       <div className="w-20 h-20 rounded-full bg-yellow-500/10 flex items-center justify-center mx-auto mb-6">
         <Clock className="w-10 h-10 text-yellow-400" />
       </div>

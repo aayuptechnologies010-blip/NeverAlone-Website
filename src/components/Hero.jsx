@@ -14,7 +14,7 @@ const Hero = () => {
         <div className="text-center max-w-4xl mx-auto pt-16">
           
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center gap-2 mb-6"
@@ -26,7 +26,7 @@ const Hero = () => {
           </motion.div>
 
           <motion.h1 
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 1, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-3xl md:text-6xl lg:text-7xl font-semibold text-brand-950 tracking-tight leading-tight mb-6"
@@ -36,7 +36,7 @@ const Hero = () => {
           </motion.h1>
 
           <motion.p 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
             className="mt-6 text-xl text-brand-700 leading-relaxed max-w-2xl mx-auto mb-6"
@@ -45,7 +45,7 @@ const Hero = () => {
           </motion.p>
 
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
             className="flex flex-col sm:flex-row items-center justify-center gap-4"
@@ -66,7 +66,7 @@ const Hero = () => {
           </motion.div>
 
           <motion.div 
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.5 }}
             className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm text-brand-600 max-w-3xl mx-auto border-t border-brand-200 pt-8"

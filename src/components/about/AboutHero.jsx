@@ -12,7 +12,7 @@ export default function AboutHero() {
       <div className="relative z-10 max-w-5xl mx-auto px-4 text-center">
         {/* Badge */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-romantic-DEFAULT/20 bg-romantic-DEFAULT/5 mb-8"
@@ -24,7 +24,7 @@ export default function AboutHero() {
 
         {/* Heading */}
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-3xl md:text-3xl lg:text-7xl font-semibold text-white leading-tight mb-6"
@@ -37,7 +37,7 @@ export default function AboutHero() {
 
         {/* Subheading */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg md:text-xl text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed"
@@ -47,7 +47,7 @@ export default function AboutHero() {
 
         {/* Actions */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10"
@@ -68,7 +68,7 @@ export default function AboutHero() {
 
         {/* Trust Indicators */}
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.5 }}
           className="flex flex-wrap items-center justify-center gap-3 text-xs md:text-sm text-gray-500 uppercase tracking-widest font-medium"
@@ -84,7 +84,7 @@ export default function AboutHero() {
 
         {/* Visual Composition */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 1, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.6 }}
           className="mt-20 relative max-w-4xl mx-auto h-[300px] md:h-[400px] flex items-center justify-center"

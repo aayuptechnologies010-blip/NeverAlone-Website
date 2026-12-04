@@ -6,7 +6,7 @@ const moduleIds = ['listening', 'natural-conversation', 'advice-boundaries', 're
 
 export default function TrainingModules() {
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-4xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-4xl">
       <h1 className="text-3xl font-bold text-white mb-3">All Modules</h1>
       <p className="text-gray-400 mb-10">Browse and complete each training module.</p>
 

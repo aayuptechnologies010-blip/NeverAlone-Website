@@ -15,7 +15,7 @@ export default function TrainingReview() {
 
   if (!allRequiredComplete && !trainingComplete) {
     return (
-      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl py-12 text-center">
+      <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl py-12 text-center">
         <h2 className="text-2xl font-bold text-white mb-4">Complete all required modules first.</h2>
         <p className="text-gray-400 mb-8">You need to finish every required training module before reviewing and completing training.</p>
         <Link to="/companion/training" className="px-6 py-3 rounded-full text-sm font-semibold text-brand-950 bg-electric-cyan hover:bg-electric-cyan/90 transition-colors">
@@ -28,7 +28,7 @@ export default function TrainingReview() {
   if (trainingComplete) {
     return (
       <motion.div
-        initial={{ opacity: 0, scale: 0.95 }}
+        initial={{ opacity: 1, scale: 0.95 }}
         animate={{ opacity: 1, scale: 1 }}
         className="max-w-2xl mx-auto py-16 text-center"
       >
@@ -86,7 +86,7 @@ export default function TrainingReview() {
   };
 
   return (
-    <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="max-w-3xl">
+    <motion.div initial={{ opacity: 1 }} animate={{ opacity: 1 }} className="max-w-3xl">
       <h1 className="text-3xl md:text-4xl font-bold text-white mb-3">Training Review</h1>
       <p className="text-gray-400 mb-10">You've completed all required modules. Review the core principles and acknowledge the guidelines.</p>
 

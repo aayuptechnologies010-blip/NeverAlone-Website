@@ -15,7 +15,7 @@ const categories = [
 const BookStepConversation = ({ selectedCategory, onSelect }) => {
   return (
     <motion.div
-      initial={{ opacity: 0, x: 20 }}
+      initial={{ opacity: 1, x: 20 }}
       animate={{ opacity: 1, x: 0 }}
       exit={{ opacity: 0, x: -20 }}
       className="max-w-2xl mx-auto"
@@ -53,7 +53,7 @@ const BookStepConversation = ({ selectedCategory, onSelect }) => {
       
       {selectedCategory === 'Professional Support' && (
         <motion.div 
-          initial={{ opacity: 0, height: 0 }}
+          initial={{ opacity: 1, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
           className="mt-6 p-4 bg-slate-800/30 border border-slate-700 rounded-xl flex items-start gap-3"
         >

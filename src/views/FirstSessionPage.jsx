@@ -212,7 +212,7 @@ export default function FirstSessionPage() {
             
             {/* Left Content Column */}
             <motion.div 
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
               className="lg:col-span-7 text-left"
@@ -288,7 +288,7 @@ export default function FirstSessionPage() {
 
             {/* Right Interactive Single Session Offer Card */}
             <motion.div 
-              initial={{ opacity: 0, scale: 0.95 }}
+              initial={{ opacity: 1, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: 0.1 }}
               className="lg:col-span-5"
@@ -828,7 +828,7 @@ export default function FirstSessionPage() {
                   </button>
                   {isOpen && (
                     <motion.p
-                      initial={{ opacity: 0, height: 0 }}
+                      initial={{ opacity: 1, height: 0 }}
                       animate={{ opacity: 1, height: 'auto' }}
                       exit={{ opacity: 0, height: 0 }}
                       className="mt-3 text-sm leading-relaxed text-gray-300"

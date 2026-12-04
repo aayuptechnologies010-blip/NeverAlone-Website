@@ -11,7 +11,7 @@ export default function FlirtyConsentGate({ onConsent }) {
     <AnimatePresence>
       <motion.div
         key="flirty-consent"
-        initial={{ opacity: 0 }}
+        initial={{ opacity: 1 }}
         animate={{ opacity: 1 }}
         exit={{ opacity: 0, y: -20 }}
         transition={{ duration: 0.5 }}

@@ -24,7 +24,7 @@ const SafetyPreview = () => {
           
           <div className="lg:w-5/12 text-center lg:text-left relative z-10">
             <motion.h2 
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight"
@@ -33,7 +33,7 @@ const SafetyPreview = () => {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-electric-cyan to-blue-500">Stay protected.</span>
             </motion.h2>
             <motion.p 
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
@@ -42,7 +42,7 @@ const SafetyPreview = () => {
               Your safety and privacy are our top priorities. We use advanced technology to ensure every conversation is secure.
             </motion.p>
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 1, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
@@ -72,7 +72,7 @@ const SafetyPreview = () => {
                 return (
                   <motion.div 
                     key={index}
-                    initial={{ opacity: 0, scale: 0.9 }}
+                    initial={{ opacity: 1, scale: 0.9 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ delay: index * 0.1 }}

@@ -16,7 +16,7 @@ export default function BookStepPlan({ selectedPlan, onSelect, isProfessional, s
 
   if (isProfessional) {
     return (
-      <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="max-w-3xl mx-auto">
+      <motion.div initial={{ opacity: 1, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="max-w-3xl mx-auto">
         <div className="text-center mb-8">
           <h2 className="text-3xl font-semibold text-white mb-2">Review your professional session</h2>
           <p className="text-gray-400">The fee and duration below are from the professional profile you selected.</p>
@@ -39,7 +39,7 @@ export default function BookStepPlan({ selectedPlan, onSelect, isProfessional, s
   }
 
   return (
-    <motion.div initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="max-w-3xl mx-auto">
+    <motion.div initial={{ opacity: 1, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} className="max-w-3xl mx-auto">
       <div className="text-center mb-8">
         <h2 className="text-3xl font-semibold text-white mb-2">How would you like to continue?</h2>
         <p className="text-gray-400">Choose a companion plan to get 1 hour every day.</p>

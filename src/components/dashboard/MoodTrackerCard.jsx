@@ -73,7 +73,7 @@ export default function MoodTrackerCard() {
       <AnimatePresence mode="wait">
         {isSaved ? (
           <motion.div 
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 1, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
             className="py-6 text-center"
@@ -116,7 +116,7 @@ export default function MoodTrackerCard() {
             {/* Note input */}
             {selectedMood && (
               <motion.div
-                initial={{ opacity: 0, height: 0 }}
+                initial={{ opacity: 1, height: 0 }}
                 animate={{ opacity: 1, height: 'auto' }}
                 className="space-y-2 pt-1"
               >

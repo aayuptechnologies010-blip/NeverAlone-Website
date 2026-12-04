@@ -89,7 +89,7 @@ export default function ProfessionalApplication() {
           <AnimatePresence mode="wait">
             <motion.div
               key={step}
-              initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} transition={{ duration: 0.2 }}
+              initial={{ opacity: 1, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }} transition={{ duration: 0.2 }}
             >
               {step === 1 && <Step1BasicDetails data={formData} update={updateData} />}
               {step === 2 && <Step2ProfBackground data={formData} update={updateData} />}

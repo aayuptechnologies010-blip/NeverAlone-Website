@@ -35,7 +35,7 @@ export default function SafetyNotAllowed() {
             {notAllowed.map((item, index) => (
               <motion.div
                 key={item}
-                initial={{ opacity: 0, x: -10 }}
+                initial={{ opacity: 1, x: -10 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.05 }}

@@ -41,7 +41,7 @@ export default function FlirtyBoundaries() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-6">
           {/* Allowed */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
@@ -65,7 +65,7 @@ export default function FlirtyBoundaries() {
 
           {/* Not Allowed */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}

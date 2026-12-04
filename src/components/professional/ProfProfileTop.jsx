@@ -11,7 +11,7 @@ export default function ProfProfileTop({ professional, onBook }) {
         <div className="flex flex-col md:flex-row gap-8 lg:gap-6 items-start">
           {/* Image */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
+            initial={{ opacity: 1, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.5 }}
             className="w-full md:w-1/3 max-w-sm mx-auto md:mx-0"
@@ -28,7 +28,7 @@ export default function ProfProfileTop({ professional, onBook }) {
 
           {/* Info */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
             className="flex-1 w-full"

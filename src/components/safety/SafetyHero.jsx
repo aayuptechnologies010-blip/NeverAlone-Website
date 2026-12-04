@@ -19,7 +19,7 @@ export default function SafetyHero({ onReadGuidelines, onReport }) {
       <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
         {/* Badge */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-electric-cyan/30 bg-electric-cyan/10 backdrop-blur-md mb-8 shadow-[0_0_15px_rgba(34,211,238,0.2)]"
@@ -32,7 +32,7 @@ export default function SafetyHero({ onReadGuidelines, onReport }) {
 
         {/* Heading */}
         <motion.h1
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6 tracking-tight drop-shadow-lg"
@@ -43,7 +43,7 @@ export default function SafetyHero({ onReadGuidelines, onReport }) {
 
         {/* Subheading */}
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg md:text-xl text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed font-medium"
@@ -53,7 +53,7 @@ export default function SafetyHero({ onReadGuidelines, onReport }) {
 
         {/* Actions */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-5 mb-14"
@@ -74,7 +74,7 @@ export default function SafetyHero({ onReadGuidelines, onReport }) {
 
         {/* Trust Indicators */}
         <motion.div
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.6, delay: 0.5 }}
           className="flex flex-wrap justify-center gap-6 md:gap-12 max-w-4xl mx-auto bg-brand-900/50 backdrop-blur-md border border-white/10 rounded-3xl p-6"

@@ -15,7 +15,7 @@ const PricingFinalCTA = () => {
 
       <div className="relative z-10 max-w-4xl mx-auto">
         <motion.p 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           className="text-gray-500 font-serif italic mb-6 text-xl"
@@ -24,7 +24,7 @@ const PricingFinalCTA = () => {
         </motion.p>
         
         <motion.h2 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.1 }}
@@ -37,7 +37,7 @@ const PricingFinalCTA = () => {
         </motion.h2>
         
         <motion.p 
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
@@ -47,7 +47,7 @@ const PricingFinalCTA = () => {
         </motion.p>
         
         <motion.div 
-          initial={{ opacity: 0, scale: 0.95 }}
+          initial={{ opacity: 1, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.3 }}
@@ -68,7 +68,7 @@ const PricingFinalCTA = () => {
         </motion.div>
 
         <motion.div 
-          initial={{ opacity: 0 }}
+          initial={{ opacity: 1 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ delay: 0.5 }}

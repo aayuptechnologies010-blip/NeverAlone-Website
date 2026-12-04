@@ -22,7 +22,7 @@ const HeroSection = () => {
           
           {/* Left Column: Heading, Copy & CTAs */}
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 1, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className="lg:col-span-7 text-left space-y-6"
@@ -34,7 +34,7 @@ const HeroSection = () => {
 
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#083058] leading-[1.2] tracking-tight font-display">
-              A Safe Space for Your Mind, Heart &amp; Wellbeing.
+              Online Therapy &amp; Mental Health Counselling in India
             </h1>
 
             {/* Description */}
@@ -75,7 +75,7 @@ const HeroSection = () => {
 
           {/* Right Column: Hero Visual Photography */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.96 }}
+            initial={{ opacity: 1, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="lg:col-span-5"

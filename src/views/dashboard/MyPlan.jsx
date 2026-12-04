@@ -11,7 +11,7 @@ export default function MyPlan() {
   return (
     <>
       <motion.div
-        initial={{ opacity: 0, y: 12 }}
+        initial={{ opacity: 1, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
         className="mb-8"
@@ -25,7 +25,7 @@ export default function MyPlan() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {/* Current Plan */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
           className="rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.03] backdrop-blur-md p-6 md:p-8 relative overflow-hidden"
@@ -67,7 +67,7 @@ export default function MyPlan() {
 
         {/* Extra Time */}
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 1, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
           className="rounded-2xl border border-white/10 bg-gradient-to-br from-electric-cyan/5 to-dream-purple/5 backdrop-blur-md p-6 md:p-8"

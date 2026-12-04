@@ -115,16 +115,6 @@ export default function SEOHead({ pathname = '/' }) {
       }
       metaKeywords.content = currentMeta.keywords;
 
-      // Enforce Logo Favicon dynamically
-      let iconLink = document.querySelector('link[rel="icon"]');
-      if (!iconLink) {
-        iconLink = document.createElement('link');
-        iconLink.rel = 'icon';
-        document.head.appendChild(iconLink);
-      }
-      iconLink.type = 'image/png';
-      iconLink.href = '/logo.png';
-
       // Update canonical link (reuse existing tag to avoid duplicates)
       let linkCanonical = document.querySelector('link[rel="canonical"]');
       if (!linkCanonical) {

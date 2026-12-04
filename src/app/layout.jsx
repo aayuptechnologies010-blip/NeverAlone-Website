@@ -29,9 +29,6 @@ export const metadata = {
     address: false,
     telephone: false,
   },
-  alternates: {
-    canonical: 'https://www.theneuravia.com',
-  },
   openGraph: {
     title: 'Neuravia — Confidential Therapy & Emotional Companions',
     description: 'Book a ₹499 single session with verified clinical therapists. Safe, non-judgmental, same-day audio sessions across India.',
@@ -39,10 +36,19 @@ export const metadata = {
     siteName: 'Neuravia',
     locale: 'en_IN',
     type: 'website',
+    images: [
+      {
+        url: 'https://www.theneuravia.com/logo.png',
+        width: 512,
+        height: 512,
+        alt: 'Neuravia — Mental Health & Emotional Support',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Neuravia — Online Therapy & Compassionate Care',
+    images: ['https://www.theneuravia.com/logo.png'],
     description: 'Talk with verified clinical psychologists & companions. Private 1-on-1 audio sessions from ₹499.',
   },
   robots: {

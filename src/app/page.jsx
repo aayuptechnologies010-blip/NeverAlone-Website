@@ -1,5 +1,6 @@
 import ClientApp from './ClientApp';
 import { getSeoForPath, OG_IMAGE } from '../lib/seoData';
+import { faqItems } from '../lib/faqData';
 
 const homeSeo = getSeoForPath('/');
 
@@ -31,32 +32,14 @@ const homeFaqJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   '@id': 'https://www.theneuravia.com/#faq',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'How does therapy work?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Your session is a confidential 1-on-1 private online consultation with a qualified psychologist or counsellor starting at ₹499.',
-      },
+  mainEntity: faqItems.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: item.a,
     },
-    {
-      '@type': 'Question',
-      name: 'Are my sessions confidential?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains strictly confidential.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How long is one session?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Each therapy session is up to 50 minutes long.',
-      },
-    },
-  ],
+  })),
 };
 
 export default function HomePage() {

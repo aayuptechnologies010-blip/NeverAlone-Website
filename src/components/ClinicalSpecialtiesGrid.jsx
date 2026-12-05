@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useState } from 'react';
+import EnquiryModal from './EnquiryModal';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { 
@@ -12,6 +13,7 @@ import {
 } from 'lucide-react';
 
 const ClinicalSpecialtiesGrid = () => {
+  const [enquiryService, setEnquiryService] = useState(null);
   const services = [
     {
       title: "Individual Therapy",
@@ -82,13 +84,14 @@ const ClinicalSpecialtiesGrid = () => {
               </div>
 
               <div className="mt-5 pt-4 border-t border-slate-200/50">
-                <Link
-                  to="/first-session"
-                  className="text-xs font-semibold text-[#00839a] hover:text-[#083058] inline-flex items-center space-x-1 transition-colors"
+                <button
+                  type="button"
+                  onClick={() => setEnquiryService({ name: item.title, price: '' })}
+                  className="text-xs font-semibold text-[#00839a] hover:text-[#083058] inline-flex items-center space-x-1 transition-colors cursor-pointer"
                 >
                   <span>Book for this service</span>
                   <ArrowRight size={13} />
-                </Link>
+                </button>
               </div>
             </motion.div>
           ))}
@@ -97,14 +100,19 @@ const ClinicalSpecialtiesGrid = () => {
         {/* CTA Button */}
         <div className="mt-12 text-center">
           <Link
-            to="/professional-support"
+            to="/book"
             className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-semibold text-sm text-[#083058] bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all"
           >
-            <span>View All Therapies →</span>
+            <span>Book Enquiry →</span>
           </Link>
         </div>
 
       </div>
+      <EnquiryModal
+        isOpen={Boolean(enquiryService)}
+        onClose={() => setEnquiryService(null)}
+        selectedPlan={enquiryService}
+      />
     </section>
   );
 };

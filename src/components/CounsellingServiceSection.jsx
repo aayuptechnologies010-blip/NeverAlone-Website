@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useState } from 'react';
+import EnquiryModal from './EnquiryModal';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { 
@@ -14,6 +15,7 @@ import {
 } from 'lucide-react';
 
 const CounsellingServiceSection = () => {
+  const [enquiryOpen, setEnquiryOpen] = useState(false);
   const whatsappUrl = "https://wa.me/918957382813?text=Hi%20Neuravia%2C%20I%20would%20like%20to%20book%20a%20counselling%20session.";
 
   return (
@@ -137,14 +139,15 @@ const CounsellingServiceSection = () => {
                   <ArrowRight size={17} />
                 </a>
 
-                {/* Direct Booking on Web */}
-                <Link
-                  to="/first-session"
-                  className="flex items-center justify-center space-x-2 px-6 py-4 rounded-2xl font-bold text-base text-slate-900 bg-white hover:bg-slate-100 shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0"
+                {/* Direct Booking Enquiry on Web */}
+                <button
+                  type="button"
+                  onClick={() => setEnquiryOpen(true)}
+                  className="flex items-center justify-center space-x-2 px-6 py-4 rounded-2xl font-bold text-base text-slate-900 bg-white hover:bg-slate-100 shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
                 >
                   <Calendar size={18} className="text-emerald-700" />
-                  <span>Book Appointment</span>
-                </Link>
+                  <span>Book Enquiry</span>
+                </button>
               </div>
 
               {/* Subtext reassurance */}
@@ -159,6 +162,11 @@ const CounsellingServiceSection = () => {
         </motion.div>
 
       </div>
+      <EnquiryModal
+        isOpen={enquiryOpen}
+        onClose={() => setEnquiryOpen(false)}
+        selectedPlan={{ name: 'Counselling Service Enquiry', price: '' }}
+      />
     </section>
   );
 };

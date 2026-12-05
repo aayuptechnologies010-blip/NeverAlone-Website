@@ -4,9 +4,6 @@ export default function sitemap() {
   const routes = [
     '',
     '/about',
-    '/first-session',
-    '/companions',
-    '/professional-support',
     '/categories',
     '/pricing',
     '/how-it-works',
@@ -14,6 +11,8 @@ export default function sitemap() {
     '/safety',
     '/faq',
     '/contact',
+    '/privacy',
+    '/terms',
     '/become-a-companion',
   ];
 

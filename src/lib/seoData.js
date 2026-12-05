@@ -188,10 +188,10 @@ export const seoPages = {
     canonical: `${BASE_URL}/contact`,
     h1: 'Contact Neuravia Care Team',
     intro:
-      'Reach our dedicated care team via email (care@neuravia.in) or support ticket for 24/7 assistance.',
+      'Reach our dedicated care team via email (neuravia.support@gmail.com) or support ticket for 24/7 assistance.',
     services: [
       '24/7 Booking & Technical Support',
-      'Email: care@neuravia.in',
+      'Email: neuravia.support@gmail.com',
       'Therapist & Companion Onboarding Inquiries',
     ],
   },

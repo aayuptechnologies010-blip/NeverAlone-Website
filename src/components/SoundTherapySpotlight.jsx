@@ -77,7 +77,7 @@ const SoundTherapySpotlight = () => {
 
               <div className="pt-3 border-t border-slate-100/80">
                 <Link
-                  to="/first-session"
+                  to="/book"
                   className="text-xs font-semibold text-[#083058] hover:text-[#00839a] inline-flex items-center space-x-1 transition-colors"
                 >
                   <span>Read article</span>

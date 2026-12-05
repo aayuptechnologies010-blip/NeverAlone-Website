@@ -34,11 +34,11 @@ const HowItWorks = () => {
   return (
     <section id="how-it-works" className="py-8 sm:py-10 bg-white border-b border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
           <div className="inline-block px-3 py-1 rounded-full bg-[#083058]/5 text-[#083058] text-xs font-semibold uppercase tracking-wider mb-3">
-            Simple 4-Step Process
+            Simple 3-Step Process
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
             Starting Therapy Is Easier Than You Think.
@@ -46,6 +46,34 @@ const HowItWorks = () => {
           <p className="text-slate-600 text-sm sm:text-base">
             No complicated paperwork. Just supportive care when you need it.
           </p>
+        </div>
+
+        {/* 3-Step Visual Flowchart */}
+        <div className="mb-10 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-white shadow-sm hover:shadow-md transition-shadow">
+            <img
+              src="/images/step-1.jpg"
+              alt="Step 1: Book Enquiry or Pick a Slot"
+              loading="lazy"
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-white shadow-sm hover:shadow-md transition-shadow">
+            <img
+              src="/images/step-2.jpg"
+              alt="Step 2: Private Care Matching"
+              loading="lazy"
+              className="w-full h-auto object-cover"
+            />
+          </div>
+          <div className="rounded-2xl overflow-hidden border border-slate-200/80 bg-white shadow-sm hover:shadow-md transition-shadow">
+            <img
+              src="/images/step-3.jpg"
+              alt="Step 3: 1-on-1 Confidential Session"
+              loading="lazy"
+              className="w-full h-auto object-cover"
+            />
+          </div>
         </div>
 
         {/* 4 Steps Grid */}
@@ -76,10 +104,10 @@ const HowItWorks = () => {
         {/* CTA */}
         <div className="mt-12 text-center">
           <Link
-            to="/first-session"
+            to="/book"
             className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-semibold text-sm text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all"
           >
-            <span>Find My Therapist →</span>
+            <span>Book Your Session →</span>
           </Link>
         </div>
 

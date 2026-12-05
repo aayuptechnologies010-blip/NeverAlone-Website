@@ -9,6 +9,8 @@ import About from './views/About';
 import CategoriesPage from './views/CategoriesPage';
 import PricingPage from './views/PricingPage';
 import SafetyPage from './views/SafetyPage';
+import PrivacyPolicyPage from './views/PrivacyPolicyPage';
+import TermsPage from './views/TermsPage';
 import CompanionsPage from './views/CompanionsPage';
 import CompanionProfilePage from './views/CompanionProfilePage';
 import HowItWorksPage from './views/HowItWorksPage';
@@ -78,6 +80,7 @@ import TrainingModulePage from './views/companion/TrainingModulePage';
 import TrainingReview from './views/companion/TrainingReview';
 
 import SEOHead from './components/SEOHead';
+import GoogleAnalytics from './components/GoogleAnalytics';
 
 // Public layout wrapper (Navbar + Footer + SEOHead)
 function PublicLayout() {
@@ -85,6 +88,7 @@ function PublicLayout() {
   return (
     <div className="min-h-screen flex flex-col font-sans selection:bg-brand-500 selection:text-white bg-white">
       <SEOHead pathname={location.pathname} />
+      <GoogleAnalytics />
       <Navbar />
       <main className="flex-grow pt-16 sm:pt-20">
         <Outlet />
@@ -147,7 +151,7 @@ function App({ initialPath = '/' }) {
           {/* ── Public routes (with Navbar + Footer) ── */}
           <Route element={<PublicLayout />}>
             <Route path="/" element={<Home />} />
-            <Route path="/first-session" element={<FirstSessionPage />} />
+            {/* <Route path="/first-session" element={<FirstSessionPage />} /> */}
             <Route path="/about" element={<About />} />
             <Route path="/faq" element={<FaqPage />} />
             <Route path="/contact" element={<ContactPage />} />
@@ -158,12 +162,14 @@ function App({ initialPath = '/' }) {
             <Route path="/categories" element={<CategoriesPage />} />
             <Route path="/pricing" element={<PricingPage />} />
             <Route path="/safety" element={<SafetyPage />} />
-            <Route path="/companions" element={<CompanionsPage />} />
-            <Route path="/companions/:id" element={<CompanionProfilePage />} />
+            <Route path="/privacy" element={<PrivacyPolicyPage />} />
+            <Route path="/terms" element={<TermsPage />} />
+            {/* <Route path="/companions" element={<CompanionsPage />} /> */}
+            {/* <Route path="/companions/:id" element={<CompanionProfilePage />} /> */}
             <Route path="/how-it-works" element={<HowItWorksPage />} />
             <Route path="/book" element={<BookingPage />} />
-            <Route path="/professional-support" element={<ProfessionalSupportPage />} />
-            <Route path="/professionals/:id" element={<ProfessionalProfilePage />} />
+            {/* <Route path="/professional-support" element={<ProfessionalSupportPage />} /> */}
+            {/* <Route path="/professionals/:id" element={<ProfessionalProfilePage />} /> */}
             
             <Route path="/professional-support/apply" element={<ProfessionalApplyLanding />} />
           </Route>

@@ -113,6 +113,7 @@ const defaultTherapists = [
 ];
 
 const Companions = () => {
+  return null;
   const [therapists, setTherapists] = useState([]);
   const [selectedTherapist, setSelectedTherapist] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);

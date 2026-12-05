@@ -34,7 +34,7 @@ export default function GeoCoverageSection() {
           </div>
 
           <Link
-            to="/first-session"
+            to="/book"
             className="mt-4 md:mt-0 inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white text-white hover:text-brand-950 font-bold px-5 py-2.5 text-xs transition-all border border-white/10"
           >
             <span>Book ₹499 Session Anywhere</span>
@@ -46,7 +46,7 @@ export default function GeoCoverageSection() {
           {topCities.map((item, idx) => (
             <Link
               key={idx}
-              to="/first-session"
+              to="/book"
               className="p-3.5 rounded-2xl bg-brand-950/70 border border-white/10 hover:border-pink-500/40 hover:bg-brand-900 transition-all flex flex-col justify-between group"
             >
               <div className="flex items-center justify-between mb-2">

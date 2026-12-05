@@ -103,10 +103,10 @@ const Categories = ({ isPageHeading = false }) => {
         {/* CTA Button */}
         <div className="mt-12 text-center">
           <Link
-            to="/companions"
+            to="/book"
             className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-semibold text-sm text-[#083058] bg-white border border-slate-200 hover:bg-slate-50 shadow-sm transition-all"
           >
-            <span>Explore All Areas</span>
+            <span>Book Enquiry</span>
             <ArrowRight size={16} />
           </Link>
         </div>

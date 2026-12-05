@@ -45,7 +45,7 @@ export default function QuickActions() {
           </button>
 
           <Link
-            to="/first-session"
+            to="/book"
             className="flex flex-col items-center gap-2 p-3 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 transition-colors text-center group"
           >
             <Calendar className="w-5 h-5 text-gray-400 group-hover:text-romantic-pink transition-colors" />

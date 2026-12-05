@@ -1,4 +1,6 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { useFirstSessionPrice } from '../lib/useFirstSessionPrice';
+import EnquiryModal from './EnquiryModal';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ArrowRight, UserCheck } from 'lucide-react';
@@ -23,19 +25,19 @@ const FinalCTA = () => {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Link
-                to="/first-session"
+                to="/book"
                 className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm sm:text-base text-[#083058] bg-white hover:bg-slate-100 shadow-md transition-all flex items-center justify-center space-x-2"
               >
-                <span>Book Your Session — ₹499</span>
+                <span>Book Your Session — ₹{useFirstSessionPrice()}</span>
                 <ArrowRight size={16} />
               </Link>
 
               <Link
-                to="/#therapists"
+                to="/contact"
                 className="w-full sm:w-auto px-7 py-4 rounded-xl font-semibold text-sm sm:text-base text-white bg-white/10 hover:bg-white/20 border border-white/20 transition-all flex items-center justify-center space-x-2"
               >
                 <UserCheck size={16} />
-                <span>Find a Therapist</span>
+                <span>Contact Support</span>
               </Link>
             </div>
           </div>

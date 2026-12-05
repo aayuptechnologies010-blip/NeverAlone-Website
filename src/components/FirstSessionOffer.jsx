@@ -1,4 +1,5 @@
 import React from 'react';
+import { useFirstSessionPrice } from '../lib/useFirstSessionPrice';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Sparkles, ArrowRight } from 'lucide-react';
@@ -28,7 +29,7 @@ const FirstSessionOffer = () => {
 
               <div className="pt-3">
                 <Link
-                  to="/first-session"
+                  to="/book"
                   className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all"
                 >
                   <span>Start Your Journey →</span>
@@ -49,7 +50,7 @@ const FirstSessionOffer = () => {
                 </div>
                 <div className="mt-3 px-3 py-1.5 flex items-center justify-between text-xs text-slate-600">
                   <span className="font-semibold text-[#083058]">Gentle 1-on-1 Guidance</span>
-                  <span className="font-bold text-[#00839a]">Starting at ₹499</span>
+                  <span className="font-bold text-[#00839a]">Starting at ₹{useFirstSessionPrice()}</span>
                 </div>
               </div>
             </div>

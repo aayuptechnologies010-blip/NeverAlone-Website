@@ -74,6 +74,25 @@ const BookingPage = () => {
   const [currentStep, setCurrentStep] = useState(1);
   const [isSuccess, setIsSuccess] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [sessionPrice, setSessionPrice] = useState(499);
+
+  useEffect(() => {
+    const fetchPlanPrice = async () => {
+      try {
+        const res = await fetch(`${getApiUrl()}/plans`);
+        const json = await res.json();
+        if (json.success && json.data?.length > 0) {
+          const params = new URLSearchParams(window.location.search);
+          const qPlan = params.get('plan');
+          const matched = qPlan
+            ? json.data.find((p) => p.name.toLowerCase() === decodeURIComponent(qPlan).toLowerCase())
+            : json.data.find((p) => p.sessionsCount === 1) || json.data[0];
+          if (matched?.price) setSessionPrice(matched.price);
+        }
+      } catch (e) {}
+    };
+    fetchPlanPrice();
+  }, []);
 
   // Form State
   const [bookingState, setBookingState] = useState({
@@ -303,106 +322,33 @@ const BookingPage = () => {
       },
       amount: 499,
       status: 'Confirmed',
-      paymentMethod: 'razorpay',
-      paymentStatus: 'paid',
+      paymentMethod: 'direct',
+      paymentStatus: 'pending',
       createdAt: new Date().toISOString()
     };
 
     const apiUrl = getApiUrl();
 
     try {
-      // 1. Load Razorpay script
-      const isLoaded = await loadRazorpayScript();
-      if (!isLoaded) {
-        throw new Error('Razorpay SDK failed to load');
-      }
-
-      // 2. Request Razorpay order from backend
-      const orderRes = await fetch(`${apiUrl}/bookings/razorpay-order`, {
+      await fetch(`${apiUrl}/bookings`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ amount: 499, receipt: bookingRefId })
+        body: JSON.stringify(finalBooking)
       });
-      const orderData = await orderRes.json();
-
-      const keyId = orderData.keyId || process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID || 'rzp_test_Tg0jCOdf4BJnpp';
-
-      // 3. Configure Razorpay modal
-      const options = {
-        key: keyId,
-        amount: orderData?.order?.amount || 49900,
-        currency: 'INR',
-        name: 'Neuravia Care',
-        description: `1-on-1 Session with ${bookingState.therapistName}`,
-        image: '/logo.png',
-        order_id: orderData?.order?.id,
-        prefill: {
-          name: bookingState.fullName,
-          email: bookingState.email,
-          contact: bookingState.phone
-        },
-        theme: {
-          color: '#083058'
-        },
-        handler: async function (response) {
-          try {
-            // Verify payment signature on backend
-            await fetch(`${apiUrl}/bookings/verify-payment`, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                razorpay_order_id: response.razorpay_order_id,
-                razorpay_payment_id: response.razorpay_payment_id,
-                razorpay_signature: response.razorpay_signature,
-                bookingData: finalBooking
-              })
-            });
-
-            setPaymentInfo({
-              paymentId: response.razorpay_payment_id,
-              orderId: response.razorpay_order_id,
-              status: 'paid'
-            });
-          } catch (vErr) {
-            console.warn('Verification call completed with note:', vErr);
-          }
-
-          const existing = JSON.parse(localStorage.getItem('neuravia_session_bookings') || '[]');
-          localStorage.setItem('neuravia_session_bookings', JSON.stringify([finalBooking, ...existing]));
-
-          setIsSubmitting(false);
-          setIsSuccess(true);
-        },
-        modal: {
-          ondismiss: function () {
-            setIsSubmitting(false);
-          }
-        }
-      };
-
-      const rzp = new window.Razorpay(options);
-      rzp.on('payment.failed', function (failRes) {
-        alert('Payment cancelled or failed: ' + (failRes.error?.description || 'Please try again'));
-        setIsSubmitting(false);
-      });
-      rzp.open();
-
     } catch (err) {
-      console.warn('Razorpay checkout error, direct confirmation fallback:', err);
-      try {
-        await fetch(`${apiUrl}/bookings`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(finalBooking)
-        });
-      } catch (e) {}
-
-      const existing = JSON.parse(localStorage.getItem('neuravia_session_bookings') || '[]');
-      localStorage.setItem('neuravia_session_bookings', JSON.stringify([finalBooking, ...existing]));
-
-      setIsSubmitting(false);
-      setIsSuccess(true);
+      console.warn('Booking API error:', err);
     }
+
+    const existing = JSON.parse(localStorage.getItem('neuravia_session_bookings') || '[]');
+    localStorage.setItem('neuravia_session_bookings', JSON.stringify([finalBooking, ...existing]));
+
+    setIsSubmitting(false);
+    setIsSuccess(true);
+
+    const waText = encodeURIComponent(
+      `Hi Neuravia, I submitted a booking:\nRef ID: ${bookingRefId}\nName: ${bookingState.fullName}\nPhone: ${bookingState.phone}\nDate: ${bookingState.date}\nTime: ${bookingState.time}\nLocation: ${bookingState.city || '-'}\nCategory: ${bookingState.helpCategory || '-'}\nNote: ${bookingState.concernDescription || '-'}`
+    );
+    window.open(`https://wa.me/918957382813?text=${waText}`, '_blank', 'noopener,noreferrer');
   };
 
   // SUCCESS SCREEN
@@ -466,13 +412,13 @@ const BookingPage = () => {
               <span className="text-slate-500 font-medium">Payment Status</span>
               <span className="font-bold text-emerald-700 flex items-center gap-1">
                 <CheckCircle2 size={15} className="text-emerald-600" />
-                <span>₹499 Paid (Razorpay Verified)</span>
+                <span>Session Fee: ₹499 (Booking Confirmed)</span>
               </span>
             </div>
 
             {paymentInfo?.paymentId && (
               <div className="flex justify-between items-center pb-2.5 border-b border-slate-100 text-xs">
-                <span className="text-slate-500 font-medium">Razorpay Ref ID</span>
+                <span className="text-slate-500 font-medium">Booking Ref ID</span>
                 <span className="font-mono text-slate-700 font-semibold">{paymentInfo.paymentId}</span>
               </div>
             )}
@@ -585,35 +531,7 @@ const BookingPage = () => {
               </div>
             </div>
 
-            {/* Step 2 Indicator */}
-            <div 
-              onClick={() => {
-                if (currentStep > 2) setCurrentStep(2);
-              }}
-              className={`flex items-center space-x-2 sm:space-x-3 select-none transition-all ${
-                currentStep >= 2 ? 'opacity-100 cursor-pointer' : 'opacity-50'
-              }`}
-            >
-              <div className={`w-8 h-8 rounded-xl flex items-center justify-center font-bold text-xs sm:text-sm shrink-0 transition-colors ${
-                currentStep === 2
-                  ? 'bg-[#083058] text-white shadow-sm'
-                  : currentStep > 2
-                  ? 'bg-[#00839a] text-white'
-                  : 'bg-slate-100 text-slate-500'
-              }`}>
-                {currentStep > 2 ? '✓' : '2'}
-              </div>
-              <div className="min-w-0">
-                <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block">Step 2</span>
-                <span className={`text-xs sm:text-sm font-bold truncate block ${
-                  currentStep === 2 ? 'text-[#083058]' : 'text-slate-700'
-                }`}>
-                  Select Therapist
-                </span>
-              </div>
-            </div>
-
-            {/* Step 3 Indicator */}
+            {/* Step 2 Indicator (Your Information) */}
             <div 
               className={`flex items-center space-x-2 sm:space-x-3 select-none transition-all ${
                 currentStep === 3 ? 'opacity-100' : 'opacity-50'
@@ -624,10 +542,10 @@ const BookingPage = () => {
                   ? 'bg-[#083058] text-white shadow-sm'
                   : 'bg-slate-100 text-slate-500'
               }`}>
-                3
+                2
               </div>
               <div className="min-w-0">
-                <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block">Step 3</span>
+                <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-400 block">Step 2</span>
                 <span className={`text-xs sm:text-sm font-bold truncate block ${
                   currentStep === 3 ? 'text-[#083058]' : 'text-slate-700'
                 }`}>
@@ -747,10 +665,10 @@ const BookingPage = () => {
                   </div>
                   <button
                     type="button"
-                    onClick={() => setCurrentStep(2)}
+                    onClick={() => setCurrentStep(3)}
                     className="inline-flex items-center space-x-2 px-7 py-3.5 rounded-xl font-bold text-sm text-white bg-[#083058] hover:bg-[#0c4a6e] transition-all shadow-sm hover:shadow"
                   >
-                    <span>Next: Select Therapist</span>
+                    <span>Next: Your Details</span>
                     <ArrowRight size={16} />
                   </button>
                 </div>
@@ -1179,11 +1097,11 @@ const BookingPage = () => {
                 <div className="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
                   <button
                     type="button"
-                    onClick={() => setCurrentStep(2)}
+                    onClick={() => setCurrentStep(1)}
                     className="inline-flex items-center space-x-1.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#083058] order-2 sm:order-1"
                   >
                     <ChevronLeft size={16} />
-                    <span>Back to Therapist Selection</span>
+                    <span>Back to Date &amp; Time</span>
                   </button>
 
                   <button
@@ -1194,12 +1112,12 @@ const BookingPage = () => {
                     {isSubmitting ? (
                       <span className="flex items-center gap-2">
                         <Lock size={16} className="animate-spin" />
-                        <span>Opening Razorpay Secure Checkout...</span>
+                        <span>Confirming your booking...</span>
                       </span>
                     ) : (
                       <>
                         <CreditCard size={18} />
-                        <span>Pay via Razorpay &bull; ₹499</span>
+                        <span>Confirm Booking &bull; ₹{Number(sessionPrice).toLocaleString()}</span>
                         <ArrowRight size={17} />
                       </>
                     )}

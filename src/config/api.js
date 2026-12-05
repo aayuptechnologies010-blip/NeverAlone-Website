@@ -15,7 +15,7 @@ export const getApiUrl = () => {
   } catch (e) {
     // ignore
   }
-  return 'https://neuravia-backend.onrender.com/api';
+  return process.env.NEXT_PUBLIC_API_URL || '';
 };
 
 export const getBackendBaseUrl = () => {

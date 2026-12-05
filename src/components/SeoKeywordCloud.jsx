@@ -38,7 +38,7 @@ export default function SeoKeywordCloud() {
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
             {cityDirectory.map((c) => (
               <div key={c.name} className="p-2.5 rounded-xl bg-white/[0.02] border border-white/5">
-                <Link to="/first-session" className="font-semibold text-gray-200 hover:text-pink-400 transition-colors block mb-1">
+                <Link to="/book" className="font-semibold text-gray-200 hover:text-pink-400 transition-colors block mb-1">
                   {c.name}
                 </Link>
                 <p className="text-[10px] text-gray-500 leading-tight">
@@ -58,7 +58,7 @@ export default function SeoKeywordCloud() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
             {clinicalSpecialties.map((s) => (
               <div key={s.name} className="p-3 rounded-xl bg-white/[0.02] border border-white/5">
-                <Link to="/first-session" className="font-semibold text-gray-200 hover:text-electric-cyan transition-colors block mb-1">
+                <Link to="/book" className="font-semibold text-gray-200 hover:text-electric-cyan transition-colors block mb-1">
                   {s.name}
                 </Link>
                 <p className="text-[11px] text-gray-500">

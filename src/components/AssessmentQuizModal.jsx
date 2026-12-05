@@ -1,9 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
+import EnquiryModal from './EnquiryModal';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ClipboardCheck, ArrowRight, ShieldAlert } from 'lucide-react';
 
 const AssessmentQuizModal = () => {
+  const [enquiryOpen, setEnquiryOpen] = useState(false);
   return (
     <section className="py-8 sm:py-10 bg-white border-b border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -24,13 +26,14 @@ const AssessmentQuizModal = () => {
           </div>
 
           <div className="pt-2">
-            <Link
-              to="/first-session"
-              className="inline-flex items-center space-x-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm transition-all"
+            <button
+              type="button"
+              onClick={() => setEnquiryOpen(true)}
+              className="inline-flex items-center space-x-2 px-8 py-3.5 rounded-xl font-semibold text-sm text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm transition-all cursor-pointer"
             >
               <span>Start Free Assessment</span>
               <ArrowRight size={16} />
-            </Link>
+            </button>
           </div>
 
           <div className="pt-4 border-t border-slate-200/60 max-w-md mx-auto">
@@ -42,6 +45,11 @@ const AssessmentQuizModal = () => {
         </div>
 
       </div>
+      <EnquiryModal
+        isOpen={enquiryOpen}
+        onClose={() => setEnquiryOpen(false)}
+        selectedPlan={{ name: 'Free Assessment Enquiry', price: '' }}
+      />
     </section>
   );
 };

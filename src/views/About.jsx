@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, Heart, Users, Sparkles, ArrowRight, Lock, CheckCircle2 } from 'lucide-react';
 import WhyNeuravia from '../components/WhyNeuravia';
+import HowItWorks from '../components/HowItWorks';
 import Testimonials from '../components/Testimonials';
 import FinalCTA from '../components/FinalCTA';
 import EmergencySupport from '../components/EmergencySupport';
@@ -57,6 +58,7 @@ export default function About() {
       </section>
 
       <WhyNeuravia />
+      <HowItWorks />
       <Testimonials />
       <FinalCTA />
       <EmergencySupport />

@@ -18,7 +18,7 @@ export default function MobileBottomNav() {
       </NavLink>
 
       <NavLink
-        to="/first-session"
+        to="/book"
         className={({ isActive }) =>
           `flex flex-col items-center gap-1 text-[10px] font-medium transition-colors ${
             isActive ? 'text-romantic-pink' : 'text-gray-400 hover:text-white'

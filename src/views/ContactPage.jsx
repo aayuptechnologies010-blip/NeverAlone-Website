@@ -18,9 +18,9 @@ const contactMethods = [
   {
     icon: Mail,
     title: "Email Support",
-    value: "care@theneuravia.com",
+    value: "neuravia.support@gmail.com",
     desc: "Average response in under 2 hours",
-    action: "mailto:care@theneuravia.com",
+    action: "mailto:neuravia.support@gmail.com",
     actionLabel: "Send Email"
   },
   {
@@ -146,7 +146,7 @@ export default function ContactPage() {
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
 
             {/* Left Main Support Form (7 cols) */}
-            <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-slate-100 shadow-sm">
+            <div className="lg:col-span-7 space-y-6">
               <SupportForm
                 category={selectedCategory}
                 onSelectCategory={(cat) => setSelectedCategory(cat)}
@@ -156,23 +156,20 @@ export default function ContactPage() {
             {/* Right Sidebar: FAQs + Trust & Safety Shortcuts (5 cols) */}
             <div className="lg:col-span-5 space-y-6">
 
-              {/* Emergency Safety Alert Card */}
-              <div className="rounded-2xl border border-rose-200 bg-rose-50/70 p-6 text-left">
+              {/* Care & Support Hours Card */}
+              <div className="rounded-2xl border border-[#00839a]/20 bg-[#00839a]/5 p-6 text-left">
                 <div className="flex items-start gap-3.5">
-                  <div className="h-10 w-10 rounded-xl bg-rose-100 flex items-center justify-center text-rose-600 shrink-0">
-                    <ShieldCheck className="w-5 h-5" />
+                  <div className="h-10 w-10 rounded-xl bg-[#00839a]/15 flex items-center justify-center text-[#00839a] shrink-0">
+                    <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h3 className="text-sm font-bold text-rose-900">Need Immediate Crisis Support?</h3>
-                    <p className="mt-1 text-xs text-rose-700 leading-relaxed">
-                      Neuravia is not an emergency psychiatric service. If you are in immediate distress, please call the national helpline <strong>KIRAN (1800-599-0019)</strong> or <strong>112</strong> immediately.
+                    <h3 className="text-sm font-bold text-[#083058]">Neuravia Care &amp; Support Hours</h3>
+                    <p className="mt-1 text-xs text-slate-600 leading-relaxed">
+                      Our customer support team is available <strong>Monday – Saturday, 10:00 AM – 8:00 PM IST</strong> for session bookings, rescheduling, and general queries.
                     </p>
-                    <Link
-                      to="/safety"
-                      className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-rose-800 hover:underline"
-                    >
-                      <span>Read Safety Guidelines</span>
-                    </Link>
+                    <p className="mt-2 text-xs font-semibold text-[#00839a]">
+                      Email: neuravia.support@gmail.com
+                    </p>
                   </div>
                 </div>
               </div>
@@ -217,29 +214,6 @@ export default function ContactPage() {
                     );
                   })}
                 </div>
-              </div>
-
-              {/* Direct Booking Shortcut */}
-              <div className="rounded-2xl border border-slate-100 bg-white p-6 text-left shadow-sm">
-                <div className="flex items-center gap-3 mb-3">
-                  <div className="h-9 w-9 rounded-xl bg-[#00839a]/10 flex items-center justify-center text-[#00839a]">
-                    <PhoneCall className="w-4 h-4" />
-                  </div>
-                  <div>
-                    <h4 className="text-sm font-bold text-[#083058]">First Session Offer</h4>
-                    <p className="text-xs text-slate-500">50-Min 1-on-1 Consultation for ₹499</p>
-                  </div>
-                </div>
-                <p className="text-xs text-slate-600 leading-relaxed mb-4">
-                  Connect with a qualified therapist right away without waiting.
-                </p>
-                <Link
-                  to="/first-session"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#083058] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#0c4a6e] transition-colors shadow-sm"
-                >
-                  <span>Book First Session (₹499)</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
               </div>
 
             </div>

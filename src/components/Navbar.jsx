@@ -2,10 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, ArrowRight } from 'lucide-react';
+import { useFirstSessionPrice } from '../lib/useFirstSessionPrice';
 
 const logo = '/logo.png';
 
 const Navbar = () => {
+  const firstSessionPrice = useFirstSessionPrice();
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
@@ -25,7 +27,7 @@ const Navbar = () => {
   // Real genuine pages mapped in the application
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Therapies', path: '/categories' },
+    // { name: 'Therapies', path: '/categories' },
     { name: 'Pricing', path: '/pricing' },
     { name: 'About', path: '/about' },
     { name: 'Safety', path: '/safety' },
@@ -87,7 +89,7 @@ const Navbar = () => {
               to="/book"
               className="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 whitespace-nowrap"
             >
-              Book a Session — ₹499
+              Book a Session — ₹{firstSessionPrice}
             </Link>
           </div>
 
@@ -137,7 +139,7 @@ const Navbar = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full py-3.5 text-center text-sm font-bold text-white bg-[#083058] hover:bg-[#0c4a6e] rounded-xl shadow-md transition-all"
               >
-                Book a Session — ₹499
+                Book a Session — ₹{firstSessionPrice}
               </Link>
             </div>
           </motion.div>

@@ -2,11 +2,13 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, UserCheck, Video, Calendar, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { useFirstSessionPrice } from '../lib/useFirstSessionPrice';
 
 const HeroSection = () => {
+  const firstSessionPrice = useFirstSessionPrice();
   const trustPoints = [
     { label: "Confidential & Private", icon: ShieldCheck },
-    { label: "Qualified Therapists", icon: UserCheck },
+    { label: "Verified Care", icon: UserCheck },
     { label: "Online Sessions", icon: Video },
     { label: "Flexible Scheduling", icon: Calendar },
   ];
@@ -48,15 +50,17 @@ const HeroSection = () => {
                 to="/book"
                 className="px-7 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all duration-200 text-center flex items-center justify-center space-x-2"
               >
-                <span>Book Your First Session — ₹499</span>
+                <span>
+                  Book Your First Session{firstSessionPrice ? ` — ₹${firstSessionPrice}` : ''}
+                </span>
                 <ArrowRight size={16} />
               </Link>
 
               <Link
-                to="/categories"
+                to="/pricing"
                 className="px-6 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-[#083058] bg-white hover:bg-slate-50 border border-slate-200 shadow-sm transition-all duration-200 text-center"
               >
-                Explore Therapies
+                View Pricing Plans
               </Link>
             </div>
 
@@ -66,7 +70,7 @@ const HeroSection = () => {
                 {trustPoints.map((point, index) => (
                   <div key={index} className="flex items-center space-x-2">
                     <CheckCircle2 size={16} className="text-[#00839a] shrink-0" />
-                    <span className="text-xs sm:text-sm font-medium text-slate-700">{point.label}</span>
+                    <span className="text-xs sm:text-sm font-medium text-slate-700 whitespace-nowrap">{point.label}</span>
                   </div>
                 ))}
               </div>
@@ -95,7 +99,7 @@ const HeroSection = () => {
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                   Verified Specialists Available
                 </span>
-                <span className="font-semibold text-[#00839a]">First Session ₹499</span>
+                <span className="font-semibold text-[#00839a]">First Session ₹{firstSessionPrice}</span>
               </div>
             </div>
           </motion.div>

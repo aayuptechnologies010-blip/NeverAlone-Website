@@ -20,7 +20,7 @@ const PricingCards = ({ selectedDuration }) => {
       ],
       isPopular: false,
       btnText: "Book 1 Session (₹499)",
-      link: "/first-session"
+      link: "/book"
     },
     {
       id: "6 Sessions",

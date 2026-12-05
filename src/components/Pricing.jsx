@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Check, Sparkles, ArrowRight } from 'lucide-react';
 import { getApiUrl } from '../config/api';
+import EnquiryModal from './EnquiryModal';
 
 const defaultPlans = [
   {
@@ -72,28 +73,13 @@ const defaultPlans = [
         "Confidential & private",
         "Flexible scheduling"
       ]
-    },
-    {
-      name: "25 Session Plan",
-      price: "₹10,000",
-      sessionsCount: 25,
-      effective: "₹400 / session",
-      savings: "Save ₹2,475",
-      subtitle: "Complete personal transformation.",
-      badge: null,
-      isBestValue: false,
-      cta: "Choose 25 Sessions",
-      features: [
-        "Up to 50 minutes each",
-        "Online sessions",
-        "Confidential & private",
-        "Flexible scheduling"
-      ]
     }
   ];
 
 const Pricing = ({ isPageHeading = false }) => {
-  const [plans, setPlans] = useState(defaultPlans);
+  const [plans, setPlans] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [enquiryPlan, setEnquiryPlan] = useState(null);
 
   useEffect(() => {
     const fetchPlans = async () => {
@@ -102,7 +88,7 @@ const Pricing = ({ isPageHeading = false }) => {
         const res = await fetch(`${apiUrl}/plans`);
         const json = await res.json();
         if (json.success && json.data?.length > 0) {
-          const mapped = json.data.map(p => ({
+          setPlans(json.data.map(p => ({
             name: p.name,
             price: `₹${Number(p.price).toLocaleString()}`,
             sessionsCount: p.sessionsCount,
@@ -111,23 +97,21 @@ const Pricing = ({ isPageHeading = false }) => {
             subtitle: p.subtitle,
             badge: p.badge,
             isBestValue: p.isBestValue,
-            cta: p.sessionsCount === 1 ? 'Book a Session — ₹499' : `Choose ${p.sessionsCount} Sessions`,
+            cta: p.sessionsCount === 1 ? `Book a Session — ₹${Number(p.price).toLocaleString()}` : `Choose ${p.sessionsCount} Sessions`,
             features: p.features || [
               "Up to 50 minutes each",
               "Online sessions",
               "Confidential & private",
               "Flexible scheduling"
             ]
-          }));
-          const has25 = mapped.some(p => p.sessionsCount === 25);
-          if (!has25) {
-            const plan25 = defaultPlans.find(p => p.sessionsCount === 25);
-            if (plan25) mapped.push(plan25);
-          }
-          setPlans(mapped);
+          })));
+        } else {
+          setPlans(defaultPlans);
         }
       } catch (err) {
-        // Fallback to default
+        setPlans(defaultPlans);
+      } finally {
+        setLoading(false);
       }
     };
     fetchPlans();
@@ -156,18 +140,33 @@ const Pricing = ({ isPageHeading = false }) => {
           </p>
         </div>
 
-        {/* 5 Plans Responsive Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 items-stretch">
-          {plans.map((plan, index) => {
+        {/* Auto-Sliding Plans Carousel (duplicates if needed for smooth infinite slide) */}
+        {loading ? (
+          <div className="flex gap-5 overflow-hidden py-4">
+            {[1, 2, 3, 4].map((i) => (
+              <div key={i} className="w-[280px] sm:w-[300px] h-[340px] shrink-0 rounded-2xl bg-slate-100 animate-pulse border border-slate-200/60" />
+            ))}
+          </div>
+        ) : (
+        <div className="relative overflow-hidden py-4">
+          <motion.div
+            className="flex gap-5 items-stretch w-max"
+            animate={{ x: ['0%', '-50%'] }}
+            transition={{
+              x: {
+                repeat: Infinity,
+                repeatType: 'loop',
+                duration: Math.max(18, plans.length * 6),
+                ease: 'linear',
+              },
+            }}
+          >
+            {(plans.length === 1 ? [...plans, ...plans, ...plans, ...plans] : [...plans, ...plans]).map((plan, index) => {
             const isBest = plan.isBestValue;
             return (
-              <motion.div
+              <div
                 key={index}
-                initial={{ opacity: 1, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: index * 0.06 }}
-                className={`relative rounded-2xl p-6 text-left flex flex-col justify-between transition-all ${
+                className={`relative w-[280px] sm:w-[300px] shrink-0 rounded-2xl p-6 text-left flex flex-col justify-between transition-all ${
                   isBest
                     ? 'bg-white border-2 border-[#00839a] shadow-xl ring-4 ring-[#00839a]/10'
                     : 'bg-white border border-slate-200/80 shadow-sm hover:shadow-md'
@@ -222,21 +221,24 @@ const Pricing = ({ isPageHeading = false }) => {
 
                 {/* CTA Button */}
                 <div className="pt-2">
-                  <Link
-                    to={`/book?plan=${encodeURIComponent(plan.name)}`}
-                    className={`w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-bold text-center block transition-all ${
+                  <button
+                    type="button"
+                    onClick={() => setEnquiryPlan(plan)}
+                    className={`w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-bold text-center block transition-all cursor-pointer ${
                       isBest
                         ? 'bg-[#083058] hover:bg-[#0c4a6e] text-white shadow-md'
                         : 'bg-slate-50 hover:bg-slate-100 text-[#083058] border border-slate-200'
                     }`}
                   >
-                    {plan.cta}
-                  </Link>
+                    Book Enquiry
+                  </button>
                 </div>
-              </motion.div>
+              </div>
             );
           })}
+          </motion.div>
         </div>
+        )}
 
         {/* Footnote reassurance */}
         <div className="mt-12 text-center text-xs text-slate-500 max-w-xl mx-auto">
@@ -244,6 +246,11 @@ const Pricing = ({ isPageHeading = false }) => {
         </div>
 
       </div>
+      <EnquiryModal
+        isOpen={Boolean(enquiryPlan)}
+        onClose={() => setEnquiryPlan(null)}
+        selectedPlan={enquiryPlan}
+      />
     </section>
   );
 };

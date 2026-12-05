@@ -77,21 +77,19 @@ import TrainingGuidelines from './views/companion/TrainingGuidelines';
 import TrainingModulePage from './views/companion/TrainingModulePage';
 import TrainingReview from './views/companion/TrainingReview';
 
-import MobileBottomNav from './components/MobileBottomNav';
 import SEOHead from './components/SEOHead';
 
-// Public layout wrapper (Navbar + Footer + MobileBottomNav + SEOHead)
+// Public layout wrapper (Navbar + Footer + SEOHead)
 function PublicLayout() {
   const location = useLocation();
   return (
-    <div className="min-h-screen flex flex-col font-sans selection:bg-brand-500 selection:text-white bg-white pb-14 sm:pb-0">
+    <div className="min-h-screen flex flex-col font-sans selection:bg-brand-500 selection:text-white bg-white">
       <SEOHead pathname={location.pathname} />
       <Navbar />
       <main className="flex-grow pt-16 sm:pt-20">
         <Outlet />
       </main>
       <Footer />
-      <MobileBottomNav />
     </div>
   );
 }

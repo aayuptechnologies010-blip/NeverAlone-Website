@@ -1,0 +1,15 @@
+# Neuravia
+
+> Neuravia is an online mental health and counselling platform in India offering confidential 1-on-1 therapy sessions and emotional support.
+
+## Public Pages
+- [Home](https://www.theneuravia.com/): Overview of Neuravia online therapy and mental wellness services.
+- [Pricing](https://www.theneuravia.com/pricing): Transparent online therapy plans and session pricing in INR.
+- [About](https://www.theneuravia.com/about): Our mission, philosophy, and 3-step care process.
+- [How It Works](https://www.theneuravia.com/how-it-works): Step-by-step guide to booking a confidential session.
+- [Book a Session](https://www.theneuravia.com/book): Schedule a 1-on-1 consultation or submit an enquiry.
+- [Safety & Privacy](https://www.theneuravia.com/safety): Confidentiality standards and national crisis helplines.
+- [FAQ](https://www.theneuravia.com/faq): Frequently asked questions about sessions, pricing, and privacy.
+- [Contact](https://www.theneuravia.com/contact): Customer support (neuravia.support@gmail.com, +91-8957382813).
+- [Privacy Policy](https://www.theneuravia.com/privacy): Data protection and confidentiality policy.
+- [Terms & Conditions](https://www.theneuravia.com/terms): Service terms, eligibility, and rescheduling policy.

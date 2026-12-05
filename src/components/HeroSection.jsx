@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, UserCheck, Video, Calendar, ArrowRight, CheckCircle2 } from 'lucide-react';
@@ -86,9 +87,14 @@ const HeroSection = () => {
           >
             <div className="relative rounded-2xl overflow-hidden bg-white border border-slate-100 shadow-xl p-2 sm:p-3">
               <div className="relative rounded-xl overflow-hidden aspect-[4/3] bg-slate-100">
-                <img
+                <Image
                   src="/images/neuravia-hero.jpg"
                   alt="Neuravia therapy room with therapist and client"
+                  width={800}
+                  height={600}
+                  priority
+                  fetchPriority="high"
+                  sizes="(max-width: 1024px) 100vw, 40vw"
                   className="w-full h-full object-cover"
                 />
               </div>

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import { BrowserRouter, MemoryRouter, Routes, Route, Outlet, useLocation } from 'react-router-dom';
@@ -106,6 +106,7 @@ function App({ initialPath = '/' }) {
   return (
     <TrainingProvider>
       <RouterWrapper {...routerProps}>
+        <Suspense fallback={null}>
         <Routes>
           {/* ── Dashboard routes (own layout, no public Navbar/Footer) ── */}
           <Route path="/dashboard" element={<DashboardLayout />}>
@@ -204,6 +205,7 @@ function App({ initialPath = '/' }) {
             <Route path="settings" element={<AdminSettings />} />
           </Route>
         </Routes>
+        </Suspense>
       </RouterWrapper>
     </TrainingProvider>
   );

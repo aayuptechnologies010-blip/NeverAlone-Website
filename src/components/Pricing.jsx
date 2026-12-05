@@ -102,7 +102,7 @@ const Pricing = ({ isPageHeading = false }) => {
         const res = await fetch(`${apiUrl}/plans`);
         const json = await res.json();
         if (json.success && json.data?.length > 0) {
-          setPlans(json.data.map(p => ({
+          const mapped = json.data.map(p => ({
             name: p.name,
             price: `₹${Number(p.price).toLocaleString()}`,
             sessionsCount: p.sessionsCount,
@@ -118,7 +118,13 @@ const Pricing = ({ isPageHeading = false }) => {
               "Confidential & private",
               "Flexible scheduling"
             ]
-          })));
+          }));
+          const has25 = mapped.some(p => p.sessionsCount === 25);
+          if (!has25) {
+            const plan25 = defaultPlans.find(p => p.sessionsCount === 25);
+            if (plan25) mapped.push(plan25);
+          }
+          setPlans(mapped);
         }
       } catch (err) {
         // Fallback to default

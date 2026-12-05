@@ -45,7 +45,7 @@ const homeFaqJsonLd = {
       name: 'Are my sessions confidential?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains 100% confidential.',
+        text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains strictly confidential.',
       },
     },
     {

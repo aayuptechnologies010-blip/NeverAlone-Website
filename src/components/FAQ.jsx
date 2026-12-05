@@ -12,7 +12,7 @@ const FAQ = ({ isPageHeading = false }) => {
     },
     {
       q: "Are my sessions confidential?",
-      a: "Yes, 100%. All conversations and details shared during your sessions are strictly private and protected under professional confidentiality ethics and data protection standards."
+      a: "Yes. All conversations and details shared during your sessions are strictly private and protected under professional confidentiality ethics and data protection standards."
     },
     {
       q: "How long is one session?",
@@ -93,20 +93,11 @@ const FAQ = ({ isPageHeading = false }) => {
                   />
                 </button>
 
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.2 }}
-                    >
-                      <div className="px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100">
-                        {faq.a}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                <div
+                  className={isOpen ? 'block px-6 pb-5 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100' : 'hidden'}
+                >
+                  {faq.a}
+                </div>
               </div>
             );
           })}

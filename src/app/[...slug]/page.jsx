@@ -6,6 +6,7 @@ export async function generateMetadata({ params }) {
   const slugArray = resolvedParams?.slug || [];
   const pathname = slugArray.length > 0 ? `/${slugArray.join('/')}` : '/';
   const seo = getSeoForPath(pathname);
+  const fullTitle = seo.title.includes('Neuravia') ? seo.title : `${seo.title} | Neuravia`;
 
   return {
     title: seo.title,
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }) {
       canonical: seo.canonical,
     },
     openGraph: {
-      title: seo.title,
+      title: fullTitle,
       description: seo.description,
       url: seo.canonical,
       siteName: 'Neuravia',
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: 'summary_large_image',
-      title: seo.title,
+      title: fullTitle,
       description: seo.description,
       images: [OG_IMAGE],
     },
@@ -77,7 +78,7 @@ export default async function CatchAllPage({ params }) {
               name: 'Are my sessions confidential?',
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains 100% confidential.',
+                text: 'Yes, all sessions take place over encrypted private connections and your personal identity remains strictly confidential.',
               },
             },
             {

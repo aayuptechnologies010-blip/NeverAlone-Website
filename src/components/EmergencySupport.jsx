@@ -22,7 +22,7 @@ const EmergencySupport = () => {
             className="inline-flex items-center space-x-2 px-6 py-2.5 rounded-xl font-bold text-xs sm:text-sm text-white bg-rose-600 hover:bg-rose-700 shadow-sm transition-all"
           >
             <PhoneCall size={15} />
-            <span>Neuravia Helpline: +91 89573 82813</span>
+            <span>Neuravia Customer Support: +91 89573 82813</span>
           </a>
         </div>
 

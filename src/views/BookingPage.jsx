@@ -140,6 +140,17 @@ const BookingPage = () => {
   useEffect(() => {
     try {
       const params = new URLSearchParams(window.location.search);
+      const qCategory = params.get('category');
+      if (qCategory) {
+        const decodedCategory = decodeURIComponent(qCategory);
+        const matched = helpCategories.find(
+          c => c.toLowerCase() === decodedCategory.toLowerCase() || c.toLowerCase().includes(decodedCategory.toLowerCase())
+        );
+        setBookingState(prev => ({
+          ...prev,
+          helpCategory: matched || decodedCategory
+        }));
+      }
       const qId = params.get('therapistId') || params.get('companion');
       const qName = params.get('therapistName');
       if (qName) {

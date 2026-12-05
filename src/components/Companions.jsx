@@ -184,9 +184,26 @@ const Companions = () => {
           </p>
         </div>
 
-        {/* 4 Therapist Cards with Photos */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {therapists.map((t, index) => (
+        {/* Therapist Cards Grid or Professional Empty State */}
+        {therapists.length === 0 ? (
+          <div className="bg-white border border-slate-200 rounded-2xl p-8 sm:p-10 text-center max-w-2xl mx-auto shadow-sm">
+            <h3 className="text-lg font-bold text-[#083058] mb-2">
+              Verified Therapists Coming Online Shortly
+            </h3>
+            <p className="text-sm text-slate-600 mb-6 leading-relaxed">
+              Our clinical psychologists and verified therapists are currently updating their live availability. You can still book a 1-on-1 session and our care team will match you with a verified specialist.
+            </p>
+            <button
+              type="button"
+              onClick={() => navigate('/book')}
+              className="px-6 py-3 rounded-xl text-sm font-semibold text-white bg-[#083058] hover:bg-[#0c4a6e] transition-colors shadow-sm cursor-pointer"
+            >
+              Book a Session
+            </button>
+          </div>
+        ) : (
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {therapists.map((t, index) => (
             <motion.div
               key={t.id || t._id || index}
               initial={{ opacity: 1, y: 15 }}
@@ -257,8 +274,9 @@ const Companions = () => {
                 </button>
               </div>
             </motion.div>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
 
       </div>
 

@@ -84,13 +84,13 @@ export const seoPages = {
     ],
   },
   '/pricing': {
-    title: 'Affordable Online Therapy & Emotional Support Plans & Pricing',
+    title: 'Affordable Online Therapy Plans & Pricing in India',
     description:
-      'Transparent pricing with zero hidden fees. Single session ₹499, weekly companion passes, and monthly mental health support bundles.',
+      'Transparent online therapy pricing in India with zero hidden fees. Single Session ₹499, 6 Sessions ₹2,500, 12 Sessions ₹4,500, 20 Sessions ₹8,000, and 25 Sessions ₹10,000 (up to 50 mins each).',
     keywords:
       'therapy session cost india, online counseling pricing, affordable mental health subscription, therapy rates india 499',
     canonical: `${BASE_URL}/pricing`,
-    h1: 'Affordable Online Therapy & Emotional Support Plans',
+    h1: 'Affordable Online Therapy Plans & Pricing in India',
     intro:
       'Transparent pricing with zero hidden fees. Single therapy sessions at ₹499 and flexible companion plans.',
     services: [

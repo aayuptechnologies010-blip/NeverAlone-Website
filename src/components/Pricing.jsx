@@ -138,7 +138,7 @@ const Pricing = ({ isPageHeading = false }) => {
           </div>
           {isPageHeading ? (
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
-              Professional Support, Made Accessible.
+              Affordable Online Therapy Plans &amp; Pricing in India
             </h1>
           ) : (
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
@@ -217,7 +217,7 @@ const Pricing = ({ isPageHeading = false }) => {
                 {/* CTA Button */}
                 <div className="pt-2">
                   <Link
-                    to="/book"
+                    to={`/book?plan=${encodeURIComponent(plan.name)}`}
                     className={`w-full py-3 px-4 rounded-xl text-xs sm:text-sm font-bold text-center block transition-all ${
                       isBest
                         ? 'bg-[#083058] hover:bg-[#0c4a6e] text-white shadow-md'

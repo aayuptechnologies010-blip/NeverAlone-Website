@@ -58,11 +58,11 @@ export default async function CatchAllPage({ params }) {
   };
 
   const faqJsonLd =
-    pathname === '/faq'
+    pathname === '/faq' || pathname === '/pricing'
       ? {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
-          '@id': 'https://www.theneuravia.com/faq#faq',
+          '@id': `https://www.theneuravia.com${pathname}#faq`,
           mainEntity: [
             {
               '@type': 'Question',

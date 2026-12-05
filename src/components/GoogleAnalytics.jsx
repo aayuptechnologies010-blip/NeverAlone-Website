@@ -2,7 +2,8 @@
 
 import React, { useEffect, useState, useRef } from 'react';
 import Script from 'next/script';
-import { useLocation } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
+import { ShieldCheck } from 'lucide-react';
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const CONSENT_KEY = 'neuravia_analytics_consent';
@@ -99,25 +100,41 @@ export default function GoogleAnalytics() {
       )}
 
       {consent === null && (
-        <div className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:max-w-sm z-50 bg-white border border-slate-200 rounded-2xl shadow-lg p-4 text-xs text-slate-600 flex flex-col gap-3">
-          <p className="leading-relaxed">
-            We use privacy-friendly analytics on public pages only (never on sessions or forms) to improve our website.
-          </p>
-          <div className="flex items-center justify-end gap-2">
-            <button
-              type="button"
-              onClick={() => handleConsent('denied')}
-              className="px-3 py-1.5 rounded-lg border border-slate-200 text-slate-600 hover:bg-slate-50 font-medium cursor-pointer"
-            >
-              Decline
-            </button>
-            <button
-              type="button"
-              onClick={() => handleConsent('granted')}
-              className="px-3.5 py-1.5 rounded-lg bg-[#083058] text-white hover:bg-[#0c4a6e] font-semibold cursor-pointer"
-            >
-              Accept
-            </button>
+        <div className="fixed bottom-0 left-0 right-0 z-50 bg-[#083058] text-white border-t-2 border-[#00839a] shadow-2xl">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div className="flex items-start gap-3.5 max-w-3xl">
+              <div className="w-10 h-10 rounded-xl bg-[#00839a]/20 text-teal-300 flex items-center justify-center shrink-0 mt-0.5">
+                <ShieldCheck size={22} />
+              </div>
+              <div className="space-y-1">
+                <h4 className="text-sm sm:text-base font-bold text-white">
+                  Your Privacy Matters at Neuravia
+                </h4>
+                <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
+                  We use privacy-friendly cookies and analytics on public pages only to improve your experience. We never track therapy sessions, bookings, or personal health details.{' '}
+                  <Link to="/privacy" className="text-teal-300 underline hover:text-white font-medium">
+                    Read Privacy Policy
+                  </Link>
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-3 w-full md:w-auto justify-end shrink-0">
+              <button
+                type="button"
+                onClick={() => handleConsent('denied')}
+                className="px-5 py-2.5 rounded-xl border border-white/25 text-slate-200 hover:bg-white/10 text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+              >
+                Decline
+              </button>
+              <button
+                type="button"
+                onClick={() => handleConsent('granted')}
+                className="px-6 py-2.5 rounded-xl bg-[#00839a] hover:bg-[#009cb8] text-white text-xs sm:text-sm font-bold shadow-md transition-colors cursor-pointer"
+              >
+                Accept Cookies
+              </button>
+            </div>
           </div>
         </div>
       )}

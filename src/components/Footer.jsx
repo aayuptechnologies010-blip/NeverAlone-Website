@@ -88,7 +88,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div className="text-left space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-teal-300">Quick Links</h4>
+            <h2 className="text-xs font-bold uppercase tracking-widest text-teal-300">Quick Links</h2>
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li><Link to="/" className="hover:text-white hover:translate-x-1 inline-block transition-all">Home</Link></li>
               <li><Link to="/about" className="hover:text-white hover:translate-x-1 inline-block transition-all">About Us</Link></li>
@@ -100,7 +100,7 @@ const Footer = () => {
 
           {/* Support */}
           <div className="text-left space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-teal-300">Support</h4>
+            <h2 className="text-xs font-bold uppercase tracking-widest text-teal-300">Support</h2>
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li><Link to="/contact" className="hover:text-white hover:translate-x-1 inline-block transition-all">Contact Us</Link></li>
               <li><Link to="/book" className="hover:text-white hover:translate-x-1 inline-block transition-all">Book a Session</Link></li>
@@ -111,7 +111,7 @@ const Footer = () => {
 
           {/* Legal & Care Card */}
           <div className="text-left space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-teal-300">Legal &amp; Care</h4>
+            <h2 className="text-xs font-bold uppercase tracking-widest text-teal-300">Legal &amp; Care</h2>
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li><Link to="/privacy" className="hover:text-white hover:translate-x-1 inline-block transition-all">Privacy Policy</Link></li>
               <li><Link to="/terms" className="hover:text-white hover:translate-x-1 inline-block transition-all">Terms &amp; Conditions</Link></li>
@@ -137,7 +137,7 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="pt-7 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+        <div className="pt-7 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-300 gap-4">
           <p>© 2026 Neuravia Mental Health Organisation. All Rights Reserved.</p>
           <p className="text-slate-300 font-medium">Private • Confidential • Compassionate Care</p>
         </div>

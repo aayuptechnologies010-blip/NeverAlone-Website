@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { useFirstSessionPrice } from '../lib/useFirstSessionPrice';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';

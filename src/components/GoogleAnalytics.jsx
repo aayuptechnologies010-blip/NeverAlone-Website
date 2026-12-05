@@ -107,9 +107,9 @@ export default function GoogleAnalytics() {
                 <ShieldCheck size={22} />
               </div>
               <div className="space-y-1">
-                <h4 className="text-sm sm:text-base font-bold text-white">
+                <p className="text-sm sm:text-base font-bold text-white">
                   Your Privacy Matters at Neuravia
-                </h4>
+                </p>
                 <p className="text-xs sm:text-sm text-slate-200 leading-relaxed">
                   We use privacy-friendly cookies and analytics on public pages only to improve your experience. We never track therapy sessions, bookings, or personal health details.{' '}
                   <Link to="/privacy" className="text-teal-300 underline hover:text-white font-medium">

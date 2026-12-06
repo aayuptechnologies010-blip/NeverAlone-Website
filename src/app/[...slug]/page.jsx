@@ -16,6 +16,7 @@ const VALID_PUBLIC_PATHS = new Set([
   '/contact',
   '/privacy',
   '/terms',
+  '/blog',
   '/become-a-companion',
   '/signin',
   '/signup',
@@ -30,6 +31,9 @@ function isValidPath(pathname) {
   if (pathname.startsWith('/locations/')) {
     const city = pathname.replace('/locations/', '');
     return allLocationSlugs.includes(city);
+  }
+  if (pathname.startsWith('/blog/')) {
+    return true;
   }
   if (pathname.startsWith('/dashboard') || pathname.startsWith('/admin') || pathname.startsWith('/companion') || pathname.startsWith('/call')) {
     return true;

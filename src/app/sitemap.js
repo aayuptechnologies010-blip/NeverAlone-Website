@@ -16,6 +16,7 @@ export default function sitemap() {
     '/contact',
     '/privacy',
     '/terms',
+    '/blog',
     '/become-a-companion',
     ...allServiceSlugs.map((slug) => `/services/${slug}`),
     ...allLocationSlugs.map((city) => `/locations/${city}`),

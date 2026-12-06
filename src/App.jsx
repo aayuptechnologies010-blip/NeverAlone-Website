@@ -13,6 +13,8 @@ import PrivacyPolicyPage from './views/PrivacyPolicyPage';
 import TermsPage from './views/TermsPage';
 import ServiceLandingPage from './views/ServiceLandingPage';
 import LocationLandingPage from './views/LocationLandingPage';
+import BlogListPage from './views/BlogListPage';
+import BlogPostPage from './views/BlogPostPage';
 import CompanionsPage from './views/CompanionsPage';
 import CompanionProfilePage from './views/CompanionProfilePage';
 import HowItWorksPage from './views/HowItWorksPage';
@@ -169,6 +171,8 @@ function App({ initialPath = '/' }) {
             <Route path="/terms" element={<TermsPage />} />
             <Route path="/services/:slug" element={<ServiceLandingPage />} />
             <Route path="/locations/:city" element={<LocationLandingPage />} />
+            <Route path="/blog" element={<BlogListPage />} />
+            <Route path="/blog/:slug" element={<BlogPostPage />} />
             {/* <Route path="/companions" element={<CompanionsPage />} /> */}
             {/* <Route path="/companions/:id" element={<CompanionProfilePage />} /> */}
             <Route path="/how-it-works" element={<HowItWorksPage />} />

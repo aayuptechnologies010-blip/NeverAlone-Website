@@ -890,25 +890,6 @@ const BookingPage = () => {
                   </p>
                 </div>
 
-                {/* Selected Summary Card */}
-                <div className="bg-[#fbfdfc] border border-slate-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm">
-                  <div>
-                    <span className="text-slate-500">Slot: </span>
-                    <strong className="text-[#083058]">{bookingState.date} &bull; {bookingState.time}</strong>
-                  </div>
-                  <div>
-                    <span className="text-slate-500">Therapist: </span>
-                    <strong className="text-[#00839a]">
-                      {bookingState.therapistType === 'specific_request'
-                        ? bookingState.specificTherapistName || 'Specific Therapist'
-                        : bookingState.therapistName}
-                    </strong>
-                  </div>
-                  <div className="font-bold text-emerald-700">
-                    Fee: ₹499
-                  </div>
-                </div>
-
                 {/* Specific Therapist input check if needed */}
                 {bookingState.therapistType === 'specific_request' && (
                   <div>

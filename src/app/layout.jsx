@@ -1,4 +1,5 @@
 import './globals.css';
+import { Analytics } from '@vercel/analytics/next';
 
 export const metadata = {
   metadataBase: new URL('https://www.theneuravia.com'),
@@ -191,6 +192,7 @@ export default function RootLayout({ children }) {
       </head>
       <body className="bg-brand-950 text-warm-white antialiased font-sans min-h-screen">
         {children}
+        <Analytics />
       </body>
     </html>
   );

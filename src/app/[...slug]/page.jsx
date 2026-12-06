@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import ClientApp from '../ClientApp';
 import { getSeoForPath, OG_IMAGE } from '../../lib/seoData';
 import { faqItems } from '../../lib/faqData';
+import { servicePages, allServiceSlugs } from '../../lib/servicePagesData';
 
 const VALID_PUBLIC_PATHS = new Set([
   '/about',
@@ -21,6 +22,10 @@ const VALID_PUBLIC_PATHS = new Set([
 
 function isValidPath(pathname) {
   if (VALID_PUBLIC_PATHS.has(pathname)) return true;
+  if (pathname.startsWith('/services/')) {
+    const slug = pathname.replace('/services/', '');
+    return allServiceSlugs.includes(slug);
+  }
   if (pathname.startsWith('/dashboard') || pathname.startsWith('/admin') || pathname.startsWith('/companion') || pathname.startsWith('/call')) {
     return true;
   }

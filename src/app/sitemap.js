@@ -1,3 +1,5 @@
+import { allServiceSlugs } from '../lib/servicePagesData';
+
 export default function sitemap() {
   const baseUrl = 'https://www.theneuravia.com';
 
@@ -14,6 +16,7 @@ export default function sitemap() {
     '/privacy',
     '/terms',
     '/become-a-companion',
+    ...allServiceSlugs.map((slug) => `/services/${slug}`),
   ];
 
   const lastModified = new Date('2026-12-05');

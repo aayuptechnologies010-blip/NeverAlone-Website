@@ -52,7 +52,7 @@ const HeroSection = () => {
                 className="px-7 py-3.5 rounded-xl font-semibold text-sm sm:text-base text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all duration-200 text-center flex items-center justify-center space-x-2"
               >
                 <span>
-                  Book Your First Session{firstSessionPrice ? ` — ₹${firstSessionPrice}` : ''}
+                  {firstSessionPrice ? `Book Your First Session — ₹${firstSessionPrice}` : 'View Pricing Plans'}
                 </span>
                 <ArrowRight size={16} />
               </Link>

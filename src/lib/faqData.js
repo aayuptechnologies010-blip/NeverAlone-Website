@@ -1,7 +1,7 @@
 export const faqItems = [
   {
     q: 'How does therapy work?',
-    a: 'Your session is a confidential 1-on-1 private online consultation with a qualified psychologist or counsellor. You can discuss anything from stress, anxiety, or relationships in a safe, non-judgmental space.',
+    a: 'Your session is a confidential 1-on-1 private online consultation with a qualified psychologist or counsellor. You can discuss anything from stress, anxiety, or relationships in a safe, non-judgmental space with transparent session pricing available on our Pricing page.',
   },
   {
     q: 'Are my sessions confidential?',

@@ -7,7 +7,7 @@ export const metadata = {
     default: 'Neuravia — Online Therapy, Mental Wellness & Emotional Companions in India',
     template: '%s | Neuravia'
   },
-  description: 'Book 1-on-1 confidential online therapy sessions (₹499) and empathetic companion conversations. Verified clinical psychologists & listeners for anxiety, depression, breakups, OCD, and stress relief.',
+  description: 'Book 1-on-1 confidential online therapy sessions and empathetic companion conversations. Verified clinical psychologists & listeners for anxiety, depression, breakups, OCD, and stress relief.',
   keywords: [
     'Online therapy India',
     'Mental health support India',
@@ -32,7 +32,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Neuravia — Confidential Therapy & Emotional Companions',
-    description: 'Book a ₹499 single session with verified clinical therapists. Safe, non-judgmental, same-day audio sessions across India.',
+    description: 'Book a confidential session with verified clinical therapists. Safe, non-judgmental, same-day audio sessions across India.',
     url: 'https://www.theneuravia.com',
     siteName: 'Neuravia',
     locale: 'en_IN',
@@ -50,7 +50,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Neuravia — Online Therapy & Compassionate Care',
     images: ['https://www.theneuravia.com/logo.png'],
-    description: 'Talk with verified clinical psychologists & companions. Private 1-on-1 audio sessions from ₹499.',
+    description: 'Talk with verified clinical psychologists & companions. Private 1-on-1 audio sessions across India.',
   },
   robots: {
     index: true,
@@ -102,7 +102,6 @@ const jsonLd = {
       image: 'https://www.theneuravia.com/logo.png',
       url: 'https://www.theneuravia.com',
       telephone: '+91-8957382813',
-      priceRange: '₹499 - ₹10000',
       address: {
         '@type': 'PostalAddress',
         addressCountry: 'IN',

@@ -4,7 +4,7 @@ import { getApiUrl } from '../config/api';
 let cachedPrice = null;
 let fetchPromise = null;
 
-export function useFirstSessionPrice(defaultPrice = 499) {
+export function useFirstSessionPrice() {
   const [price, setPrice] = useState(cachedPrice);
 
   useEffect(() => {
@@ -24,13 +24,13 @@ export function useFirstSessionPrice(defaultPrice = 499) {
               return single.price;
             }
           }
-          return defaultPrice;
+          return null;
         })
-        .catch(() => defaultPrice);
+        .catch(() => null);
     }
 
     fetchPromise.then((val) => setPrice(val));
-  }, [defaultPrice]);
+  }, []);
 
   return price;
 }

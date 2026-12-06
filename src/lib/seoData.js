@@ -5,7 +5,7 @@ export const seoPages = {
   '/': {
     title: 'Online Therapy & Mental Health Support | Neuravia',
     description:
-      'Book online therapy and mental health counselling with Neuravia. Get professional emotional support in India. Sessions start at ₹499.',
+      'Book online therapy and mental health counselling with Neuravia. Get professional emotional support in India with transparent session plans.',
     keywords:
       'online therapy india, clinical psychologist delhi, best therapist mumbai, mental wellness bangalore, breakup counseling, depression therapist online, talk to someone now hindi, psychologist near me',
     canonical: `${BASE_URL}/`,
@@ -86,7 +86,7 @@ export const seoPages = {
   '/pricing': {
     title: 'Affordable Online Therapy Plans & Pricing in India',
     description:
-      'Transparent online therapy pricing in India with zero hidden fees. Single Session ₹499, 6 Sessions ₹2,500, 12 Sessions ₹4,500, 20 Sessions ₹8,000, and 25 Sessions ₹10,000 (up to 50 mins each).',
+      'Transparent online therapy plans and session packages in India with zero hidden fees. Choose single sessions or multi-session bundles (up to 50 mins each).',
     keywords:
       'therapy session cost india, online counseling pricing, affordable mental health subscription, therapy rates india 499',
     canonical: `${BASE_URL}/pricing`,

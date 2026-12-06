@@ -109,7 +109,7 @@ const CounsellingServiceSection = () => {
                     <ShieldCheck size={18} />
                   </div>
                   <div>
-                    <h4 className="text-white text-sm font-semibold">100% Confidential</h4>
+                    <h3 className="text-white text-sm font-semibold">100% Confidential</h3>
                     <p className="text-xs text-slate-400 mt-0.5">Completely anonymous & end-to-end private</p>
                   </div>
                 </div>
@@ -119,7 +119,7 @@ const CounsellingServiceSection = () => {
                     <Compass size={18} />
                   </div>
                   <div>
-                    <h4 className="text-white text-sm font-semibold">Custom Guidance</h4>
+                    <h3 className="text-white text-sm font-semibold">Custom Guidance</h3>
                     <p className="text-xs text-slate-400 mt-0.5">Stress, anxiety, burnout & relationships</p>
                   </div>
                 </div>

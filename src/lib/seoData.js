@@ -3,9 +3,9 @@ export const OG_IMAGE = 'https://www.theneuravia.com/logo.png';
 
 export const seoPages = {
   '/': {
-    title: 'Neuravia — Online Therapy, Clinical Counselling & Emotional Companions in India',
+    title: 'Online Therapy & Mental Health Support in India | Neuravia',
     description:
-      'Connect with verified clinical psychologists & empathetic listeners online across India. 1-on-1 private audio therapy for anxiety, depression, breakup recovery & OCD starting at ₹499.',
+      'Book online therapy and mental health counselling with Neuravia. Get emotional support and professional guidance in India. Sessions start at ₹499.',
     keywords:
       'online therapy india, clinical psychologist delhi, best therapist mumbai, mental wellness bangalore, breakup counseling, depression therapist online, talk to someone now hindi, psychologist near me',
     canonical: `${BASE_URL}/`,

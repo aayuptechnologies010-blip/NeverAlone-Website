@@ -63,7 +63,7 @@ const Testimonials = () => {
 
               <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
                 <div>
-                  <h4 className="text-sm font-bold text-[#083058]">{t.author}, {t.age}</h4>
+                  <h3 className="text-sm font-bold text-[#083058]">{t.author}, {t.age}</h3>
                   <span className="text-xs text-slate-400">{t.tag}</span>
                 </div>
               </div>

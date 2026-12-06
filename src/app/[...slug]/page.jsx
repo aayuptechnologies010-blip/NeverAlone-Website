@@ -107,12 +107,51 @@ export default async function CatchAllPage({ params }) {
         }
       : null;
 
+  let pageSchema = null;
+  if (pathname === '/about') {
+    pageSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: 'About Neuravia',
+      url: 'https://www.theneuravia.com/about',
+      description: seo.description,
+    };
+  } else if (pathname === '/contact') {
+    pageSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'ContactPage',
+      name: 'Contact Neuravia Care Team',
+      url: 'https://www.theneuravia.com/contact',
+      description: seo.description,
+    };
+  } else if (pathname === '/how-it-works' || pathname === '/categories') {
+    pageSchema = {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      name: 'Online Mental Health Counselling & Emotional Support',
+      provider: {
+        '@type': 'Organization',
+        name: 'Neuravia',
+        url: 'https://www.theneuravia.com',
+      },
+      areaServed: 'IN',
+      serviceType: 'Online Therapy & Counselling',
+      description: seo.description,
+    };
+  }
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
+      {pageSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
+        />
+      )}
       {faqJsonLd && (
         <script
           type="application/ld+json"

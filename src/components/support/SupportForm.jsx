@@ -122,7 +122,7 @@ const SupportForm = () => {
               required
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              placeholder="e.g. Rahul Sharma"
+              placeholder="Your Name"
               className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-800 bg-slate-50/50 focus:bg-white focus:outline-none focus:border-[#00839a] transition-colors"
             />
           </div>
@@ -136,7 +136,7 @@ const SupportForm = () => {
               required
               value={formData.email}
               onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-              placeholder="name@example.com"
+              placeholder="Email Address"
               className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-800 bg-slate-50/50 focus:bg-white focus:outline-none focus:border-[#00839a] transition-colors"
             />
           </div>
@@ -150,7 +150,7 @@ const SupportForm = () => {
               required
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              placeholder="+91 98765 43210"
+              placeholder="Mobile Number"
               className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-800 bg-slate-50/50 focus:bg-white focus:outline-none focus:border-[#00839a] transition-colors"
             />
           </div>
@@ -164,7 +164,7 @@ const SupportForm = () => {
               required
               value={formData.location}
               onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-              placeholder="City / State"
+              placeholder="Location"
               className="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm text-slate-800 bg-slate-50/50 focus:bg-white focus:outline-none focus:border-[#00839a] transition-colors"
             />
           </div>

@@ -412,7 +412,7 @@ const BookingPage = () => {
               <span className="text-slate-500 font-medium">Payment Status</span>
               <span className="font-bold text-emerald-700 flex items-center gap-1">
                 <CheckCircle2 size={15} className="text-emerald-600" />
-                <span>Session Fee: ₹499 (Booking Confirmed)</span>
+                <span>Session Fee: ₹{Number(sessionPrice).toLocaleString()} (Booking Confirmed)</span>
               </span>
             </div>
 
@@ -425,7 +425,7 @@ const BookingPage = () => {
 
             <div className="flex justify-between items-center">
               <span className="text-slate-500 font-medium">Session Fee</span>
-              <span className="font-bold text-[#083058]">₹499 (Standard Consultation)</span>
+              <span className="font-bold text-[#083058]">₹{Number(sessionPrice).toLocaleString()} (Standard Consultation)</span>
             </div>
           </div>
 
@@ -943,7 +943,7 @@ const BookingPage = () => {
                         type="text"
                         value={bookingState.fullName}
                         onChange={(e) => setBookingState(prev => ({ ...prev, fullName: e.target.value }))}
-                        placeholder="e.g., Aayush Sharma"
+                        placeholder="Full Name"
                         className={`w-full pl-10 pr-4 py-3 text-sm bg-white border rounded-xl focus:outline-none transition-colors ${
                           formErrors.fullName ? 'border-rose-400 focus:border-rose-500' : 'border-slate-200 focus:border-[#00839a]'
                         }`}
@@ -965,7 +965,7 @@ const BookingPage = () => {
                         type="email"
                         value={bookingState.email}
                         onChange={(e) => setBookingState(prev => ({ ...prev, email: e.target.value }))}
-                        placeholder="e.g., aayush@example.com"
+                        placeholder="Email Address"
                         className={`w-full pl-10 pr-4 py-3 text-sm bg-white border rounded-xl focus:outline-none transition-colors ${
                           formErrors.email ? 'border-rose-400 focus:border-rose-500' : 'border-slate-200 focus:border-[#00839a]'
                         }`}
@@ -991,7 +991,7 @@ const BookingPage = () => {
                         maxLength={15}
                         value={bookingState.phone}
                         onChange={(e) => setBookingState(prev => ({ ...prev, phone: e.target.value }))}
-                        placeholder="e.g. 9876543210"
+                        placeholder="Phone Number"
                         className={`w-full pl-10 pr-4 py-3 text-sm bg-white border rounded-xl focus:outline-none transition-colors ${
                           formErrors.phone ? 'border-rose-400 focus:border-rose-500' : 'border-slate-200 focus:border-[#00839a]'
                         }`}
@@ -1013,7 +1013,7 @@ const BookingPage = () => {
                         type="text"
                         value={bookingState.city}
                         onChange={(e) => setBookingState(prev => ({ ...prev, city: e.target.value }))}
-                        placeholder="e.g. Mumbai"
+                        placeholder="City / Location"
                         className={`w-full pl-10 pr-4 py-3 text-sm bg-white border rounded-xl focus:outline-none transition-colors ${
                           formErrors.city ? 'border-rose-400 focus:border-rose-500' : 'border-slate-200 focus:border-[#00839a]'
                         }`}
@@ -1037,7 +1037,7 @@ const BookingPage = () => {
                         const val = e.target.value.replace(/\D/g, '');
                         setBookingState(prev => ({ ...prev, pincode: val }));
                       }}
-                      placeholder="e.g. 400001"
+                      placeholder="Pincode"
                       className={`w-full px-4 py-3 text-sm bg-white border rounded-xl focus:outline-none transition-colors ${
                         formErrors.pincode ? 'border-rose-400 focus:border-rose-500' : 'border-slate-200 focus:border-[#00839a]'
                       }`}
@@ -1079,7 +1079,7 @@ const BookingPage = () => {
                       rows={4}
                       value={bookingState.concernDescription}
                       onChange={(e) => setBookingState(prev => ({ ...prev, concernDescription: e.target.value }))}
-                      placeholder="Share what is on your mind, how long you've been feeling this way, or what you'd like to achieve from this session..."
+                      placeholder="Description"
                       className={`w-full p-4 text-sm bg-white border rounded-xl focus:outline-none transition-colors ${
                         formErrors.concernDescription ? 'border-rose-400 focus:border-rose-500' : 'border-slate-200 focus:border-[#00839a]'
                       }`}

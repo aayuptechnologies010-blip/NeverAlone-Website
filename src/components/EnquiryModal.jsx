@@ -136,7 +136,7 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
                   required
                   value={formData.fullName}
                   onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                  placeholder="Enter your full name"
+                  placeholder="Name"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#00839a]"
                 />
               </div>
@@ -148,7 +148,7 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
                   required
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  placeholder="+91 98765 43210"
+                  placeholder="Phone Number"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#00839a]"
                 />
               </div>
@@ -159,7 +159,7 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
                   type="email"
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                  placeholder="you@example.com"
+                  placeholder="Email"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#00839a]"
                 />
               </div>
@@ -170,7 +170,7 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
                   type="text"
                   value={formData.location}
                   onChange={(e) => setFormData({ ...formData, location: e.target.value })}
-                  placeholder="City / State"
+                  placeholder="Location"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#00839a]"
                 />
               </div>
@@ -181,7 +181,7 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
                   rows={2}
                   value={formData.remark}
                   onChange={(e) => setFormData({ ...formData, remark: e.target.value })}
-                  placeholder="Any preferred time or message..."
+                  placeholder="Remark"
                   className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#00839a] resize-none"
                 />
               </div>

@@ -84,6 +84,7 @@ const jsonLd = {
       name: 'Neuravia',
       url: 'https://www.theneuravia.com',
       logo: 'https://www.theneuravia.com/logo.png',
+      sameAs: ['https://www.instagram.com/the__neuravia'],
       description: 'Neuravia is India’s premier online psychological therapy and emotional companionship platform offering 1-on-1 confidential audio sessions.',
       contactPoint: {
         '@type': 'ContactPoint',

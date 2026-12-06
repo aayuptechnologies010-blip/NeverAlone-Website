@@ -1,11 +1,39 @@
+import { notFound } from 'next/navigation';
 import ClientApp from '../ClientApp';
 import { getSeoForPath, OG_IMAGE } from '../../lib/seoData';
 import { faqItems } from '../../lib/faqData';
+
+const VALID_PUBLIC_PATHS = new Set([
+  '/about',
+  '/categories',
+  '/pricing',
+  '/how-it-works',
+  '/book',
+  '/safety',
+  '/faq',
+  '/contact',
+  '/privacy',
+  '/terms',
+  '/become-a-companion',
+  '/signin',
+  '/signup',
+]);
+
+function isValidPath(pathname) {
+  if (VALID_PUBLIC_PATHS.has(pathname)) return true;
+  if (pathname.startsWith('/dashboard') || pathname.startsWith('/admin') || pathname.startsWith('/companion') || pathname.startsWith('/call')) {
+    return true;
+  }
+  return false;
+}
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const slugArray = resolvedParams?.slug || [];
   const pathname = slugArray.length > 0 ? `/${slugArray.join('/')}` : '/';
+  if (pathname !== '/' && !isValidPath(pathname)) {
+    notFound();
+  }
   const seo = getSeoForPath(pathname);
   const fullTitle = seo.title.includes('Neuravia') ? seo.title : `${seo.title} | Neuravia`;
 
@@ -38,6 +66,9 @@ export default async function CatchAllPage({ params }) {
   const resolvedParams = await params;
   const slugArray = resolvedParams?.slug || [];
   const pathname = slugArray.length > 0 ? `/${slugArray.join('/')}` : '/';
+  if (pathname !== '/' && !isValidPath(pathname)) {
+    notFound();
+  }
   const seo = getSeoForPath(pathname);
 
   const breadcrumbJsonLd = {

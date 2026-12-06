@@ -3,6 +3,7 @@ import ClientApp from '../ClientApp';
 import { getSeoForPath, OG_IMAGE } from '../../lib/seoData';
 import { faqItems } from '../../lib/faqData';
 import { servicePages, allServiceSlugs } from '../../lib/servicePagesData';
+import { allLocationSlugs } from '../../lib/locationPagesData';
 
 const VALID_PUBLIC_PATHS = new Set([
   '/about',
@@ -25,6 +26,10 @@ function isValidPath(pathname) {
   if (pathname.startsWith('/services/')) {
     const slug = pathname.replace('/services/', '');
     return allServiceSlugs.includes(slug);
+  }
+  if (pathname.startsWith('/locations/')) {
+    const city = pathname.replace('/locations/', '');
+    return allLocationSlugs.includes(city);
   }
   if (pathname.startsWith('/dashboard') || pathname.startsWith('/admin') || pathname.startsWith('/companion') || pathname.startsWith('/call')) {
     return true;

@@ -12,6 +12,7 @@ import SafetyPage from './views/SafetyPage';
 import PrivacyPolicyPage from './views/PrivacyPolicyPage';
 import TermsPage from './views/TermsPage';
 import ServiceLandingPage from './views/ServiceLandingPage';
+import LocationLandingPage from './views/LocationLandingPage';
 import CompanionsPage from './views/CompanionsPage';
 import CompanionProfilePage from './views/CompanionProfilePage';
 import HowItWorksPage from './views/HowItWorksPage';
@@ -167,6 +168,7 @@ function App({ initialPath = '/' }) {
             <Route path="/privacy" element={<PrivacyPolicyPage />} />
             <Route path="/terms" element={<TermsPage />} />
             <Route path="/services/:slug" element={<ServiceLandingPage />} />
+            <Route path="/locations/:city" element={<LocationLandingPage />} />
             {/* <Route path="/companions" element={<CompanionsPage />} /> */}
             {/* <Route path="/companions/:id" element={<CompanionProfilePage />} /> */}
             <Route path="/how-it-works" element={<HowItWorksPage />} />

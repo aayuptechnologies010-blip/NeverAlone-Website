@@ -1,0 +1,108 @@
+export const locationPages = {
+  india: {
+    slug: 'india',
+    city: 'India',
+    title: 'Online Therapy & Mental Health Counselling Across India | Neuravia',
+    description: 'Access confidential 1-on-1 online therapy and emotional support across India in English and Hindi. Book a private session from home with Neuravia.',
+    h1: 'Online Therapy & Mental Health Counselling Across India',
+    intro: 'Whether you live in a metro city or a smaller town, Neuravia brings confidential 1-on-1 mental health counselling directly to your phone or laptop across India.',
+    highlights: [
+      '100% online consultations available across all Indian states',
+      'Sessions available in English and Hindi',
+      'Flexible scheduling Monday through Saturday',
+    ],
+  },
+  lucknow: {
+    slug: 'lucknow',
+    city: 'Lucknow',
+    title: 'Online Therapy & Counselling in Lucknow | Neuravia',
+    description: 'Book confidential 1-on-1 online therapy and counselling in Lucknow. Support for anxiety, stress, relationships, and emotional wellbeing in Hindi & English.',
+    h1: 'Online Therapy & Counselling in Lucknow',
+    intro: 'Skip traffic and waiting rooms in Lucknow. Connect privately from home with qualified counsellors for stress, anxiety, academic pressure, and relationship support.',
+    highlights: [
+      'Private online sessions from anywhere in Lucknow',
+      'Comfortable Hindi and English consultations',
+      'Same-day and flexible slot availability',
+    ],
+  },
+  noida: {
+    slug: 'noida',
+    city: 'Noida',
+    title: 'Online Therapy & Counselling in Noida | Neuravia',
+    description: 'Confidential online therapy and mental health counselling in Noida for corporate burnout, anxiety, and relationships. Book a 1-on-1 session at Neuravia.',
+    h1: 'Online Therapy & Counselling in Noida',
+    intro: 'Designed for Noida’s fast-paced corporate and student community, Neuravia offers private online counselling for burnout, work stress, anxiety, and personal growth.',
+    highlights: [
+      'Ideal for Noida IT & corporate professionals',
+      'Confidential 50-minute online consultations',
+      'No commute—join from home or office',
+    ],
+  },
+  delhi: {
+    slug: 'delhi',
+    city: 'Delhi',
+    title: 'Online Therapy & Counselling in Delhi NCR | Neuravia',
+    description: 'Access private 1-on-1 online therapy and counselling in Delhi NCR for anxiety, depression, relationship challenges, and stress management.',
+    h1: 'Online Therapy & Counselling in Delhi',
+    intro: 'Get confidential mental health support anywhere in Delhi without spending hours in traffic. Connect with experienced professionals online at your convenience.',
+    highlights: [
+      'Accessible across South, North, East, West Delhi & NCR',
+      'Support for anxiety, relationships, and career stress',
+      'Transparent session plans with no hidden fees',
+    ],
+  },
+  mumbai: {
+    slug: 'mumbai',
+    city: 'Mumbai',
+    title: 'Online Therapy & Counselling in Mumbai | Neuravia',
+    description: 'Book confidential online therapy and emotional support in Mumbai for work stress, burnout, anxiety, and relationship counselling.',
+    h1: 'Online Therapy & Counselling in Mumbai',
+    intro: 'In a city that never slows down, your mental wellbeing deserves dedicated time. Neuravia offers private online therapy for Mumbai residents.',
+    highlights: [
+      'Flexible slots suited to busy Mumbai schedules',
+      'Support for burnout, anxiety, and relationships',
+      '100% online and strictly confidential',
+    ],
+  },
+  bangalore: {
+    slug: 'bangalore',
+    city: 'Bangalore',
+    title: 'Online Therapy & Counselling in Bangalore | Neuravia',
+    description: 'Confidential online therapy and counselling in Bangalore for tech burnout, anxiety, loneliness, and relationship support.',
+    h1: 'Online Therapy & Counselling in Bangalore',
+    intro: 'Whether you are navigating startup pressure, relocation loneliness, or personal stress in Bangalore, Neuravia provides private 1-on-1 online counselling.',
+    highlights: [
+      'Tailored for Bangalore’s tech & startup professionals',
+      'Convenient online sessions from anywhere in Bengaluru',
+      'Multilingual support in English and Hindi',
+    ],
+  },
+  pune: {
+    slug: 'pune',
+    city: 'Pune',
+    title: 'Online Therapy & Counselling in Pune | Neuravia',
+    description: 'Book private 1-on-1 online therapy and counselling in Pune for students, working professionals, and couples.',
+    h1: 'Online Therapy & Counselling in Pune',
+    intro: 'From university students to IT professionals in Pune, Neuravia offers accessible, confidential online therapy for emotional clarity and stress relief.',
+    highlights: [
+      'Supportive care for Pune students and professionals',
+      'Private 50-minute online consultations',
+      'Easy online booking and flexible rescheduling',
+    ],
+  },
+  hyderabad: {
+    slug: 'hyderabad',
+    city: 'Hyderabad',
+    title: 'Online Therapy & Counselling in Hyderabad | Neuravia',
+    description: 'Access confidential online therapy and mental health counselling in Hyderabad for anxiety, stress, burnout, and relationship support.',
+    h1: 'Online Therapy & Counselling in Hyderabad',
+    intro: 'Connect privately from anywhere in Hyderabad for structured, compassionate online counselling tailored to your personal and professional challenges.',
+    highlights: [
+      'Available across Hyderabad from the comfort of home',
+      'Confidential 1-on-1 sessions up to 50 minutes',
+      'Transparent pricing and flexible plans',
+    ],
+  },
+};
+
+export const allLocationSlugs = Object.keys(locationPages);

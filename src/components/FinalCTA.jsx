@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, UserCheck } from 'lucide-react';
 
 const FinalCTA = () => {
+  const firstSessionPrice = useFirstSessionPrice();
   return (
     <section className="py-8 sm:py-10 bg-white border-b border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -29,7 +30,7 @@ const FinalCTA = () => {
                 className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm sm:text-base text-[#083058] bg-white hover:bg-slate-100 shadow-md transition-all flex items-center justify-center space-x-2"
               >
                 <span>
-                  {useFirstSessionPrice() ? `Book Your Session — ₹${useFirstSessionPrice()}` : 'View Current Pricing Plans'}
+                  {firstSessionPrice ? `Book Your Session — ₹${firstSessionPrice}` : 'View Current Pricing Plans'}
                 </span>
                 <ArrowRight size={16} />
               </Link>

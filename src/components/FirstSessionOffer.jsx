@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
 import { Sparkles, ArrowRight } from 'lucide-react';
 
 const FirstSessionOffer = () => {
+  const firstSessionPrice = useFirstSessionPrice();
   return (
     <section className="py-8 sm:py-10 bg-[#fbfdfc] border-b border-slate-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -52,7 +53,7 @@ const FirstSessionOffer = () => {
                 <div className="mt-3 px-3 py-1.5 flex items-center justify-between text-xs text-slate-600">
                   <span className="font-semibold text-[#083058]">Gentle 1-on-1 Guidance</span>
                   <span className="font-bold text-[#00839a]">
-                    {useFirstSessionPrice() ? `Starting at ₹${useFirstSessionPrice()}` : 'View Current Pricing Plans'}
+                    {firstSessionPrice ? `Starting at ₹${firstSessionPrice}` : 'View Current Pricing Plans'}
                   </span>
                 </div>
               </div>

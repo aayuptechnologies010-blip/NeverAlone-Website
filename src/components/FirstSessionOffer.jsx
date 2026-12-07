@@ -51,7 +51,9 @@ const FirstSessionOffer = () => {
                 </div>
                 <div className="mt-3 px-3 py-1.5 flex items-center justify-between text-xs text-slate-600">
                   <span className="font-semibold text-[#083058]">Gentle 1-on-1 Guidance</span>
-                  <span className="font-bold text-[#00839a]">Starting at ₹{useFirstSessionPrice()}</span>
+                  <span className="font-bold text-[#00839a]">
+                    {useFirstSessionPrice() ? `Starting at ₹${useFirstSessionPrice()}` : 'View Current Pricing Plans'}
+                  </span>
                 </div>
               </div>
             </div>

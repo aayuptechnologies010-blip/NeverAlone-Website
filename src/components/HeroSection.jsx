@@ -105,7 +105,9 @@ const HeroSection = () => {
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                   Verified Specialists Available
                 </span>
-                <span className="font-semibold text-[#00839a]">First Session ₹{firstSessionPrice}</span>
+                <span className="font-semibold text-[#00839a]">
+                  {firstSessionPrice ? `First Session ₹${firstSessionPrice}` : 'View Current Pricing Plans'}
+                </span>
               </div>
             </div>
           </motion.div>

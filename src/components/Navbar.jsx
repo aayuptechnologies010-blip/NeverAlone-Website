@@ -89,7 +89,7 @@ const Navbar = () => {
               to="/book"
               className="px-5 py-2.5 rounded-xl text-sm font-bold text-white bg-[#083058] hover:bg-[#0c4a6e] shadow-sm hover:shadow-md transition-all duration-200 transform hover:-translate-y-0.5 whitespace-nowrap"
             >
-              Book a Session — ₹{firstSessionPrice}
+              {firstSessionPrice ? `Book a Session — ₹${firstSessionPrice}` : 'Book a Session'}
             </Link>
           </div>
 
@@ -139,7 +139,7 @@ const Navbar = () => {
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full py-3.5 text-center text-sm font-bold text-white bg-[#083058] hover:bg-[#0c4a6e] rounded-xl shadow-md transition-all"
               >
-                Book a Session — ₹{firstSessionPrice}
+                {firstSessionPrice ? `Book a Session — ₹${firstSessionPrice}` : 'Book a Session'}
               </Link>
             </div>
           </motion.div>

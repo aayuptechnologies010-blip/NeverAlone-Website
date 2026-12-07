@@ -80,6 +80,13 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'WebSite',
+      '@id': 'https://www.theneuravia.com/#website',
+      url: 'https://www.theneuravia.com/',
+      name: 'Neuravia',
+      publisher: { '@id': 'https://www.theneuravia.com/#organization' }
+    },
+    {
       '@type': 'Organization',
       '@id': 'https://www.theneuravia.com/#organization',
       name: 'Neuravia',

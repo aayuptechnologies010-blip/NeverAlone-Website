@@ -28,7 +28,9 @@ const FinalCTA = () => {
                 to="/book"
                 className="w-full sm:w-auto px-8 py-4 rounded-xl font-bold text-sm sm:text-base text-[#083058] bg-white hover:bg-slate-100 shadow-md transition-all flex items-center justify-center space-x-2"
               >
-                <span>Book Your Session — ₹{useFirstSessionPrice()}</span>
+                <span>
+                  {useFirstSessionPrice() ? `Book Your Session — ₹${useFirstSessionPrice()}` : 'View Current Pricing Plans'}
+                </span>
                 <ArrowRight size={16} />
               </Link>
 

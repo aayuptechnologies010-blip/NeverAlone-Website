@@ -85,9 +85,10 @@ export default function BlogPostPage() {
           />
         )}
 
-        <div className="bg-white border border-slate-200/80 rounded-2xl p-6 sm:p-8 shadow-sm prose prose-slate max-w-none text-sm sm:text-base leading-relaxed whitespace-pre-line">
-          {blog.content}
-        </div>
+        <div
+          className="bg-white border border-slate-200/80 rounded-2xl p-6 sm:p-8 shadow-sm prose prose-slate max-w-none text-sm sm:text-base leading-relaxed [&_h2]:text-xl [&_h2]:font-bold [&_h2]:text-[#083058] [&_h2]:mt-6 [&_h2]:mb-2 [&_h3]:text-lg [&_h3]:font-bold [&_h3]:text-[#083058] [&_h3]:mt-4 [&_h3]:mb-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1 [&_a]:text-[#00839a] [&_a]:underline"
+          dangerouslySetInnerHTML={{ __html: blog.content }}
+        />
 
         {blog.references?.length > 0 && (
           <div className="bg-slate-50 border border-slate-200/80 rounded-2xl p-5 space-y-2">

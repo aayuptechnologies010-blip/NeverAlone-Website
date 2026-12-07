@@ -153,7 +153,7 @@ const CounsellingServiceSection = () => {
               {/* Subtext reassurance */}
               <div className="flex items-center space-x-2 text-xs text-slate-400 pt-1">
                 <CheckCircle2 size={14} className="text-emerald-400 shrink-0" />
-                <span>Instant confirmation • Available today in slots from ₹499</span>
+                <span>Instant confirmation • Available today</span>
               </div>
 
             </div>

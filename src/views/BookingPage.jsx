@@ -320,7 +320,7 @@ const BookingPage = () => {
         helpCategory: bookingState.helpCategory,
         concernDescription: bookingState.concernDescription
       },
-      amount: 499,
+      amount: sessionPrice,
       status: 'Confirmed',
       paymentMethod: 'direct',
       paymentStatus: 'pending',
@@ -487,7 +487,7 @@ const BookingPage = () => {
             )}
 
             <div className="text-xs font-semibold uppercase tracking-wider text-[#00839a] bg-[#00839a]/10 px-3 py-1 rounded-full">
-              First Session &bull; ₹499
+              First Session &bull; ₹{Number(sessionPrice).toLocaleString()}
             </div>
           </div>
 

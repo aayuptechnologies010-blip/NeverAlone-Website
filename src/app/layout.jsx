@@ -16,7 +16,7 @@ export const metadata = {
     'Depression counselling online',
     'Anxiety therapy India',
     'Breakup counselling',
-    'First therapy session 499',
+    'First therapy session',
     'Emotional companion Hindi English',
     'Confidential psychological counselling',
     'Psychologist near me',
@@ -130,42 +130,6 @@ const jsonLd = {
         ],
         opens: '10:00',
         closes: '20:00'
-      },
-      hasOfferCatalog: {
-        '@type': 'OfferCatalog',
-        name: 'Therapy & Wellness Services',
-        itemListElement: [
-          {
-            '@type': 'Offer',
-            name: 'Single Session (Up to 50 Min)',
-            price: '499',
-            priceCurrency: 'INR'
-          },
-          {
-            '@type': 'Offer',
-            name: '6 Sessions Plan (Up to 50 Min/Session)',
-            price: '2500',
-            priceCurrency: 'INR'
-          },
-          {
-            '@type': 'Offer',
-            name: '12 Sessions Plan (Up to 50 Min/Session)',
-            price: '4500',
-            priceCurrency: 'INR'
-          },
-          {
-            '@type': 'Offer',
-            name: '20 Sessions Plan (Up to 50 Min/Session)',
-            price: '8000',
-            priceCurrency: 'INR'
-          },
-          {
-            '@type': 'Offer',
-            name: '25 Sessions Plan (Up to 50 Min/Session)',
-            price: '10000',
-            priceCurrency: 'INR'
-          }
-        ]
       }
     }
   ]

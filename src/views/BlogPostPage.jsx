@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { Calendar, UserCheck, ShieldCheck, ArrowLeft, ArrowRight } from 'lucide-react';
+import { Calendar, UserCheck, ShieldCheck, ArrowLeft, ArrowRight, Eye, Heart, Share2 } from 'lucide-react';
 import { getApiUrl } from '../config/api';
 import EnquiryModal from '../components/EnquiryModal';
 
@@ -9,6 +9,29 @@ export default function BlogPostPage() {
   const [blog, setBlog] = useState(null);
   const [loading, setLoading] = useState(true);
   const [enquiryOpen, setEnquiryOpen] = useState(false);
+  const [liked, setLiked] = useState(false);
+
+  const handleLike = async () => {
+    if (!blog?._id || liked) return;
+    setLiked(true);
+    setBlog((prev) => ({ ...prev, likes: (prev.likes || 0) + 1 }));
+    try {
+      await fetch(`${getApiUrl()}/blogs/${blog._id}/like`, { method: 'POST' });
+    } catch (e) {}
+  };
+
+  const handleShare = async () => {
+    if (!blog?._id) return;
+    setBlog((prev) => ({ ...prev, shares: (prev.shares || 0) + 1 }));
+    try {
+      await fetch(`${getApiUrl()}/blogs/${blog._id}/share`, { method: 'POST' });
+    } catch (e) {}
+    if (navigator.share) {
+      navigator.share({ title: blog.title, url: window.location.href }).catch(() => {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(window.location.href).catch(() => {});
+    }
+  };
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -74,6 +97,30 @@ export default function BlogPostPage() {
                 {new Date(blog.publishedAt).toLocaleDateString('en-IN')}
               </span>
             )}
+            <span className="inline-flex items-center gap-1">
+              <Eye size={14} />
+              {blog.views || 0} views
+            </span>
+          </div>
+          <div className="flex items-center gap-3 pt-2">
+            <button
+              type="button"
+              onClick={handleLike}
+              className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border text-xs font-semibold transition-colors cursor-pointer ${
+                liked ? 'bg-rose-50 border-rose-200 text-rose-600' : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50'
+              }`}
+            >
+              <Heart size={14} className={liked ? 'fill-rose-500 text-rose-500' : ''} />
+              <span>{blog.likes || 0} Likes</span>
+            </button>
+            <button
+              type="button"
+              onClick={handleShare}
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition-colors cursor-pointer"
+            >
+              <Share2 size={14} />
+              <span>{blog.shares || 0} Shares</span>
+            </button>
           </div>
         </header>
 

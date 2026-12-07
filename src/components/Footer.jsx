@@ -48,7 +48,7 @@ const Footer = () => {
             {/* Social Icons in Original Brand Colors */}
             <div className="flex items-center gap-3 pt-2">
               <a
-                href="https://www.linkedin.com"
+                href="https://www.linkedin.com/company/145561623/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"

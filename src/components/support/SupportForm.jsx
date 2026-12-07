@@ -189,7 +189,7 @@ const SupportForm = () => {
         </span>
         <div className="flex items-center justify-center gap-3.5">
           <a
-            href="https://www.linkedin.com"
+            href="https://www.linkedin.com/company/145561623/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"

@@ -12,8 +12,8 @@ export const faqItems = [
     a: 'Each individual therapy session lasts up to 50 minutes, providing enough depth to explore concerns and design actionable steps forward.',
   },
   {
-    q: 'Can I choose my therapist?',
-    a: 'Yes. You can browse verified therapist profiles, review their specialties, experience, and languages, and select the expert who feels right for you.',
+    q: 'How am I matched with a therapist?',
+    a: 'After you submit an enquiry or booking with your preferred date, time, and concern, our care team privately matches you with a qualified, verified mental health professional.',
   },
   {
     q: 'Are therapists verified?',
@@ -33,6 +33,6 @@ export const faqItems = [
   },
   {
     q: 'How do the session packages work?',
-    a: 'Session plans (6, 12, 20 or 25 sessions) offer discounted per-session rates with no expiration. You can book individual sessions whenever convenient for you.',
+    a: 'Multi-session plans offer discounted per-session rates with no expiration. You can view all currently active plans on our Pricing page and schedule sessions whenever convenient for you.',
   },
 ];

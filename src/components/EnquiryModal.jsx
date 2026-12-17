@@ -41,32 +41,24 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
     setIsSubmitting(true);
 
     try {
-      await fetch(`${getApiUrl()}/bookings`, {
+      const response = await fetch(`${getApiUrl()}/enquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          bookingId: 'ENQ-' + Math.floor(100000 + Math.random() * 900000),
-          fullName: formData.fullName,
-          phone: formData.phone,
-          email: formData.email,
-          city: formData.location,
-          concernDescription: formData.remark,
-          helpCategory: selectedPlan?.name || 'General Enquiry',
-          status: 'Enquiry',
-          createdAt: new Date().toISOString(),
+          name: formData.fullName.trim(),
+          phone: formData.phone.trim(),
+          email: formData.email.trim() || 'not-provided@theneuravia.com',
+          location: formData.location.trim(),
+          subject: selectedPlan?.name || 'General Enquiry',
+          category: 'Website Enquiry',
+          message: formData.remark.trim() || 'No additional details provided.'
         }),
       });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.message || 'Could not submit enquiry. Please try again.');
       setIsSuccess(true);
-      const waText = encodeURIComponent(
-        `Hi Neuravia, I submitted an enquiry:\nName: ${formData.fullName}\nPhone: ${formData.phone}\nEmail: ${formData.email || '-'}\nLocation: ${formData.location || '-'}\nPlan/Service: ${selectedPlan?.name || 'General Enquiry'}\nRemark: ${formData.remark || '-'}`
-      );
-      window.open(`https://wa.me/918957382813?text=${waText}`, '_blank', 'noopener,noreferrer');
     } catch (err) {
-      setIsSuccess(true);
-      const waText = encodeURIComponent(
-        `Hi Neuravia, I submitted an enquiry:\nName: ${formData.fullName}\nPhone: ${formData.phone}\nEmail: ${formData.email || '-'}\nLocation: ${formData.location || '-'}\nPlan/Service: ${selectedPlan?.name || 'General Enquiry'}\nRemark: ${formData.remark || '-'}`
-      );
-      window.open(`https://wa.me/918957382813?text=${waText}`, '_blank', 'noopener,noreferrer');
+      setError(err.message || 'Could not submit enquiry. Please try again.');
     } finally {
       setIsSubmitting(false);
     }
@@ -154,9 +146,10 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1">Email</label>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">Email *</label>
                 <input
                   type="email"
+                  required
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   placeholder="Email"
@@ -165,9 +158,10 @@ const EnquiryModal = ({ isOpen, onClose, selectedPlan = null }) => {
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1">Location</label>
+                <label className="block text-xs font-semibold text-slate-700 mb-1">Location *</label>
                 <input
                   type="text"
+                  required
                   value={formData.location}
                   onChange={(e) => setFormData({ ...formData, location: e.target.value })}
                   placeholder="Location"

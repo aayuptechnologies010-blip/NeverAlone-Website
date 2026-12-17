@@ -76,19 +76,32 @@ const defaultPlans = [
     }
   ];
 
+const PLANS_CACHE_KEY = 'neuravia_plans_cache_v1';
+
 const Pricing = ({ isPageHeading = false }) => {
   const [plans, setPlans] = useState([]);
   const [loading, setLoading] = useState(true);
   const [enquiryPlan, setEnquiryPlan] = useState(null);
 
   useEffect(() => {
+    try {
+      const cached = JSON.parse(localStorage.getItem(PLANS_CACHE_KEY) || 'null');
+      if (Array.isArray(cached) && cached.length > 0) {
+        setPlans(cached);
+        setLoading(false);
+      }
+    } catch (e) {}
+
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 5000);
+
     const fetchPlans = async () => {
       try {
         const apiUrl = getApiUrl();
-        const res = await fetch(`${apiUrl}/plans`);
+        const res = await fetch(`${apiUrl}/plans`, { signal: controller.signal });
         const json = await res.json();
         if (json.success && json.data?.length > 0) {
-          setPlans(json.data.map(p => ({
+          const mapped = json.data.map(p => ({
             name: p.name,
             price: `₹${Number(p.price).toLocaleString()}`,
             sessionsCount: p.sessionsCount,
@@ -104,17 +117,27 @@ const Pricing = ({ isPageHeading = false }) => {
               "Confidential & private",
               "Flexible scheduling"
             ]
-          })));
+          }));
+          setPlans(mapped);
+          try {
+            localStorage.setItem(PLANS_CACHE_KEY, JSON.stringify(mapped));
+          } catch (e) {}
         } else {
-          setPlans(defaultPlans);
+          setPlans(prev => (prev.length > 0 ? prev : defaultPlans));
         }
       } catch (err) {
-        setPlans(defaultPlans);
+        setPlans(prev => (prev.length > 0 ? prev : defaultPlans));
       } finally {
+        clearTimeout(timeoutId);
         setLoading(false);
       }
     };
     fetchPlans();
+
+    return () => {
+      clearTimeout(timeoutId);
+      controller.abort();
+    };
   }, []);
 
   return (

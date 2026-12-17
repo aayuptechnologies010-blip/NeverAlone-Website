@@ -37,31 +37,24 @@ const SupportForm = () => {
     setError('');
     setIsSubmitting(true);
     try {
-      await fetch(`${getApiUrl()}/bookings`, {
+      const response = await fetch(`${getApiUrl()}/enquiries`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          bookingId: 'CNT-' + Math.floor(100000 + Math.random() * 900000),
-          fullName: formData.name,
+          name: formData.name.trim(),
           email: formData.email,
           phone: formData.phone,
-          city: formData.location,
-          helpCategory: 'Contact Enquiry',
-          status: 'Enquiry',
-          createdAt: new Date().toISOString(),
+          location: formData.location.trim(),
+          subject: 'Contact Enquiry',
+          category: 'Website Support',
+          message: 'Website contact form enquiry.'
         }),
       });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.message || 'Could not submit enquiry. Please try again.');
       setIsSuccess(true);
-      const waText = encodeURIComponent(
-        `Hi Neuravia, I submitted a contact enquiry:\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nLocation: ${formData.location}`
-      );
-      window.open(`https://wa.me/918957382813?text=${waText}`, '_blank', 'noopener,noreferrer');
     } catch (err) {
-      setIsSuccess(true);
-      const waText = encodeURIComponent(
-        `Hi Neuravia, I submitted a contact enquiry:\nName: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\nLocation: ${formData.location}`
-      );
-      window.open(`https://wa.me/918957382813?text=${waText}`, '_blank', 'noopener,noreferrer');
+      setError(err.message || 'Could not submit enquiry. Please try again.');
     } finally {
       setIsSubmitting(false);
     }

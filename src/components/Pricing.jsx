@@ -7,15 +7,15 @@ import EnquiryModal from './EnquiryModal';
 
 const defaultPlans = [
   {
-    name: "Single Session",
-    price: "₹499",
+    name: "First Session",
+    price: "₹799",
     sessionsCount: 1,
-    effective: "₹499 / session",
+    effective: "₹799 / session",
     savings: null,
     subtitle: "Start with one session.",
     badge: null,
     isBestValue: false,
-    cta: "Book a Session — ₹499",
+    cta: "Book a Session — ₹799",
     features: [
       "Up to 50 minutes each",
       "Online sessions",
@@ -23,58 +23,75 @@ const defaultPlans = [
       "Flexible scheduling"
     ]
   },
-    {
-      name: "6 Session Plan",
-      price: "₹2,500",
-      sessionsCount: 6,
-      effective: "₹417 / session",
-      savings: "Save ₹494",
-      subtitle: "Support for ongoing challenges.",
-      badge: "POPULAR",
-      isBestValue: false,
-      cta: "Choose 6 Sessions",
-      features: [
-        "Up to 50 minutes each",
-        "Online sessions",
-        "Confidential & private",
-        "Flexible scheduling"
-      ]
-    },
-    {
-      name: "12 Session Plan",
-      price: "₹4,500",
-      sessionsCount: 12,
-      effective: "₹375 / session",
-      savings: "Save ₹1,488",
-      subtitle: "Comprehensive deep progress.",
-      badge: "BEST VALUE",
-      isBestValue: true,
-      cta: "Choose 12 Sessions",
-      features: [
-        "Up to 50 minutes each",
-        "Online sessions",
-        "Confidential & private",
-        "Flexible scheduling"
-      ]
-    },
-    {
-      name: "20 Session Plan",
-      price: "₹8,000",
-      sessionsCount: 20,
-      effective: "₹400 / session",
-      savings: "Save ₹1,980",
-      subtitle: "Long-term healing & consistency.",
-      badge: null,
-      isBestValue: false,
-      cta: "Choose 20 Sessions",
-      features: [
-        "Up to 50 minutes each",
-        "Online sessions",
-        "Confidential & private",
-        "Flexible scheduling"
-      ]
-    }
-  ];
+  {
+    name: "5 Session Plan",
+    price: "₹3,200",
+    sessionsCount: 5,
+    effective: "₹640 / session",
+    savings: "Save ₹795",
+    subtitle: "Support for ongoing challenges.",
+    badge: "POPULAR",
+    isBestValue: false,
+    cta: "Choose 5 Sessions",
+    features: [
+      "Up to 50 minutes each",
+      "Online sessions",
+      "Confidential & private",
+      "Flexible scheduling"
+    ]
+  },
+  {
+    name: "10 Session Plan",
+    price: "₹6,000",
+    sessionsCount: 10,
+    effective: "₹600 / session",
+    savings: "Save ₹1,990",
+    subtitle: "Comprehensive deep progress.",
+    badge: "BEST VALUE",
+    isBestValue: true,
+    cta: "Choose 10 Sessions",
+    features: [
+      "Up to 50 minutes each",
+      "Online sessions",
+      "Confidential & private",
+      "Flexible scheduling"
+    ]
+  },
+  {
+    name: "16 Session Plan",
+    price: "₹10,000",
+    sessionsCount: 16,
+    effective: "₹625 / session",
+    savings: "Save ₹2,784",
+    subtitle: "Long-term healing & consistency.",
+    badge: null,
+    isBestValue: false,
+    cta: "Choose 16 Sessions",
+    features: [
+      "Up to 50 minutes each",
+      "Online sessions",
+      "Confidential & private",
+      "Flexible scheduling"
+    ]
+  },
+  {
+    name: "24 Session Plan",
+    price: "₹12,500",
+    sessionsCount: 24,
+    effective: "₹521 / session",
+    savings: "Save ₹6,676",
+    subtitle: "Complete personal transformation.",
+    badge: null,
+    isBestValue: false,
+    cta: "Choose 24 Sessions",
+    features: [
+      "Up to 50 minutes each",
+      "Online sessions",
+      "Confidential & private",
+      "Flexible scheduling"
+    ]
+  }
+];
 
 const PLANS_CACHE_KEY = 'neuravia_plans_cache_v1';
 

@@ -20,7 +20,7 @@ const PricingPage = () => {
               How Do Neuravia Therapy Plans Work?
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Every Neuravia plan includes confidential 1-on-1 online consultations lasting up to 50 minutes per session. You can start with a single session to experience the platform or choose a multi-session package (6, 12, 20, or 25 sessions) with discounted per-session rates and no expiration date.
+              Every Neuravia plan includes confidential 1-on-1 online consultations lasting up to 50 minutes per session. You can start with a First Session (₹799) or choose a multi-session package (5 Sessions ₹3,200, 10 Sessions ₹6,000, 16 Sessions ₹10,000, or 24 Sessions ₹12,500) with discounted per-session rates and no expiration date.
             </p>
             <div className="grid sm:grid-cols-2 gap-6 pt-2">
               <div className="p-5 rounded-2xl bg-[#fbfdfc] border border-slate-200/80">

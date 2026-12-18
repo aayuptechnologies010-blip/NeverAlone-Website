@@ -97,6 +97,7 @@ const jsonLd = {
         'https://www.facebook.com/profile.php?id=61597235523962',
         'https://www.threads.com/@the__neuravia',
         'https://www.linkedin.com/company/145561623/',
+        'https://x.com/Neuraviaorg',
       ],
       description: 'Neuravia is India’s premier online psychological therapy and emotional companionship platform offering 1-on-1 confidential audio sessions.',
       contactPoint: {

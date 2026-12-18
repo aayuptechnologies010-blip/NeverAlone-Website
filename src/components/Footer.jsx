@@ -1,10 +1,23 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, ShieldCheck, ArrowUpRight } from 'lucide-react';
+import { getApiUrl } from '../config/api';
 
 const logo = '/logo.png';
 
 const Footer = () => {
+  const [seoPages, setSeoPages] = useState([]);
+
+  useEffect(() => {
+    fetch(`${getApiUrl()}/seo`)
+      .then((res) => res.json())
+      .then((json) => {
+        if (json.success && Array.isArray(json.data)) {
+          setSeoPages(json.data.filter((p) => p.status === 'published' && !p.noIndex));
+        }
+      })
+      .catch(() => {});
+  }, []);
   return (
     <footer className="bg-gradient-to-b from-[#083058] to-[#041d38] text-white pt-16 pb-8 border-t-4 border-[#00839a] relative z-10 overflow-hidden">
       {/* Subtle decorative glow */}
@@ -144,6 +157,26 @@ const Footer = () => {
             </div>
           </div>
         </div>
+
+        {/* Dynamic SEO Pages Directory */}
+        {seoPages.length > 0 && (
+          <div className="py-6 border-b border-white/10">
+            <h2 className="text-xs font-bold uppercase tracking-widest text-teal-300 mb-3">
+              Explore Pages
+            </h2>
+            <div className="flex flex-wrap gap-2.5">
+              {seoPages.map((p) => (
+                <Link
+                  key={p._id || p.path}
+                  to={p.path}
+                  className="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 border border-white/10 text-xs text-slate-200 hover:text-white transition-colors"
+                >
+                  {p.seoTitle || p.path}
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Bottom Bar */}
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-300 gap-4">

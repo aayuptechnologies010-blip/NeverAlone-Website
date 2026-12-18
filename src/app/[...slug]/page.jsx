@@ -3,7 +3,7 @@ import ClientApp from '../ClientApp';
 import { getSeoForPath, OG_IMAGE } from '../../lib/seoData';
 import { faqItems } from '../../lib/faqData';
 import { servicePages, allServiceSlugs } from '../../lib/servicePagesData';
-import { allLocationSlugs } from '../../lib/locationPagesData';
+import { allLocationSlugs, locationPages } from '../../lib/locationPagesData';
 
 const VALID_PUBLIC_PATHS = new Set([
   '/about',
@@ -18,6 +18,9 @@ const VALID_PUBLIC_PATHS = new Set([
   '/terms',
   '/blog',
   '/become-a-companion',
+  '/first-session',
+  '/companions',
+  '/professional-support',
   '/signin',
   '/signup',
 ]);
@@ -48,7 +51,25 @@ export async function generateMetadata({ params }) {
   if (pathname !== '/' && !isValidPath(pathname)) {
     notFound();
   }
-  const seo = getSeoForPath(pathname);
+  const serviceSlug = pathname.startsWith('/services/') ? pathname.replace('/services/', '') : '';
+  const locationSlug = pathname.startsWith('/locations/') ? pathname.replace('/locations/', '') : '';
+  const serviceSeo = servicePages[serviceSlug];
+  const locationSeo = locationPages[locationSlug];
+  const seo = serviceSeo
+    ? {
+        title: serviceSeo.title,
+        description: serviceSeo.description,
+        keywords: `${serviceSeo.title}, online therapy India, Neuravia`,
+        canonical: `https://www.theneuravia.com/services/${serviceSlug}`,
+      }
+    : locationSeo
+      ? {
+          title: locationSeo.title,
+          description: locationSeo.description,
+          keywords: `${locationSeo.title}, online therapy India, Neuravia`,
+          canonical: `https://www.theneuravia.com/locations/${locationSlug}`,
+        }
+      : getSeoForPath(pathname);
   const fullTitle = seo.title.includes('Neuravia') ? seo.title : `${seo.title} | Neuravia`;
 
   return {

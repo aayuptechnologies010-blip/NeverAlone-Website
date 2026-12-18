@@ -84,9 +84,9 @@ export const seoPages = {
     ],
   },
   '/pricing': {
-    title: 'Affordable Online Therapy Plans & Pricing in India',
+    title: 'Online Therapy Cost & Session Pricing in India | Neuravia',
     description:
-      'Transparent online therapy plans and session packages in India with zero hidden fees. Choose single sessions or multi-session bundles (up to 50 mins each).',
+      'Compare online therapy session prices and plans in India. Review Neuravia’s single-session and multi-session options, then choose a confidential consultation that fits your needs.',
     keywords:
       'therapy session cost india, online counseling pricing, affordable mental health subscription, therapy rates india 499',
     canonical: `${BASE_URL}/pricing`,

@@ -28,9 +28,9 @@ export const servicePages = {
   },
   'anxiety-counselling': {
     slug: 'anxiety-counselling',
-    title: 'Anxiety Counselling Online in India | Neuravia',
-    description: 'Get evidence-based online anxiety counselling in India for overthinking, panic, social anxiety, and constant worry. Confidential 1-on-1 sessions at Neuravia.',
-    h1: 'Anxiety Counselling Online in India',
+    title: 'Anxiety Therapy & Counselling Online in India | Neuravia',
+    description: 'Explore confidential online therapy and counselling for anxiety in India, including support for overthinking, panic, social anxiety, and persistent worry.',
+    h1: 'Online Therapy for Anxiety in India',
     intro: 'Persistent worry, racing thoughts, and restlessness can exhaust your mind and body. Our anxiety counselling helps you understand triggers and regain calm.',
     suitableFor: ['Individuals experiencing frequent overthinking or panic', 'People dealing with social anxiety or performance fear', 'Anyone struggling with sleep due to constant worry'],
     howItWorks: ['Book an enquiry or select your preferred time slot', 'Discuss your anxiety patterns in a calm, supportive setting', 'Learn practical grounding and cognitive coping tools'],

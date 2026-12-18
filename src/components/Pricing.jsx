@@ -168,7 +168,7 @@ const Pricing = ({ isPageHeading = false }) => {
           </div>
           {isPageHeading ? (
             <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">
-              Affordable Online Therapy Plans &amp; Pricing in India
+              Online Therapy Cost &amp; Session Pricing in India
             </h1>
           ) : (
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#083058] tracking-tight font-display mb-3">

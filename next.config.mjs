@@ -2,6 +2,15 @@
 const nextConfig = {
   reactStrictMode: true,
   devIndicators: false,
+  async redirects() {
+    return [
+      {
+        source: '/&',
+        destination: '/',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     formats: ['image/avif', 'image/webp'],
     remotePatterns: [
